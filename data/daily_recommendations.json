@@ -1,114 +1,14 @@
 {
-  "updated_at": "2026-12-02T14:44:10.539493+09:00",
-  "date": "2026-12-02",
+  "updated_at": "2026-12-03T19:09:59.156765+09:00",
+  "date": "2026-12-03",
   "title": "今日の注目5選",
   "status": "ok",
   "method": "同日公開の投資家話題・ニュース/開示・大量保有・カタリスト・アナリスト・テーマ・YouTubeを複数の検索角度から収集。投資家話題順位、情報源の種類、同日言及数、株価/出来高、具体的材料を組み合わせ、複数のルートのいずれかを満たす銘柄を最大5件表示する。無理に5件へ水増ししない。これはBUY判定ではない。",
   "source_policy": "各記事・動画へのリンクと発信元を保存。外部情報の注目度とkabu-scoreの総合BUY判定は別物として表示する。",
   "errors": [],
-  "candidate_pool": 82,
-  "eligible_count": 14,
+  "candidate_pool": 58,
+  "eligible_count": 9,
   "candidates": [
-    {
-      "code": "6857",
-      "name": "アドバンテスト",
-      "market": "プライム（内国株式）",
-      "industry": null,
-      "source_types": [
-        "YouTube",
-        "investor",
-        "アナリスト",
-        "テーマ",
-        "ニュース"
-      ],
-      "score": 32.7,
-      "kabu_score": null,
-      "signal": null,
-      "rsi14": null,
-      "change": null,
-      "volume_ratio": null,
-      "heat_score": 14.0,
-      "selection_basis": [
-        "投資家話題5位以内",
-        "5種類の情報源",
-        "同日8件の言及"
-      ],
-      "reason": "投資家話題5位以内＋5種類の情報源＋同日8件の言及（話題強度14.0）。",
-      "movement_type": "複数情報源で話題",
-      "material_summary": "能性 GPU向け設備投資承認) 4位 (76) データセクション(3905) Y K 掲 AIコメント オアシス関連でデータセクション急騰(連続ストップ高 香港オアシス保有のネオクラウドにモメンタム指向の資金流入 売り禁) 5位 (62) メドレックス(4586) Y K 掲 AIコメント メドレックス急騰！機関空売り減、IPO期待か(機関の空売り残高が大きく減少 IPOへの期待感 バイオ株としての勢い) 6位 (59) アドバンテスト(6857) Y K 掲 AIコメント AI半導体関連株、アドバンテストが30000円復帰で急騰(AI半導体関連株への資金回帰 米国SOX指数、AMD、MUの上昇 キオクシアHDの株価上昇) 7位 (42) Ｄｅｌｔａ−Ｆｌｙ Ｐｈａｒｍａ(4598) Y K 掲 AIコメント デルタフライ、期待感から急騰(DFP-17729の臨床第2／3相比較試験の進捗 第三者割当により発行された新株予約権の行",
-      "explanation": {
-        "why_selected": "投資家話題ランキング5位＋5種類の情報源",
-        "what_is_happening": "能性 GPU向け設備投資承認) 4位 (76) データセクション(3905) Y K 掲 AIコメント オアシス関連でデータセクション急騰(連続ストップ高 香港オアシス保有のネオクラウドにモメンタム指向の資金流入 売り禁) 5位 (62) メドレックス(4586) Y K 掲 AIコメント メドレックス急騰！機関空売り減、IPO期待か(機関の空売り残高が大きく減少 IPOへの期待感 バイオ株としての勢い) 6位 (59) アドバンテスト(6857) Y K 掲 AIコメント AI半導体関連株、アドバンテストが30000円復帰で急騰(AI半導体関連株への資金回帰 米国SOX指数、AMD、MUの上昇 キオクシアHDの株価上昇) 7位 (42) Ｄｅｌｔａ−Ｆｌｙ Ｐｈａｒｍａ(4598) Y K 掲 AIコメント デルタフライ、期待感から急騰(DFP-17729の臨床第2／3相比較試験の進捗 第三者割当により発行された新株予約権の行",
-        "material_category": "株価上昇・需給/値動き",
-        "score_breakdown": {
-          "source_types": 5,
-          "mentions": 8,
-          "investor_rank": 5
-        }
-      },
-      "research_memo": {
-        "headline": "能性 GPU向け設備投資承認) 4位 (76) データセクション(3905) Y K 掲 AIコメント オアシス関連でデータセクション急騰(連続ストップ高 香港オアシス保有のネオクラウドにモメンタム指向の資金流入 売り禁) 5位 (62) メドレックス(4586) Y K 掲 AIコメント メドレックス急騰！機関空売り減、IPO期待か(機関の空売り残高が大きく減少 IPOへの期待感 バイオ株としての勢い) 6位 (59) アドバンテスト(6857) Y K 掲 AIコメント AI半導体関連株、アドバンテストが30000円復帰で急騰(AI半導体関連株への資金回帰 米国SOX指数、AMD、MUの上昇 キオクシアHDの株価上昇) 7位 (42) Ｄｅｌｔａ−Ｆｌｙ Ｐｈａｒｍａ(4598) Y K 掲 AIコメント デルタフライ、期待感から急騰(DFP-17729の臨床第2／3相比較試験の進捗 第三者割当により発行された新株予約権の行",
-        "summary": "【話題の事実】投資家話題ランキングは5位。情報源は5種類（YouTube・投資家話題・アナリスト・テーマ・ニュース）。同日言及は8件。【材料】能性 GPU向け設備投資承認) 4位 (76) データセクション(3905) Y K 掲 AIコメント オアシス関連でデータセクション急騰(連続ストップ高 香港オアシス保有のネオクラウドにモメンタム指向の資金流入 売り禁) 5位 (62) メドレックス(4586) Y K 掲 AIコメント メドレックス急騰！機関空売り減、IPO期待か(機関の空売り残高が大きく減少 IPOへの期待感 バイオ株としての勢い) 6位 (59) アドバンテスト(6857) Y K 掲 AIコメント AI半導体関連株、アドバンテストが30000円復帰で急騰(AI半導体関連株への資金回帰 米国SOX指数、AMD、MUの上昇 キオクシアHDの株価上昇) 7位 (42) Ｄｅｌｔａ−Ｆｌｙ Ｐｈａｒｍａ(4598) Y K 掲 AIコメント デルタフライ、期待感から急騰(DFP-17729の臨床第2／3相比較試験の進捗 第三者割当により発行された新株予約権の行 / 来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン / 業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
-        "why": "【選定理由】投資家話題の上位に入り、上記の情報量・材料・値動きの確認がそろったため、当日の注目候補として残しました。",
-        "category": "株価上昇・需給/値動き",
-        "evidence": [
-          "投資家話題ランキングは5位",
-          "情報源は5種類（YouTube・投資家話題・アナリスト・テーマ・ニュース）",
-          "同日言及は8件"
-        ],
-        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
-        "source_count": 5,
-        "mention_count": 8,
-        "sources": [
-          "YouTube",
-          "投資家話題",
-          "アナリスト",
-          "テーマ",
-          "ニュース"
-        ],
-        "detail": "能性 GPU向け設備投資承認) 4位 (76) データセクション(3905) Y K 掲 AIコメント オアシス関連でデータセクション急騰(連続ストップ高 香港オアシス保有のネオクラウドにモメンタム指向の資金流入 売り禁) 5位 (62) メドレックス(4586) Y K 掲 AIコメント メドレックス急騰！機関空売り減、IPO期待か(機関の空売り残高が大きく減少 IPOへの期待感 バイオ株としての勢い) 6位 (59) アドバンテスト(6857) Y K 掲 AIコメント AI半導体関連株、アドバンテストが30000円復帰で急騰(AI半導体関連株への資金回帰 米国SOX指数、AMD、MUの上昇 キオクシアHDの株価上昇) 7位 (42) Ｄｅｌｔａ−Ｆｌｙ Ｐｈａｒｍａ(4598) Y K 掲 AIコメント デルタフライ、期待感から急騰(DFP-17729の臨床第2／3相比較試験の進捗 第三者割当により発行された新株予約権の行 / 来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン / 業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "heat_score": 14.0
-      },
-      "sources": [
-        {
-          "name": "チャートなび",
-          "type": "investor",
-          "title": "能性 GPU向け設備投資承認) 4位 (76) データセクション(3905) Y K 掲 AIコメント オアシス関連でデータセクション急騰(連続ストップ高 香港オアシス保有のネオクラウドにモメンタム指向の資金流入 売り禁) 5位 (62) メドレックス(4586) Y K 掲 AIコメント メドレックス急騰！機関空売り減、IPO期待か(機関の空売り残高が大きく減少 IPOへの期待感 バイオ株としての勢い) 6位 (59) アドバンテスト(6857) Y K 掲 AIコメント AI半導体関連株、アドバンテストが30000円復帰で急騰(AI半導体関連株への資金回帰 米国SOX指数、AMD、MUの上昇 キオクシアHDの株価上昇) 7位 (42) Ｄｅｌｔａ−Ｆｌｙ Ｐｈａｒｍａ(4598) Y K 掲 AIコメント デルタフライ、期待感から急騰(DFP-17729の臨床第2／3相比較試験の進捗 第三者割当により発行された新株予約権の行",
-          "url": "https://chartnavi.com/scan/wadai/date/_20261202/"
-        },
-        {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xTTJ4RHpnSzVySDlFamlwck40SHBTUDlJNE5FQWFkRk1Tb2NuYUFLUGlQdHpxZEEwMmNYVzRVdVpFbDVLS0tsMWJINnNoeTh3NEZJ?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xT0lBclNJVERxTG9YYnB4VXVhTXM3OW9OR0xRTTBBMGxvS3RkaDhQWGdHblMwb3lTNk1KUGFfQmFjc0JqLXE4LWFBTWV6ZGZxdUZIdGM2bmZDUGFWY2FVX2dXZVlvQTZ1cU1ZZjZQYXlkSFhHVVF2ODFHNzIzSXc?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "金利低下でアドバンテストなど半導体株急伸、霞ヶ関Cは上方修正/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月18日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GYUNBUGIzV2liM21LbnBqNF9TUDlQcjMzT29GWlcyX0FqZlc3Q0p4cC1Da3FRaWFtbHBkYnJWUmJVYlg5ZmwwSy1QRndhNXQ3X2RKSVpibWEwcE1wM1V3ZE9OWl8xdHVnd05EY2RibVhBdEZ0RmFKeExab0xNRUk?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "［動画］銘柄レポート：アドバンテスト（楽天証券の業績予想を上方修正し、目標株価を引き上げる） - media.rakuten-sec.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lS3EwV3l6REVSa3FJb2txczJQQWZXWU8zdVJBQ0w0c09IY3JkeS1TSDM2aUZVTFJkVHV1NW5LUHNoWlNORWw3cmZYVXJmMGJwdFhLV3B3anN6Zw?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wVlJfMnlQR1I1WnRxUEhSdFlhVzlUSWcwaTF3a3ZWR3dsdm1EeTh0SzMyLTdZQkJHcXo1UUc3cTdMb0ROcDdOVFpsODI4dFg4UE1jaWotMjYyUQ?oc=5"
-        }
-      ],
-      "selection_eligible": true
-    },
     {
       "code": "9434",
       "name": "ソフトバンク",
@@ -119,7 +19,7 @@
         "テーマ",
         "ニュース"
       ],
-      "score": 28.3,
+      "score": 19.3,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
@@ -128,65 +28,59 @@
       "heat_score": 10.0,
       "selection_basis": [
         "3種類の情報源",
-        "同日11件の言及"
+        "同日7件の言及"
       ],
-      "reason": "3種類の情報源＋同日11件の言及（話題強度10.0）。",
+      "reason": "3種類の情報源＋同日7件の言及（話題強度10.0）。",
       "movement_type": "複数情報源で話題",
-      "material_summary": "オープンAIの上場延期でソフトバンクGが急落、神戸物産は大幅高/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」9月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+      "material_summary": "ソフトバンク[9434]の株価・株主優待など。 - 日本経済新聞",
       "explanation": {
         "why_selected": "3種類の情報源",
-        "what_is_happening": "オープンAIの上場延期でソフトバンクGが急落、神戸物産は大幅高/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」9月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "material_category": "株価上昇・需給/値動き",
+        "what_is_happening": "ソフトバンク[9434]の株価・株主優待など。 - 日本経済新聞",
+        "material_category": "投資家の話題・材料",
         "score_breakdown": {
           "source_types": 3,
-          "mentions": 11,
+          "mentions": 7,
           "investor_rank": null
         }
       },
       "research_memo": {
-        "headline": "オープンAIの上場延期でソフトバンクGが急落、神戸物産は大幅高/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」9月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "summary": "【話題の事実】情報源は3種類（YouTube・テーマ・ニュース）。同日言及は11件。【材料】オープンAIの上場延期でソフトバンクGが急落、神戸物産は大幅高/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」9月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース / ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 円高でセリアや神戸物産が急伸、金利低下でソフトバンクグループも/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」9月4日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
+        "headline": "ソフトバンク[9434]の株価・株主優待など。 - 日本経済新聞",
+        "summary": "【話題の事実】情報源は3種類（YouTube・テーマ・ニュース）。同日言及は7件。【材料】ソフトバンク[9434]の株価・株主優待など。 - 日本経済新聞 / 「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン / 日経平均株価 大幅下落/ソフトバンクG 株価急落/アンソロピック 米ナスダックに上場 初値は好発進も米株は下落/株式投資/最新情報｜11月20日(金)〈Every Stock NEWS〉 - YouTube【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "株価上昇・需給/値動き",
+        "category": "投資家の話題・材料",
         "evidence": [
           "情報源は3種類（YouTube・テーマ・ニュース）",
-          "同日言及は11件"
+          "同日言及は7件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 3,
-        "mention_count": 11,
+        "mention_count": 7,
         "sources": [
           "YouTube",
           "テーマ",
           "ニュース"
         ],
-        "detail": "オープンAIの上場延期でソフトバンクGが急落、神戸物産は大幅高/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」9月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース / ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 円高でセリアや神戸物産が急伸、金利低下でソフトバンクグループも/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」9月4日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+        "detail": "ソフトバンク[9434]の株価・株主優待など。 - 日本経済新聞 / 「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン / 日経平均株価 大幅下落/ソフトバンクG 株価急落/アンソロピック 米ナスダックに上場 初値は好発進も米株は下落/株式投資/最新情報｜11月20日(金)〈Every Stock NEWS〉 - YouTube",
         "heat_score": 10.0
       },
       "sources": [
         {
-          "name": "ニュース・話題検索",
+          "name": "ニュース・材料検索",
           "type": "ニュース",
-          "title": "オープンAIの上場延期でソフトバンクGが急落、神戸物産は大幅高/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」9月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oRHJRUEgwT1MxX1pzeXVjY0VaWTQ5Q0tpSW1KZDJjVGc3Q2RmeGxFZUNFNlBJSEoyU25Ec2VxLXlKUDN6akJTTVU3RWU4TDlKcjM5Rl9EcF9YWWRSYTVnMDJBYjRlTGRPV2xVZFBacWNZX0NzckM5alhRRkJJaFE?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ob0trUkc1ZThBQ25zcURRcGtkNHJ4bTlLbmdpeW9JZUtjWXVXWVhScmg0cU9VSE04aVFwV0lpUmFwRTBqdzB0SkxfWER4YXkxb1F2bVdzSWFMeXF4dm9VUFJldm5FcWtBaU9OdjY0OUVFS2R0ZGhIakNmbkxVcDA?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "円高でセリアや神戸物産が急伸、金利低下でソフトバンクグループも/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」9月4日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41Rl9qY1h0d2NCSFZnaWRIRWFBV054TlBramtacnNpU2FWa0tZZ2RWdk84OGFXaE4wYW5VVzBfclBpTVRkNDh1bW1OdXExQmNkeFNSQXF5bElzWVI4WEdCdEZQbnJ2NkhiYmNwcTZlT2ljX01uVEJvWjRqR2VHWlE?oc=5"
+          "title": "ソフトバンク[9434]の株価・株主優待など。 - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NmFVSm9LZzRuQ1NjSE5RbGNuRDVoNGtDX3lRWUxacHVabjhTYUlWejRLWUNlaHhiUkJJUXNQS0g1YVRjbHZpTnZ0ME9HaUZsWUhpckpsUTV0UQ?oc=5"
         },
         {
           "name": "テーマ・業界検索",
           "type": "テーマ",
           "title": "「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxR1ZjdFBnRjctRnBUYWpKNFhHYTRZSUN2NE85eUtjcEZlakVhaTlhZzdqMUlvYkR3ZUR5RjQtMWNvX2JKX0Y4bVFiYjkzUEZOTFBV?oc=5"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "日経平均株価 大幅下落/ソフトバンクG 株価急落/アンソロピック 米ナスダックに上場 初値は好発進も米株は下落/株式投資/最新情報｜11月20日(金)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qa21iZHhCWndZdFA1RHVsTEtCYWNaNVRpRngxSG92dm5RbWdKQmNqS3BfRzhtZnYwVG1zcS1aRnRJeTg0RFJmWnI3V0ViNWliVkVnYWRR?oc=5"
         },
         {
           "name": "YouTube検索",
@@ -199,270 +93,264 @@
           "type": "YouTube",
           "title": "【6月3日(水)東京株式市場】日経平均株価は最高値更新📈初の6万8000円台／ソフトバンクGは利益確定売りか／IHIや三菱重など宇宙・防衛関連銘柄が下落／日経平均は2倍でも日本経済は2倍ではない - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42blowczQtQW1INEt0V0NwMTVlbVFibXExcUwzSEUyM29iNmRUdHJ1RHB5cXo4NU5iUk0ya1RrVzhQcmc0ZlBIX0lydzZkOV9vQUhyb3RR?oc=5"
-        }
-      ],
-      "selection_eligible": true
-    },
-    {
-      "code": "8035",
-      "name": "東京エレクトロン",
-      "market": "プライム（内国株式）",
-      "industry": null,
-      "source_types": [
-        "YouTube",
-        "アナリスト",
-        "ニュース",
-        "開示"
-      ],
-      "score": 23.2,
-      "kabu_score": null,
-      "signal": null,
-      "rsi14": null,
-      "change": null,
-      "volume_ratio": null,
-      "heat_score": 10.0,
-      "selection_basis": [
-        "4種類の情報源",
-        "同日7件の言及"
-      ],
-      "reason": "4種類の情報源＋同日7件の言及（話題強度10.0）。",
-      "movement_type": "複数情報源で話題",
-      "material_summary": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
-      "explanation": {
-        "why_selected": "4種類の情報源",
-        "what_is_happening": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
-        "material_category": "決算・業績材料",
-        "score_breakdown": {
-          "source_types": 4,
-          "mentions": 7,
-          "investor_rank": null
-        }
-      },
-      "research_memo": {
-        "headline": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
-        "summary": "【話題の事実】情報源は4種類（YouTube・アナリスト・ニュース・開示）。同日言及は7件。【材料】決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
-        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "決算・業績材料",
-        "evidence": [
-          "情報源は4種類（YouTube・アナリスト・ニュース・開示）",
-          "同日言及は7件"
-        ],
-        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
-        "source_count": 4,
-        "mention_count": 7,
-        "sources": [
-          "YouTube",
-          "アナリスト",
-          "ニュース",
-          "開示"
-        ],
-        "detail": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
-        "heat_score": 10.0
-      },
-      "sources": [
-        {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbktBa3ZWd3BDdmNyaU4tRlMxdDNxeTdhMmhpM2FjMENRWkI3WHpjUVdOX0dZanJVeG5QN0QtcmwtZFFaV1N6MzZxT3NwdnZLYzVDWDBrSHdGUQ?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYR2ZMQm55c2FpVk5RbkxVUHdyZWV5SWUxaC1wMzFtZjAtRk01ekZwMnROeFJKM0UzdG9XWWotQUx0aC1HRUtERGNVVkhfS0wxUEJpcFBOT1A3MGluRGNQYnpaR2c5eE5KV0c0YW1FUjI5azh1OXJhNkFYbHI2UTA?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORy0yMGk0d3BpR21reDR5UWhOVlB1Tk9NRDhvWXVVdzVid2s5TE0yVlNxc0x5UzltVURVRldPRU1GRnZoYVVnQk1tS0lQNHdrbkpibWxTRENZQ00yeHlCMzJqS1ZXY1B2ZnN6Ujd3elRKbGF0dXhsSkVCQl9QWWJyMDBEYXlvVWY0R05jQWl3?oc=5"
-        },
-        {
-          "name": "大量保有・開示検索",
-          "type": "開示",
-          "title": "東京エレクトロン(株)【8035】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qVVZMcXU0UERlcC1PZ01uUXRNQnAtNDNQWGNoVVRmNE9kSHF0bUNEZERQdFM5NWZsU2J5ZHZfWUxVOTJzUElGSFB1eDdEY29sTWc?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbktBa3ZWd3BDdmNyaU4tRlMxdDNxeTdhMmhpM2FjMENRWkI3WHpjUVdOX0dZanJVeG5QN0QtcmwtZFFaV1N6MzZxT3NwdnZLYzVDWDBrSHdGUQ?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KTEZCR0czdi1tZ0FZRXhxLXBDdGJ2ZFBiNVRfbFF5Z1huTlhRYTRVTGRkT2hVRHI5dkZBYUR5aVRPNDZtNXRyRUM5RjdZbXFMQlBYZUY0RXQxdw?oc=5"
-        }
-      ],
-      "selection_eligible": true
-    },
-    {
-      "code": "6954",
-      "name": "ファナック",
-      "market": "プライム（内国株式）",
-      "industry": null,
-      "source_types": [
-        "YouTube",
-        "ニュース",
-        "開示"
-      ],
-      "score": 16.7,
-      "kabu_score": null,
-      "signal": null,
-      "rsi14": null,
-      "change": null,
-      "volume_ratio": null,
-      "heat_score": 10.0,
-      "selection_basis": [
-        "3種類の情報源",
-        "同日5件の言及"
-      ],
-      "reason": "3種類の情報源＋同日5件の言及（話題強度10.0）。",
-      "movement_type": "複数情報源で話題",
-      "material_summary": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン",
-      "explanation": {
-        "why_selected": "3種類の情報源",
-        "what_is_happening": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン",
-        "material_category": "決算・業績材料",
-        "score_breakdown": {
-          "source_types": 3,
-          "mentions": 5,
-          "investor_rank": null
-        }
-      },
-      "research_memo": {
-        "headline": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン",
-        "summary": "【話題の事実】情報源は3種類（YouTube・ニュース・開示）。同日言及は5件。【材料】今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン / イビデン・NEC急伸/決算序盤戦、ファナック・キーエンス速報/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月24日号 - ダイヤモンド・オンライン / ファナックやKOA、川崎汽船が上方修正！ 半導体装置は売り/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月26日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
-        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "決算・業績材料",
-        "evidence": [
-          "情報源は3種類（YouTube・ニュース・開示）",
-          "同日言及は5件"
-        ],
-        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
-        "source_count": 3,
-        "mention_count": 5,
-        "sources": [
-          "YouTube",
-          "ニュース",
-          "開示"
-        ],
-        "detail": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン / イビデン・NEC急伸/決算序盤戦、ファナック・キーエンス速報/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月24日号 - ダイヤモンド・オンライン / ファナックやKOA、川崎汽船が上方修正！ 半導体装置は売り/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月26日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "heat_score": 10.0
-      },
-      "sources": [
-        {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLLTlIVWhTbHZPbXQzS2I3UXZSc1hTblhQZ3ZJSDVxTW1FM0dwVE1OXzZNVURhZ01RbjhYOTFGUi1oVURzSFZZLXV4M1RlZ2Y2Rld3?oc=5"
-        },
-        {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "イビデン・NEC急伸/決算序盤戦、ファナック・キーエンス速報/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月24日号 - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LTjN3dkhSWV9PUUM5TWVWQlJNbG9kcFY1TldRQlAza1NoNTE1QkdwRnY1aTVHU2huQ0dXOXRqbUFuZzZVNUZQdm1sTDByVmtySUdJ?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "ファナックやKOA、川崎汽船が上方修正！ 半導体装置は売り/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月26日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfNG5kdndpajFrMmlKMF85aGlEMmFmWGhnWEVGaVBQWGtYWngza29GUVdMdU5nejdJN3VGbkx2em10d2NtU3BnX25MWUF0cTNlLWhhNFdTeEdlVFM5bTFpMTBOQThteUY0aW9jMW1GQlh1MlRhMFhQNEtnekJYNmc?oc=5"
-        },
-        {
-          "name": "大量保有・開示検索",
-          "type": "開示",
-          "title": "ファナック(株)【6954】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QRzgyVmF5TTNTbm01TGZWblkzbHBRTGJjQl9zYVcxaW55VGlMbHFMaXNNUUVoTFlYZkcxU18tREQydUpncHR1WWFiYTA5V2RETXc?oc=5"
         },
         {
           "name": "YouTube検索",
           "type": "YouTube",
-          "title": "【8月3日(月)東京株式市場】日経平均株価は3日ぶり反落📉607円安／#協調介入 、市場は何を警戒？／#キオクシア 上昇、株主還元強化を好感／#ファナック 急落、市場予想届かず4カ月ぶり安値 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fek1DNnZNV0xiQl9FTkV2b09IdVBvNXlXNFNTakRubnZGbzZfdU9aRHdpQ3h2ZGYyaUNXZnJOdGRUTWgzQWhjaUdXZ2U3c2tnd0F5RmRR?oc=5"
+          "title": "【ライブ】日経平均株価 大幅続落 １ドル160円台へ /ソフトバンクG 下落/東京のオフィス空室率が上昇/《決算速報》象印/株式投資/最新情報｜3月30日(月)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91RkJNcWY2Z09Bb042SlpBbF9hRDB4c3dNa1BuNml3WHpncmh5TDJKOE5uT1NndFBDRV9ZVmhLX1FicGd5SWJNNzBKb09kWlYwVzBEQUt3?oc=5"
         }
       ],
       "selection_eligible": true
     },
     {
-      "code": "7581",
-      "name": "サイゼリヤ",
-      "market": "プライム（内国株式）",
+      "code": "3905",
+      "name": "データセクション",
+      "market": "グロース（内国株式）",
       "industry": null,
       "source_types": [
-        "YouTube",
+        "investor",
         "ニュース"
       ],
-      "score": 12.0,
+      "score": 14.0,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
       "change": null,
       "volume_ratio": null,
-      "heat_score": 8.0,
+      "heat_score": 10.0,
       "selection_basis": [
+        "投資家話題1位以内",
         "2種類の情報源",
-        "同日4件の言及"
+        "同日2件の言及"
       ],
-      "reason": "2種類の情報源＋同日4件の言及（話題強度8.0）。",
+      "reason": "投資家話題1位以内＋2種類の情報源＋同日2件の言及（話題強度10.0）。",
       "movement_type": "複数情報源で話題",
-      "material_summary": "【日本株】最新決算で“買い＆強気”と診断された5銘柄を解説！コスト高対策の値上げ検討が好材料の｢サイゼリヤ｣、高配当＆自社株買いが魅力の｢清水建設｣に注目 - ダイヤモンド・オンライン",
+      "material_summary": "回復 TOPIX デーセク 発言 ＜＜ 前日へ 2026/12/03 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (315) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、NAND3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) ",
       "explanation": {
-        "why_selected": "2種類の情報源",
-        "what_is_happening": "【日本株】最新決算で“買い＆強気”と診断された5銘柄を解説！コスト高対策の値上げ検討が好材料の｢サイゼリヤ｣、高配当＆自社株買いが魅力の｢清水建設｣に注目 - ダイヤモンド・オンライン",
-        "material_category": "決算・業績材料",
+        "why_selected": "投資家話題ランキング1位＋2種類の情報源",
+        "what_is_happening": "回復 TOPIX デーセク 発言 ＜＜ 前日へ 2026/12/03 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (315) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、NAND3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い)",
+        "material_category": "株価上昇・需給/値動き",
         "score_breakdown": {
           "source_types": 2,
-          "mentions": 4,
-          "investor_rank": null
+          "mentions": 2,
+          "investor_rank": 1
         }
       },
       "research_memo": {
-        "headline": "【日本株】最新決算で“買い＆強気”と診断された5銘柄を解説！コスト高対策の値上げ検討が好材料の｢サイゼリヤ｣、高配当＆自社株買いが魅力の｢清水建設｣に注目 - ダイヤモンド・オンライン",
-        "summary": "【話題の事実】情報源は2種類（YouTube・ニュース）。同日言及は4件。【材料】【日本株】最新決算で“買い＆強気”と診断された5銘柄を解説！コスト高対策の値上げ検討が好材料の｢サイゼリヤ｣、高配当＆自社株買いが魅力の｢清水建設｣に注目 - ダイヤモンド・オンライン / 小売株に注目、クスリのアオキ・サイゼリヤ・ファストリ好決算/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」1月21日号 - ダイヤモンド・オンライン / 決算の良品計画が上場来高値！ サイゼリヤ値上げ、アパレル再編/日経平均急落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月15日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
-        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "決算・業績材料",
+        "headline": "回復 TOPIX デーセク 発言 ＜＜ 前日へ 2026/12/03 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (315) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、NAND3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い)",
+        "summary": "【話題の事実】投資家話題ランキングは1位。情報源は2種類（投資家話題・ニュース）。同日言及は2件。【材料】回復 TOPIX デーセク 発言 ＜＜ 前日へ 2026/12/03 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (315) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、NAND3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) / データセクション(株)【3905】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス【値動き確認】日次株価データからの確認材料はありません。",
+        "why": "【選定理由】投資家話題の上位に入り、上記の情報量・材料・値動きの確認がそろったため、当日の注目候補として残しました。",
+        "category": "株価上昇・需給/値動き",
         "evidence": [
-          "情報源は2種類（YouTube・ニュース）",
-          "同日言及は4件"
+          "投資家話題ランキングは1位",
+          "情報源は2種類（投資家話題・ニュース）",
+          "同日言及は2件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 2,
-        "mention_count": 4,
+        "mention_count": 2,
         "sources": [
-          "YouTube",
+          "投資家話題",
           "ニュース"
         ],
-        "detail": "【日本株】最新決算で“買い＆強気”と診断された5銘柄を解説！コスト高対策の値上げ検討が好材料の｢サイゼリヤ｣、高配当＆自社株買いが魅力の｢清水建設｣に注目 - ダイヤモンド・オンライン / 小売株に注目、クスリのアオキ・サイゼリヤ・ファストリ好決算/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」1月21日号 - ダイヤモンド・オンライン / 決算の良品計画が上場来高値！ サイゼリヤ値上げ、アパレル再編/日経平均急落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月15日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "heat_score": 8.0
+        "detail": "回復 TOPIX デーセク 発言 ＜＜ 前日へ 2026/12/03 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (315) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、NAND3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) / データセクション(株)【3905】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "heat_score": 10.0
       },
       "sources": [
         {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "【日本株】最新決算で“買い＆強気”と診断された5銘柄を解説！コスト高対策の値上げ検討が好材料の｢サイゼリヤ｣、高配当＆自社株買いが魅力の｢清水建設｣に注目 - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52RXVUQmxYSktDWDNPOXNSYm5yT184WnBObHNaeTBGbk5ta2JpcHdjbkhOYXdKd09jWXNlUXZDekZ3cGctX3I3ZlhiUVl6MjZhc0Jr?oc=5"
+          "name": "チャートなび",
+          "type": "investor",
+          "title": "回復 TOPIX デーセク 発言 ＜＜ 前日へ 2026/12/03 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (315) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、NAND3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) ",
+          "url": "https://chartnavi.com/scan/wadai/date/_20261203/"
         },
         {
           "name": "ニュース・材料検索",
           "type": "ニュース",
-          "title": "小売株に注目、クスリのアオキ・サイゼリヤ・ファストリ好決算/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」1月21日号 - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ObkZHN2g0b2xLRWNFZ3BHVDY4bkVfX0g1UjBaYVk3NG5yYWNieXJ2OFQ1WUxfVDI3S2tsN1Y2eVRld1hxaEFCSy1xTFhXcFVnUXNJ?oc=5"
-        },
+          "title": "データセクション(株)【3905】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1keVRvWmRJQk9WTGZDN250bXFXSTFtLUZ3RlJCdmVmTjM0clB5UGVadGh6RVJBeHVjdzJlNndZU19aTTEweEJfTlJQcjZtaHkzS3c?oc=5"
+        }
+      ],
+      "selection_eligible": true
+    },
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "market": "プライム（内国株式）",
+      "industry": null,
+      "source_types": [
+        "investor"
+      ],
+      "score": 5.8,
+      "kabu_score": 32,
+      "signal": "WATCH",
+      "rsi14": 39.7,
+      "change": 8.21,
+      "volume_ratio": 1.23,
+      "heat_score": 7.0,
+      "selection_basis": [
+        "前日比+8.21%"
+      ],
+      "reason": "前日比+8.21%（話題強度7.0）。",
+      "movement_type": "上昇・動意",
+      "material_summary": "I半導体関連株の高安まちまち) 8位 (48) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、新薬承認期待で株価高騰(F351承認間近との期待 NMPAリストから受理番号削除 過去最高水準への株価上昇) 9位 (40) アドバンテスト(6857) Y K 掲 AIコメント アドバンテスト：日経平均を牽引、力強い値動き！(日経平均への寄与度大 半導体関連株の堅調さ 3万円台での攻防) 10位 (34) フジクラ(5803) Y K 掲 AIコメント フジクラ、値動き激しく需給悪化(為替レートによる下方修正、その後高配当株化 ADRでは下落、信用買残は悪化 保守的な決算と上方修正への期待) (adsbygoogle = window.adsbygoogle || []).push({}); ザラ場の注目ポイント AIにザラ場の概況を聞いてみました。 本日のザラ場は、**半導体関連株**が中心となって活況を",
+      "explanation": {
+        "why_selected": "投資家話題ランキング9位＋当日の話題化",
+        "what_is_happening": "I半導体関連株の高安まちまち) 8位 (48) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、新薬承認期待で株価高騰(F351承認間近との期待 NMPAリストから受理番号削除 過去最高水準への株価上昇) 9位 (40) アドバンテスト(6857) Y K 掲 AIコメント アドバンテスト：日経平均を牽引、力強い値動き！(日経平均への寄与度大 半導体関連株の堅調さ 3万円台での攻防) 10位 (34) フジクラ(5803) Y K 掲 AIコメント フジクラ、値動き激しく需給悪化(為替レートによる下方修正、その後高配当株化 ADRでは下落、信用買残は悪化 保守的な決算と上方修正への期待) (adsbygoogle = window.adsbygoogle || []).push({}); ザラ場の注目ポイント AIにザラ場の概況を聞いてみました。 本日のザラ場は、**半導体関連株**が中心となって活況を",
+        "material_category": "株価上昇・需給/値動き",
+        "score_breakdown": {
+          "source_types": 1,
+          "mentions": 1,
+          "investor_rank": 9
+        }
+      },
+      "research_memo": {
+        "headline": "I半導体関連株の高安まちまち) 8位 (48) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、新薬承認期待で株価高騰(F351承認間近との期待 NMPAリストから受理番号削除 過去最高水準への株価上昇) 9位 (40) アドバンテスト(6857) Y K 掲 AIコメント アドバンテスト：日経平均を牽引、力強い値動き！(日経平均への寄与度大 半導体関連株の堅調さ 3万円台での攻防) 10位 (34) フジクラ(5803) Y K 掲 AIコメント フジクラ、値動き激しく需給悪化(為替レートによる下方修正、その後高配当株化 ADRでは下落、信用買残は悪化 保守的な決算と上方修正への期待) (adsbygoogle = window.adsbygoogle || []).push({}); ザラ場の注目ポイント AIにザラ場の概況を聞いてみました。 本日のザラ場は、**半導体関連株**が中心となって活況を",
+        "summary": "【話題の事実】投資家話題ランキングは9位。情報源は1種類（投資家話題）。同日言及は1件。【材料】I半導体関連株の高安まちまち) 8位 (48) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、新薬承認期待で株価高騰(F351承認間近との期待 NMPAリストから受理番号削除 過去最高水準への株価上昇) 9位 (40) アドバンテスト(6857) Y K 掲 AIコメント アドバンテスト：日経平均を牽引、力強い値動き！(日経平均への寄与度大 半導体関連株の堅調さ 3万円台での攻防) 10位 (34) フジクラ(5803) Y K 掲 AIコメント フジクラ、値動き激しく需給悪化(為替レートによる下方修正、その後高配当株化 ADRでは下落、信用買残は悪化 保守的な決算と上方修正への期待) (adsbygoogle = window.adsbygoogle || []).push({}); ザラ場の注目ポイント AIにザラ場の概況を聞いてみました。 本日のザラ場は、**半導体関連株**が中心となって活況を【値動き確認】株価は前日比+8.21%。出来高は平常比1.2倍。",
+        "why": "【選定理由】外部情報だけで十分な熱量を確認できるかを追加条件で確認したうえで掲載しています。",
+        "category": "株価上昇・需給/値動き",
+        "evidence": [
+          "投資家話題ランキングは9位",
+          "情報源は1種類（投資家話題）",
+          "同日言及は1件",
+          "株価は前日比+8.21%",
+          "出来高は平常比1.2倍"
+        ],
+        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
+        "source_count": 1,
+        "mention_count": 1,
+        "sources": [
+          "投資家話題"
+        ],
+        "detail": "I半導体関連株の高安まちまち) 8位 (48) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、新薬承認期待で株価高騰(F351承認間近との期待 NMPAリストから受理番号削除 過去最高水準への株価上昇) 9位 (40) アドバンテスト(6857) Y K 掲 AIコメント アドバンテスト：日経平均を牽引、力強い値動き！(日経平均への寄与度大 半導体関連株の堅調さ 3万円台での攻防) 10位 (34) フジクラ(5803) Y K 掲 AIコメント フジクラ、値動き激しく需給悪化(為替レートによる下方修正、その後高配当株化 ADRでは下落、信用買残は悪化 保守的な決算と上方修正への期待) (adsbygoogle = window.adsbygoogle || []).push({}); ザラ場の注目ポイント AIにザラ場の概況を聞いてみました。 本日のザラ場は、**半導体関連株**が中心となって活況を",
+        "heat_score": 7.0
+      },
+      "sources": [
         {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "決算の良品計画が上場来高値！ サイゼリヤ値上げ、アパレル再編/日経平均急落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月15日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yWURvR1RsTGJ4T0lWM1R4UXdyek1rSnV6ZjFxUUlVSXFFMGlOc0ViRXpwclpwdWNMNmhMS2lQY1E3SWZ6ZjZFd01xd29rYi1ub0tvZDBqYnlCU0N3ZlgtN09HQzRHMUdOaFRuSE9BQTBKZm5zcnFBU01wTmRnalk?oc=5"
-        },
+          "name": "チャートなび",
+          "type": "investor",
+          "title": "I半導体関連株の高安まちまち) 8位 (48) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、新薬承認期待で株価高騰(F351承認間近との期待 NMPAリストから受理番号削除 過去最高水準への株価上昇) 9位 (40) アドバンテスト(6857) Y K 掲 AIコメント アドバンテスト：日経平均を牽引、力強い値動き！(日経平均への寄与度大 半導体関連株の堅調さ 3万円台での攻防) 10位 (34) フジクラ(5803) Y K 掲 AIコメント フジクラ、値動き激しく需給悪化(為替レートによる下方修正、その後高配当株化 ADRでは下落、信用買残は悪化 保守的な決算と上方修正への期待) (adsbygoogle = window.adsbygoogle || []).push({}); ザラ場の注目ポイント AIにザラ場の概況を聞いてみました。 本日のザラ場は、**半導体関連株**が中心となって活況を",
+          "url": "https://chartnavi.com/scan/wadai/date/_20261203/"
+        }
+      ],
+      "selection_eligible": true
+    },
+    {
+      "code": "4062",
+      "name": "イビデン",
+      "market": "プライム（内国株式）",
+      "industry": null,
+      "source_types": [
+        "investor"
+      ],
+      "score": 8.6,
+      "kabu_score": null,
+      "signal": null,
+      "rsi14": null,
+      "change": null,
+      "volume_ratio": null,
+      "heat_score": 6.0,
+      "selection_basis": [
+        "投資家話題2位以内"
+      ],
+      "reason": "投資家話題2位以内（話題強度6.0）。",
+      "movement_type": "話題集中",
+      "material_summary": "D3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファー",
+      "explanation": {
+        "why_selected": "投資家話題ランキング2位＋当日の話題化",
+        "what_is_happening": "D3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファー",
+        "material_category": "株価上昇・需給/値動き",
+        "score_breakdown": {
+          "source_types": 1,
+          "mentions": 1,
+          "investor_rank": 2
+        }
+      },
+      "research_memo": {
+        "headline": "D3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファー",
+        "summary": "【話題の事実】投資家話題ランキングは2位。情報源は1種類（投資家話題）。同日言及は1件。【材料】D3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファー【値動き確認】日次株価データからの確認材料はありません。",
+        "why": "【選定理由】投資家話題の上位に入り、上記の情報量・材料・値動きの確認がそろったため、当日の注目候補として残しました。",
+        "category": "株価上昇・需給/値動き",
+        "evidence": [
+          "投資家話題ランキングは2位",
+          "情報源は1種類（投資家話題）",
+          "同日言及は1件"
+        ],
+        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
+        "source_count": 1,
+        "mention_count": 1,
+        "sources": [
+          "投資家話題"
+        ],
+        "detail": "D3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファー",
+        "heat_score": 6.0
+      },
+      "sources": [
         {
-          "name": "YouTube検索",
-          "type": "YouTube",
-          "title": "【日経平均急落】6万円割れは買い時なのか／米中間選挙・民主党圧勝でAI相場ついに崩壊？キオクシアの命運／トヨタ・サイゼリヤ・リクルート…半導体以外の注目銘柄《井出真吾の速報解説》 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QVjZzai16ZlI0Qjc3bDNlQ2p0RVJ2M25ORVJSdG9wRERYZ0JRSlpCRHZmOEhaUDBMZmVBUFhqQUNWN2lOd1RIYTVNbVJSc0RINzFNUTZ3?oc=5"
+          "name": "チャートなび",
+          "type": "investor",
+          "title": "D3位返り咲きで株価躍動！(NANDメーカー世界ランキング3位に返り咲き 「東芝流」株主還元への思惑広がる AI逆襲相場の「死角」と材料株祭りの「勝算」) 2位 (82) データセクション(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファー",
+          "url": "https://chartnavi.com/scan/wadai/date/_20261203/"
+        }
+      ],
+      "selection_eligible": true
+    },
+    {
+      "code": "9983",
+      "name": "ファーストリテイリング",
+      "market": "プライム（内国株式）",
+      "industry": null,
+      "source_types": [
+        "investor"
+      ],
+      "score": 8.2,
+      "kabu_score": null,
+      "signal": null,
+      "rsi14": null,
+      "change": null,
+      "volume_ratio": null,
+      "heat_score": 6.0,
+      "selection_basis": [
+        "投資家話題3位以内"
+      ],
+      "reason": "投資家話題3位以内（話題強度6.0）。",
+      "movement_type": "話題集中",
+      "material_summary": "(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファーストリテイリングの下げを半導体株がカバー) 5位 (62) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、PQCで怒涛の急騰劇！(PQC関連で話題沸騰 日中高値",
+      "explanation": {
+        "why_selected": "投資家話題ランキング3位＋当日の話題化",
+        "what_is_happening": "(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファーストリテイリングの下げを半導体株がカバー) 5位 (62) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、PQCで怒涛の急騰劇！(PQC関連で話題沸騰 日中高値",
+        "material_category": "株価上昇・需給/値動き",
+        "score_breakdown": {
+          "source_types": 1,
+          "mentions": 1,
+          "investor_rank": 3
+        }
+      },
+      "research_memo": {
+        "headline": "(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファーストリテイリングの下げを半導体株がカバー) 5位 (62) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、PQCで怒涛の急騰劇！(PQC関連で話題沸騰 日中高値",
+        "summary": "【話題の事実】投資家話題ランキングは3位。情報源は1種類（投資家話題）。同日言及は1件。【材料】(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファーストリテイリングの下げを半導体株がカバー) 5位 (62) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、PQCで怒涛の急騰劇！(PQC関連で話題沸騰 日中高値【値動き確認】日次株価データからの確認材料はありません。",
+        "why": "【選定理由】投資家話題の上位に入り、上記の情報量・材料・値動きの確認がそろったため、当日の注目候補として残しました。",
+        "category": "株価上昇・需給/値動き",
+        "evidence": [
+          "投資家話題ランキングは3位",
+          "情報源は1種類（投資家話題）",
+          "同日言及は1件"
+        ],
+        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
+        "source_count": 1,
+        "mention_count": 1,
+        "sources": [
+          "投資家話題"
+        ],
+        "detail": "(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファーストリテイリングの下げを半導体株がカバー) 5位 (62) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、PQCで怒涛の急騰劇！(PQC関連で話題沸騰 日中高値",
+        "heat_score": 6.0
+      },
+      "sources": [
+        {
+          "name": "チャートなび",
+          "type": "investor",
+          "title": "(3905) Y K 掲 AIコメント データセクション、爆騰からの激しい攻防(オアシスによる大量保有と機関投資家との綱引き 値幅拡大初日の極端な値動きと信用買いの動向 「データセンター」関連銘柄としての将来性への期待と不安) 3位 (72) イビデン(4062) Y K 掲 AIコメント イビデン急騰、AI・半導体ブーム再加速か(AI・半導体ブーム再加速 グーグル170億ドル投資 電線株も強い) 4位 (69) ファーストリテイリング(9983) Y K 掲 AIコメント ユニクロ急落！半導体株が日経平均を牽引(11月既存店売上高は前年比プラス5.3%も利益確定売り優勢 半導体関連株が上昇する中、内需・小売銘柄が売られる展開 日経平均はファーストリテイリングの下げを半導体株がカバー) 5位 (62) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、PQCで怒涛の急騰劇！(PQC関連で話題沸騰 日中高値",
+          "url": "https://chartnavi.com/scan/wadai/date/_20261203/"
         }
       ],
       "selection_eligible": true
