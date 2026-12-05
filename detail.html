@@ -105,6 +105,7 @@ function chartHover(timeframe,index,event){const x=window.__chartStock;if(!x)ret
   }
   const UP='#dc2626',DOWN='#2563eb',FLAT='#94a3b8';
   const segments=[];
+  const transList=[];
   // 脚の色はトレンド状態（up/down/none）の遷移で決める。
   // トレンドが終了した脚はグレーにし、none 区間では安値（高値）が切り上がった（切り下がった）うえで
   // 直近スイング高値（安値）を抜けた脚から赤（青）にする。prevH/prevL は現在の脚の始点より前の直近スイング高値・安値。
@@ -116,28 +117,65 @@ function chartHover(timeframe,index,event){const x=window.__chartStock;if(!x)ret
   let legState='none',prevH=null,prevL=null,directLast=null;
   for(let k=1;k<seq.length;k++){
     const from=seq[k-1],to=seq[k];
-    let color=FLAT;
+    let color=FLAT,trans=null;
     if(to.type==='H'){
       if(legState==='down'){
         if(prevH&&to.v>prevH.v){
-          if(prevL&&from.v>prevL.v){color=UP;legState='up';if(k===seq.length-1)directLast='up';}
+          if(prevL&&from.v>prevL.v){color=UP;legState='up';trans='up';if(k===seq.length-1)directLast='up';}
           else{color=FLAT;legState='none';}
         }
         else color=DOWN;
       }else if(legState==='up')color=UP;
-      else if(prevH&&prevL&&to.v>prevH.v&&from.v>prevL.v){color=UP;legState='up';}
+      else if(prevH&&prevL&&to.v>prevH.v&&from.v>prevL.v){color=UP;legState='up';trans='up';}
     }else{
       if(legState==='up'){
         if(prevL&&to.v<prevL.v){
-          if(prevH&&from.v<prevH.v){color=DOWN;legState='down';if(k===seq.length-1)directLast='down';}
+          if(prevH&&from.v<prevH.v){color=DOWN;legState='down';trans='down';if(k===seq.length-1)directLast='down';}
           else{color=FLAT;legState='none';}
         }
         else color=UP;
       }else if(legState==='down')color=DOWN;
-      else if(prevH&&prevL&&to.v<prevL.v&&from.v<prevH.v){color=DOWN;legState='down';}
+      else if(prevH&&prevL&&to.v<prevL.v&&from.v<prevH.v){color=DOWN;legState='down';trans='down';}
     }
     segments.push({i1:from.i,v1:from.v,i2:to.i,v2:to.v,color,dashed:k===seq.length-1&&legState==='none'});
+    transList.push(trans);
     if(from.type==='H')prevH=from;else prevL=from;
+  }
+  // トレンド線の形成区間の統合（A案）: トレンドが確定した脚（trans）については、
+  // 起点から確定脚の終点までを1本に統合し、途中のピボットは角にしない。
+  // 上昇の起点は、その区間の底（最安の安値ピボット）の後で最初に現れる切り上げ安値のうち、
+  // そこから確定脚の始点まで安値が起点を割り込まないものとする（下降は対称）。
+  // 統合は描画専用で、トレンド判定ラベルは従来どおり確定ピボット列（piv）から決める。
+  const mergedSegs=[];
+  let winStart=0;
+  for(let m=0;m<segments.length;m++){
+    const tr=transList[m];
+    if(tr!=='up'&&tr!=='down'){mergedSegs.push(segments[m]);continue;}
+    const isUp=tr==='up',wantType=isUp?'L':'H';
+    let extIdx=-1;
+    for(let j=winStart;j<=m;j++){
+      if(seq[j].type!==wantType)continue;
+      if(extIdx<0||(isUp?seq[j].v<=seq[extIdx].v:seq[j].v>=seq[extIdx].v))extIdx=j;
+    }
+    let origin=-1;
+    if(extIdx>=0){
+      for(let j=extIdx+1;j<=m&&origin<0;j++){
+        if(seq[j].type!==wantType)continue;
+        if(isUp?seq[j].v<=seq[extIdx].v:seq[j].v>=seq[extIdx].v)continue;
+        let ok=true;
+        for(let t=j;t<=m;t++){
+          if(seq[t].type!==wantType)continue;
+          if(isUp?seq[t].v<seq[j].v:seq[t].v>seq[j].v){ok=false;break;}
+        }
+        if(ok)origin=j;
+      }
+    }
+    if(origin>=0&&origin<m){
+      const basePos=mergedSegs.length-(m-winStart);
+      mergedSegs.splice(basePos+(origin-winStart),m-origin);
+      mergedSegs.push({i1:seq[origin].i,v1:seq[origin].v,i2:segments[m].i2,v2:segments[m].v2,color:isUp?UP:DOWN,dashed:segments[m].dashed});
+    }else mergedSegs.push(segments[m]);
+    winStart=m+1;
   }
   const cH=piv.filter(p=>p.type==='H'),cL=piv.filter(p=>p.type==='L');
   let state='横ばい',stateColor=FLAT;
@@ -151,7 +189,7 @@ function chartHover(timeframe,index,event){const x=window.__chartStock;if(!x)ret
   // 最後の脚で直接確定が起きた場合は、ラベルも新トレンドにする。
   if(directLast==='down'){state='下降トレンド中';stateColor=DOWN;}
   else if(directLast==='up'){state='上昇トレンド中';stateColor=UP;}
-  return {segments,state,stateColor};
+  return {segments:mergedSegs,state,stateColor};
 }
 function chart(x,timeframe='daily'){
   const datasets={daily:x.details?.chart_history||[],weekly:x.details?.chart_history_weekly||[],monthly:x.details?.chart_history_monthly||[]};
