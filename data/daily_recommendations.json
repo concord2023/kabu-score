@@ -1,111 +1,14 @@
 {
-  "updated_at": "2026-12-10T08:23:49.796392+09:00",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11T10:28:50.192268+09:00",
+  "date": "2026-12-11",
   "title": "今日の注目5選",
   "status": "ok",
   "method": "同日公開の投資家話題・ニュース/開示・大量保有・カタリスト・アナリスト・テーマ・YouTubeを複数の検索角度から収集。投資家話題順位、情報源の種類、同日言及数、株価/出来高、具体的材料を組み合わせ、複数のルートのいずれかを満たす銘柄を最大5件表示する。無理に5件へ水増ししない。これはBUY判定ではない。",
   "source_policy": "各記事・動画へのリンクと発信元を保存。外部情報の注目度とkabu-scoreの総合BUY判定は別物として表示する。",
   "errors": [],
-  "candidate_pool": 76,
-  "eligible_count": 13,
+  "candidate_pool": 84,
+  "eligible_count": 12,
   "candidates": [
-    {
-      "code": "8035",
-      "name": "東京エレクトロン",
-      "market": "プライム（内国株式）",
-      "industry": null,
-      "source_types": [
-        "YouTube",
-        "investor",
-        "アナリスト",
-        "ニュース"
-      ],
-      "score": 29.1,
-      "kabu_score": null,
-      "signal": null,
-      "rsi14": null,
-      "change": null,
-      "volume_ratio": null,
-      "heat_score": 12.0,
-      "selection_basis": [
-        "4種類の情報源",
-        "同日8件の言及"
-      ],
-      "reason": "4種類の情報源＋同日8件の言及（話題強度12.0）。",
-      "movement_type": "複数情報源で話題",
-      "material_summary": "OS・鍵管理の基盤展開 既存セキュリティソフトの全切替による需要増) 6位 (52) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、誤認情報で急騰からの全戻し(「承認された品種のカタログ」への掲載は審査受付の一覧 一時2,407円まで上昇後、ほぼ全戻しとなる値動き 承認が近づくF351新薬への期待と株価低迷の乖離) 7位 (35) ソフトバンクグループ(9984) Y K 掲 8位 (35) 東京エレクトロン(8035) Y K 掲 9位 (34) ＮＥ(441A) Y K 掲 10位 (34) メタプラネット(3350) Y K 掲 (adsbygoogle = window.adsbygoogle || []).push({}); 今日の話題 投資家の間で話題になった銘柄やWEBページをAIで速報します。 08:07 東証が取引時間の延長を検討へ 米23時間化に対抗、夕方・早朝視野 - 日本経済新",
-      "explanation": {
-        "why_selected": "投資家話題ランキング7位＋4種類の情報源",
-        "what_is_happening": "OS・鍵管理の基盤展開 既存セキュリティソフトの全切替による需要増) 6位 (52) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、誤認情報で急騰からの全戻し(「承認された品種のカタログ」への掲載は審査受付の一覧 一時2,407円まで上昇後、ほぼ全戻しとなる値動き 承認が近づくF351新薬への期待と株価低迷の乖離) 7位 (35) ソフトバンクグループ(9984) Y K 掲 8位 (35) 東京エレクトロン(8035) Y K 掲 9位 (34) ＮＥ(441A) Y K 掲 10位 (34) メタプラネット(3350) Y K 掲 (adsbygoogle = window.adsbygoogle || []).push({}); 今日の話題 投資家の間で話題になった銘柄やWEBページをAIで速報します。 08:07 東証が取引時間の延長を検討へ 米23時間化に対抗、夕方・早朝視野 - 日本経済新",
-        "material_category": "株価上昇・需給/値動き",
-        "score_breakdown": {
-          "source_types": 4,
-          "mentions": 8,
-          "investor_rank": 7
-        }
-      },
-      "research_memo": {
-        "headline": "OS・鍵管理の基盤展開 既存セキュリティソフトの全切替による需要増) 6位 (52) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、誤認情報で急騰からの全戻し(「承認された品種のカタログ」への掲載は審査受付の一覧 一時2,407円まで上昇後、ほぼ全戻しとなる値動き 承認が近づくF351新薬への期待と株価低迷の乖離) 7位 (35) ソフトバンクグループ(9984) Y K 掲 8位 (35) 東京エレクトロン(8035) Y K 掲 9位 (34) ＮＥ(441A) Y K 掲 10位 (34) メタプラネット(3350) Y K 掲 (adsbygoogle = window.adsbygoogle || []).push({}); 今日の話題 投資家の間で話題になった銘柄やWEBページをAIで速報します。 08:07 東証が取引時間の延長を検討へ 米23時間化に対抗、夕方・早朝視野 - 日本経済新",
-        "summary": "【話題の事実】投資家話題ランキングは7位。情報源は4種類（YouTube・投資家話題・アナリスト・ニュース）。同日言及は8件。【材料】OS・鍵管理の基盤展開 既存セキュリティソフトの全切替による需要増) 6位 (52) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、誤認情報で急騰からの全戻し(「承認された品種のカタログ」への掲載は審査受付の一覧 一時2,407円まで上昇後、ほぼ全戻しとなる値動き 承認が近づくF351新薬への期待と株価低迷の乖離) 7位 (35) ソフトバンクグループ(9984) Y K 掲 8位 (35) 東京エレクトロン(8035) Y K 掲 9位 (34) ＮＥ(441A) Y K 掲 10位 (34) メタプラネット(3350) Y K 掲 (adsbygoogle = window.adsbygoogle || []).push({}); 今日の話題 投資家の間で話題になった銘柄やWEBページをAIで速報します。 08:07 東証が取引時間の延長を検討へ 米23時間化に対抗、夕方・早朝視野 - 日本経済新 / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
-        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "株価上昇・需給/値動き",
-        "evidence": [
-          "投資家話題ランキングは7位",
-          "情報源は4種類（YouTube・投資家話題・アナリスト・ニュース）",
-          "同日言及は8件"
-        ],
-        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
-        "source_count": 4,
-        "mention_count": 8,
-        "sources": [
-          "YouTube",
-          "投資家話題",
-          "アナリスト",
-          "ニュース"
-        ],
-        "detail": "OS・鍵管理の基盤展開 既存セキュリティソフトの全切替による需要増) 6位 (52) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、誤認情報で急騰からの全戻し(「承認された品種のカタログ」への掲載は審査受付の一覧 一時2,407円まで上昇後、ほぼ全戻しとなる値動き 承認が近づくF351新薬への期待と株価低迷の乖離) 7位 (35) ソフトバンクグループ(9984) Y K 掲 8位 (35) 東京エレクトロン(8035) Y K 掲 9位 (34) ＮＥ(441A) Y K 掲 10位 (34) メタプラネット(3350) Y K 掲 (adsbygoogle = window.adsbygoogle || []).push({}); 今日の話題 投資家の間で話題になった銘柄やWEBページをAIで速報します。 08:07 東証が取引時間の延長を検討へ 米23時間化に対抗、夕方・早朝視野 - 日本経済新 / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
-        "heat_score": 12.0
-      },
-      "sources": [
-        {
-          "name": "チャートなび",
-          "type": "investor",
-          "title": "OS・鍵管理の基盤展開 既存セキュリティソフトの全切替による需要増) 6位 (52) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、誤認情報で急騰からの全戻し(「承認された品種のカタログ」への掲載は審査受付の一覧 一時2,407円まで上昇後、ほぼ全戻しとなる値動き 承認が近づくF351新薬への期待と株価低迷の乖離) 7位 (35) ソフトバンクグループ(9984) Y K 掲 8位 (35) 東京エレクトロン(8035) Y K 掲 9位 (34) ＮＥ(441A) Y K 掲 10位 (34) メタプラネット(3350) Y K 掲 (adsbygoogle = window.adsbygoogle || []).push({}); 今日の話題 投資家の間で話題になった銘柄やWEBページをAIで速報します。 08:07 東証が取引時間の延長を検討へ 米23時間化に対抗、夕方・早朝視野 - 日本経済新",
-          "url": "https://chartnavi.com/scan/wadai/date/_20261210/"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYR2ZMQm55c2FpVk5RbkxVUHdyZWV5SWUxaC1wMzFtZjAtRk01ekZwMnROeFJKM0UzdG9XWWotQUx0aC1HRUtERGNVVkhfS0wxUEJpcFBOT1A3MGluRGNQYnpaR2c5eE5KV0c0YW1FUjI5azh1OXJhNkFYbHI2UTA?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORy0yMGk0d3BpR21reDR5UWhOVlB1Tk9NRDhvWXVVdzVid2s5TE0yVlNxc0x5UzltVURVRldPRU1GRnZoYVVnQk1tS0lQNHdrbkpibWxTRENZQ00yeHlCMzJqS1ZXY1B2ZnN6Ujd3elRKbGF0dXhsSkVCQl9QWWJyMDBEYXlvVWY0R05jQWl3?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbktBa3ZWd3BDdmNyaU4tRlMxdDNxeTdhMmhpM2FjMENRWkI3WHpjUVdOX0dZanJVeG5QN0QtcmwtZFFaV1N6MzZxT3NwdnZLYzVDWDBrSHdGUQ?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - media.rakuten-sec.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KTEZCR0czdi1tZ0FZRXhxLXBDdGJ2ZFBiNVRfbFF5Z1huTlhRYTRVTGRkT2hVRHI5dkZBYUR5aVRPNDZtNXRyRUM5RjdZbXFMQlBYZUY0RXQxdw?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：レーザーテック（受注に底打ち感がある）、アドバンテスト（会社予想では今期減益だが、早期回復の可能性がある）、東京エレクトロン（今上期は大幅減益見通しだが、下期から回復へ）、スーパー・マイクロ・コンピューター（新型GPU、CPU搭載サーバーへの需要が強 - media.rakuten-sec.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RczhrNDF0a0U0Z2VUWkdIMWh3TGI0b3hRblZpN0duTHJMajlmZkNNM2hueTVkcVAxc0NiZHl6d2ZHaEswV1FvX1dVZ2k3MFd0UjFHR3o1bDg5dw?oc=5"
-        }
-      ],
-      "selection_eligible": true
-    },
     {
       "code": "9434",
       "name": "ソフトバンク",
@@ -116,7 +19,7 @@
         "テーマ",
         "ニュース"
       ],
-      "score": 34.8,
+      "score": 30.8,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
@@ -125,9 +28,9 @@
       "heat_score": 10.0,
       "selection_basis": [
         "3種類の情報源",
-        "同日14件の言及"
+        "同日12件の言及"
       ],
-      "reason": "3種類の情報源＋同日14件の言及（話題強度10.0）。",
+      "reason": "3種類の情報源＋同日12件の言及（話題強度10.0）。",
       "movement_type": "複数情報源で話題",
       "material_summary": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞",
       "explanation": {
@@ -136,22 +39,22 @@
         "material_category": "投資家の話題・材料",
         "score_breakdown": {
           "source_types": 3,
-          "mentions": 14,
+          "mentions": 12,
           "investor_rank": null
         }
       },
       "research_memo": {
         "headline": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞",
-        "summary": "【話題の事実】情報源は3種類（YouTube・テーマ・ニュース）。同日言及は14件。【材料】今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞 / 赤字のソフトバンクG値を戻す、住友不動産は上方修正＆増配！/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」11月11日号（ダイヤモンド・ザイ） - Yahoo!ニュース / ソフトバンクGが米警備大手の買収検討、三菱電機は鴻海から出資/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月19日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
+        "summary": "【話題の事実】情報源は3種類（YouTube・テーマ・ニュース）。同日言及は12件。【材料】今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞 / 赤字のソフトバンクG値を戻す、住友不動産は上方修正＆増配！/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」11月11日号（ダイヤモンド・ザイ） - Yahoo!ニュース / ソフトバンクGが米警備大手の買収検討、三菱電機は鴻海から出資/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月19日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
         "category": "投資家の話題・材料",
         "evidence": [
           "情報源は3種類（YouTube・テーマ・ニュース）",
-          "同日言及は14件"
+          "同日言及は12件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 3,
-        "mention_count": 14,
+        "mention_count": 12,
         "sources": [
           "YouTube",
           "テーマ",
@@ -194,8 +97,8 @@
         {
           "name": "YouTube検索",
           "type": "YouTube",
-          "title": "【ディフェンシブ株】キオクシア6割安・ソフトバンクG半値なのにライオンは3割高、なぜ？AI半導体から逃げたお金はどこへ向かったのか？熱狂の裏で考える仕込み時【元機関投資家が解説】 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLME9sNWlvald0YXRuU3NIQ1d1VnljRElrUm9YYXlUSXlVR2hOcEJqMTB2MUhzMENzZnNQMFhwQzZTTEM1bGRwLXVsdTdqaWRBVWRFVFp3?oc=5"
+          "title": "日経平均株価 大幅下落/ソフトバンクG 株価急落/アンソロピック 米ナスダックに上場 初値は好発進も米株は下落/株式投資/最新情報｜11月20日(金)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qa21iZHhCWndZdFA1RHVsTEtCYWNaNVRpRngxSG92dm5RbWdKQmNqS3BfRzhtZnYwVG1zcS1aRnRJeTg0RFJmWnI3V0ViNWliVkVnYWRR?oc=5"
         }
       ],
       "selection_eligible": true
@@ -211,7 +114,7 @@
         "テーマ",
         "ニュース"
       ],
-      "score": 26.8,
+      "score": 24.8,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
@@ -220,9 +123,9 @@
       "heat_score": 10.0,
       "selection_basis": [
         "4種類の情報源",
-        "同日9件の言及"
+        "同日8件の言及"
       ],
-      "reason": "4種類の情報源＋同日9件の言及（話題強度10.0）。",
+      "reason": "4種類の情報源＋同日8件の言及（話題強度10.0）。",
       "movement_type": "複数情報源で話題",
       "material_summary": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
       "explanation": {
@@ -231,22 +134,22 @@
         "material_category": "AI・半導体/データセンターテーマ",
         "score_breakdown": {
           "source_types": 4,
-          "mentions": 9,
+          "mentions": 8,
           "investor_rank": null
         }
       },
       "research_memo": {
         "headline": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-        "summary": "【話題の事実】情報源は4種類（YouTube・アナリスト・テーマ・ニュース）。同日言及は9件。【材料】来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン / 業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 金利低下でアドバンテストなど半導体株急伸、霞ヶ関Cは上方修正/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月18日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
+        "summary": "【話題の事実】情報源は4種類（YouTube・アナリスト・テーマ・ニュース）。同日言及は8件。【材料】来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン / 業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 金利低下でアドバンテストなど半導体株急伸、霞ヶ関Cは上方修正/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月18日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
         "category": "AI・半導体/データセンターテーマ",
         "evidence": [
           "情報源は4種類（YouTube・アナリスト・テーマ・ニュース）",
-          "同日言及は9件"
+          "同日言及は8件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 4,
-        "mention_count": 9,
+        "mention_count": 8,
         "sources": [
           "YouTube",
           "アナリスト",
@@ -290,8 +193,102 @@
         {
           "name": "アナリスト・レポート検索",
           "type": "アナリスト",
-          "title": "決算レポート：レーザーテック（受注に底打ち感がある）、アドバンテスト（会社予想では今期減益だが、早期回復の可能性がある）、東京エレクトロン（今上期は大幅減益見通しだが、下期から回復へ）、スーパー・マイクロ・コンピューター（新型GPU、CPU搭載サーバーへの需要が強 - media.rakuten-sec.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RczhrNDF0a0U0Z2VUWkdIMWh3TGI0b3hRblZpN0duTHJMajlmZkNNM2hueTVkcVAxc0NiZHl6d2ZHaEswV1FvX1dVZ2k3MFd0UjFHR3o1bDg5dw?oc=5"
+          "title": "2021年3月期2Q決算レポート：東京エレクトロン（好業績が続く。今期会社予想は小幅上方修正）、アドバンテスト（SoCテスタ受注が順調。会社予想は上方修正） - media.rakuten-sec.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbVI2RUpSbWtEX0FkSnFtR3J6cmhtNUU0YXMxTlduQWRsTlRaaFZuNHNlOU41VmEtbWMwVDB5RUpmajQ5MGFEM1FSdkNFT0Qzb1NmYTNwLXcwUQ?oc=5"
+        }
+      ],
+      "selection_eligible": true
+    },
+    {
+      "code": "8035",
+      "name": "東京エレクトロン",
+      "market": "プライム（内国株式）",
+      "industry": null,
+      "source_types": [
+        "YouTube",
+        "アナリスト",
+        "ニュース"
+      ],
+      "score": 20.5,
+      "kabu_score": null,
+      "signal": null,
+      "rsi14": null,
+      "change": null,
+      "volume_ratio": null,
+      "heat_score": 10.0,
+      "selection_basis": [
+        "3種類の情報源",
+        "同日7件の言及"
+      ],
+      "reason": "3種類の情報源＋同日7件の言及（話題強度10.0）。",
+      "movement_type": "複数情報源で話題",
+      "material_summary": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
+      "explanation": {
+        "why_selected": "3種類の情報源",
+        "what_is_happening": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
+        "material_category": "決算・業績材料",
+        "score_breakdown": {
+          "source_types": 3,
+          "mentions": 7,
+          "investor_rank": null
+        }
+      },
+      "research_memo": {
+        "headline": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
+        "summary": "【話題の事実】情報源は3種類（YouTube・アナリスト・ニュース）。同日言及は7件。【材料】決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
+        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
+        "category": "決算・業績材料",
+        "evidence": [
+          "情報源は3種類（YouTube・アナリスト・ニュース）",
+          "同日言及は7件"
+        ],
+        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
+        "source_count": 3,
+        "mention_count": 7,
+        "sources": [
+          "YouTube",
+          "アナリスト",
+          "ニュース"
+        ],
+        "detail": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
+        "heat_score": 10.0
+      },
+      "sources": [
+        {
+          "name": "ニュース・材料検索",
+          "type": "ニュース",
+          "title": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbktBa3ZWd3BDdmNyaU4tRlMxdDNxeTdhMmhpM2FjMENRWkI3WHpjUVdOX0dZanJVeG5QN0QtcmwtZFFaV1N6MzZxT3NwdnZLYzVDWDBrSHdGUQ?oc=5"
+        },
+        {
+          "name": "ニュース・話題検索",
+          "type": "ニュース",
+          "title": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYR2ZMQm55c2FpVk5RbkxVUHdyZWV5SWUxaC1wMzFtZjAtRk01ekZwMnROeFJKM0UzdG9XWWotQUx0aC1HRUtERGNVVkhfS0wxUEJpcFBOT1A3MGluRGNQYnpaR2c5eE5KV0c0YW1FUjI5azh1OXJhNkFYbHI2UTA?oc=5"
+        },
+        {
+          "name": "ニュース・話題検索",
+          "type": "ニュース",
+          "title": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORy0yMGk0d3BpR21reDR5UWhOVlB1Tk9NRDhvWXVVdzVid2s5TE0yVlNxc0x5UzltVURVRldPRU1GRnZoYVVnQk1tS0lQNHdrbkpibWxTRENZQ00yeHlCMzJqS1ZXY1B2ZnN6Ujd3elRKbGF0dXhsSkVCQl9QWWJyMDBEYXlvVWY0R05jQWl3?oc=5"
+        },
+        {
+          "name": "アナリスト・レポート検索",
+          "type": "アナリスト",
+          "title": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbktBa3ZWd3BDdmNyaU4tRlMxdDNxeTdhMmhpM2FjMENRWkI3WHpjUVdOX0dZanJVeG5QN0QtcmwtZFFaV1N6MzZxT3NwdnZLYzVDWDBrSHdGUQ?oc=5"
+        },
+        {
+          "name": "アナリスト・レポート検索",
+          "type": "アナリスト",
+          "title": "特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - media.rakuten-sec.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KTEZCR0czdi1tZ0FZRXhxLXBDdGJ2ZFBiNVRfbFF5Z1huTlhRYTRVTGRkT2hVRHI5dkZBYUR5aVRPNDZtNXRyRUM5RjdZbXFMQlBYZUY0RXQxdw?oc=5"
+        },
+        {
+          "name": "アナリスト・レポート検索",
+          "type": "アナリスト",
+          "title": "2021年3月期2Q決算レポート：東京エレクトロン（好業績が続く。今期会社予想は小幅上方修正）、アドバンテスト（SoCテスタ受注が順調。会社予想は上方修正） - media.rakuten-sec.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbVI2RUpSbWtEX0FkSnFtR3J6cmhtNUU0YXMxTlduQWRsTlRaaFZuNHNlOU41VmEtbWMwVDB5RUpmajQ5MGFEM1FSdkNFT0Qzb1NmYTNwLXcwUQ?oc=5"
         }
       ],
       "selection_eligible": true
@@ -385,78 +382,81 @@
       "selection_eligible": true
     },
     {
-      "code": "285A",
-      "name": "キオクシアホールディングス",
-      "market": "プライム（内国株式）",
+      "code": "4716",
+      "name": "日本オラクル",
+      "market": "スタンダード（内国株式）",
       "industry": null,
       "source_types": [
-        "アナリスト",
-        "開示"
+        "YouTube",
+        "ニュース"
       ],
-      "score": 8.7,
-      "kabu_score": 41,
-      "signal": "AVOID",
-      "rsi14": 58.1,
-      "change": -5.68,
-      "volume_ratio": 0.78,
-      "heat_score": 10.0,
+      "score": 12.0,
+      "kabu_score": null,
+      "signal": null,
+      "rsi14": null,
+      "change": null,
+      "volume_ratio": null,
+      "heat_score": 8.0,
       "selection_basis": [
         "2種類の情報源",
-        "同日3件の言及",
-        "前日比-5.68%"
+        "同日4件の言及"
       ],
-      "reason": "2種類の情報源＋同日3件の言及＋前日比-5.68%（話題強度10.0）。",
-      "movement_type": "下落・急変",
-      "material_summary": "キオクシアホールディングス(株)【285A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "reason": "2種類の情報源＋同日4件の言及（話題強度8.0）。",
+      "movement_type": "複数情報源で話題",
+      "material_summary": "★本日の【イチオシ決算】 カバー、日本オラクル、古河電 (9月24日) - 株探",
       "explanation": {
         "why_selected": "2種類の情報源",
-        "what_is_happening": "キオクシアホールディングス(株)【285A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "material_category": "投資家の話題・材料",
+        "what_is_happening": "★本日の【イチオシ決算】 カバー、日本オラクル、古河電 (9月24日) - 株探",
+        "material_category": "決算・業績材料",
         "score_breakdown": {
           "source_types": 2,
-          "mentions": 3,
+          "mentions": 4,
           "investor_rank": null
         }
       },
       "research_memo": {
-        "headline": "キオクシアホールディングス(株)【285A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "summary": "【話題の事実】情報源は2種類（アナリスト・開示）。同日言及は3件。【材料】キオクシアホールディングス(株)【285A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / 決算レポート：キオクシアホールディングス（今3Qは業績横ばいの見込みだが、今4Qは再度成長へ） - トウシル / 決算レポート：キオクシアホールディングス（大幅増収増益が続く。株価に極端な割安感がある） - トウシル【値動き確認】株価は前日比-5.68%。出来高は平常比0.8倍。",
+        "headline": "★本日の【イチオシ決算】 カバー、日本オラクル、古河電 (9月24日) - 株探",
+        "summary": "【話題の事実】情報源は2種類（YouTube・ニュース）。同日言及は4件。【材料】★本日の【イチオシ決算】 カバー、日本オラクル、古河電 (9月24日) - 株探 / 小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "投資家の話題・材料",
+        "category": "決算・業績材料",
         "evidence": [
-          "情報源は2種類（アナリスト・開示）",
-          "同日言及は3件",
-          "株価は前日比-5.68%",
-          "出来高は平常比0.8倍"
+          "情報源は2種類（YouTube・ニュース）",
+          "同日言及は4件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 2,
-        "mention_count": 3,
+        "mention_count": 4,
         "sources": [
-          "アナリスト",
-          "開示"
+          "YouTube",
+          "ニュース"
         ],
-        "detail": "キオクシアホールディングス(株)【285A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / 決算レポート：キオクシアホールディングス（今3Qは業績横ばいの見込みだが、今4Qは再度成長へ） - トウシル / 決算レポート：キオクシアホールディングス（大幅増収増益が続く。株価に極端な割安感がある） - トウシル",
-        "heat_score": 10.0
+        "detail": "★本日の【イチオシ決算】 カバー、日本オラクル、古河電 (9月24日) - 株探 / 小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+        "heat_score": 8.0
       },
       "sources": [
         {
-          "name": "大量保有・開示検索",
-          "type": "開示",
-          "title": "キオクシアホールディングス(株)【285A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOU3YwRUZ4SlBqZWpnMkVFSVE2d0R2Q0pfVmRaV29JdGpBWm0xWnEzNGxoSlNPbHFVVUU4N1doN2hXcTlTeHltZ2VUVmFhMlBSd3c?oc=5"
+          "name": "ニュース・材料検索",
+          "type": "ニュース",
+          "title": "★本日の【イチオシ決算】 カバー、日本オラクル、古河電 (9月24日) - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vOE84ay13TXVSY0N5V014dTZnSG13MXpFbHQxNDJDRlBTSWEyNlAzNjRuejRXekVJaUR2UkUzLW1YZkJOQkpWMEp0MHZMVWk0YVlmSjdNSUNNaTkxY014RQ?oc=5"
         },
         {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：キオクシアホールディングス（今3Qは業績横ばいの見込みだが、今4Qは再度成長へ） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TclJ3dWI2alZWV2taOVZiMnNHTUxhTENoM3lNT1YtRWRKdW81MkUtWmlTOGhmZDkyeVdFYm5OSU93RzZjTVJVVDJSSXZEdnNFRWQybnJ2eWU2UQ?oc=5"
+          "name": "ニュース・話題検索",
+          "type": "ニュース",
+          "title": "小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSm9JTmJCZm9YMHlwUzlqZmk0Mkl5V0doRl83RWF5Ql9hR25xdFhiQ2dCdHZRck1QajE2OGw5ZUl2RmVwUEJfMlljblhDVTg3dmpjLWdWOWI1RFhjbURmXzR4cXpuTS1fSXBYcTllV2k4dnZIclNiQkZLYlRod1MzbnVtNVhIVkhmaWJSWk1n?oc=5"
         },
         {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：キオクシアホールディングス（大幅増収増益が続く。株価に極端な割安感がある） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wTzBxd0VHNGN5MmQyTVFSNzJud1VHVm9kSlNLNHh1Y3RMa3loXzl6aDlBQWRNam5CWEVnM2ZZd09IQzFnbGFmT2hJNlhtWkpybGhQZ2wxR2RMZw?oc=5"
+          "name": "ニュース・話題検索",
+          "type": "ニュース",
+          "title": "小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VlFSemZlcENkMExadmlMTUx1YnIyMDNGU1VOaklxNHRaWm5rcDJTWnItUWw3UVFEcGlxYjBQM05OX1RnVFJmeF9ELUcyMkNVZDRWakNfaDE0cWVkYnRWc1E3ZGlpQmd4NjBfZmU2WFN3UENGcFcyX3d1VmtfUWc?oc=5"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "【ライブ】東京海上HDと米バークシャーと提携/日経平均株価 続く乱高下/日本板硝子 株式の非公開化を検討/日本オラクル決算など/株式投資/最新情報｜3月24日(火)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GRXBRY0doM3lCUkZvTlhZX0ZuWENLc0xndGNlX3UwRk5wc09pa2FGeHlQX0FvU2FnMmxIcFBwelNSSGFNSlVVeEk3N1RhamRUODJNTEl3?oc=5"
         }
       ],
       "selection_eligible": true
