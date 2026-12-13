@@ -167,6 +167,15 @@ function chartHover(timeframe,index,event){const x=window.__chartStock;if(!x)ret
           if(seq[t].type!==wantType)continue;
           if(isUp?seq[t].v<seq[j].v:seq[t].v>seq[j].v){ok=false;break;}
         }
+        // 統合区間の包絡条件: 区間内の反対側ピボットが確定先の極値を超える場合は
+        // その区間は一つの形成とはみなさず、起点候補を次へ送る。
+        // （例: 天井を付けた後の反発確定で、天井より前の安値切り上げを起点にしない）
+        if(ok){
+          for(let t=j+1;t<m;t++){
+            if(seq[t].type===wantType)continue;
+            if(isUp?seq[t].v>segments[m].v2:seq[t].v<segments[m].v2){ok=false;break;}
+          }
+        }
         if(ok)origin=j;
       }
     }
