@@ -104,7 +104,7 @@ def weekly_metrics(rows):
     return result
 
 
-def classify_regime(rows, candle_signal=None, breakout_signal=None):
+def classify_regime(rows, candle_signal=None, breakout_signal=None, dow=None):
     wm = weekly_metrics(rows)
     vals = [_close(r) for r in rows]
     vals = [x for x in vals if x is not None]
@@ -222,6 +222,16 @@ def classify_regime(rows, candle_signal=None, breakout_signal=None):
         stabilized = (ret1 is not None and ret1 > 0 and ret5 is not None and ret5 >= -5 and
                       ((ret20 is not None and ret20 < 0) or (vs20 is not None and vs20 > 0)))
         candle_confirmed = bool(candle_signal and candle_signal.get('status') == '大底反転サイン')
+        # ローソク足の形が出ない底でも、週足ダウが下降トレンド中から
+        # 転換していれば反転確認の代替として認める（直近4週以内の転換）。
+        weekly_dow = (dow or {}).get('weekly') or {}
+        dow_reversal_confirmed = (
+            weekly_dow.get('prev_state') == '下降トレンド中'
+            and weekly_dow.get('state') != '下降トレンド中'
+            and weekly_dow.get('bars_since_transition') is not None
+            and weekly_dow.get('bars_since_transition') <= 4
+        )
+        candle_confirmed = candle_confirmed or dow_reversal_confirmed
         if stabilized and candle_confirmed and vs20 is not None and vs20 >= 0:
             state = 'DOWNTREND_REVERSAL_CONFIRMED'
             reason = '週足は下向きだが、日足が20日MAを回復し、大底反転ローソク足も確認。反転確認済み。'
@@ -282,7 +292,12 @@ def _buy_proximity(checks, signal, eligible=True):
     return stage, ratio
 
 
-def _decision_result(signal, reason, missing, checks, signal_type, eligible=True):
+def _decision_result(signal, reason, missing, checks, signal_type, eligible=True, dow=None):
+    # 週足・月足ともダウ下降トレンド中のBUYは長期トレンドへの逆行として警告する
+    # （格下げはしない。理由文で見える化する）。
+    if signal == 'BUY_CANDIDATE' and dow:
+        if (dow.get('weekly') or {}).get('state') == '下降トレンド中' and (dow.get('monthly') or {}).get('state') == '下降トレンド中':
+            reason += ' ⚠️ただし週足・月足ともダウ理論は下降トレンド中で、長期トレンドには逆行しています。'
     stage, proximity = _buy_proximity(checks, signal, eligible=eligible)
     return {
         'signal': signal,
@@ -294,6 +309,16 @@ def _decision_result(signal, reason, missing, checks, signal_type, eligible=True
         'buy_proximity': round(proximity, 2),
         'signal_type': signal_type,
     }
+
+
+def _dow_reversal_confirmed(stock):
+    weekly_dow = ((stock.get('dow') or {}).get('weekly')) or {}
+    return (
+        weekly_dow.get('prev_state') == '下降トレンド中'
+        and weekly_dow.get('state') != '下降トレンド中'
+        and weekly_dow.get('bars_since_transition') is not None
+        and weekly_dow.get('bars_since_transition') <= 4
+    )
 
 
 def decide(stock, regime):
@@ -324,7 +349,7 @@ def decide(stock, regime):
         candle=stock.get('candle_signal') or {}
         if candle.get('status') in ('大底反転サイン','反転サイン'):
             reason += f" 🕯️{candle.get('status')}"
-        return _decision_result(signal, reason, missing, checks, 'RANGE_BREAKOUT')
+        return _decision_result(signal, reason, missing, checks, 'RANGE_BREAKOUT', dow=stock.get('dow'))
 
     # 2) Very strict multi-timeframe bottom branch.
     # Weekly RSI<=30 is combined with either a monthly MACD golden cross or a
@@ -337,9 +362,48 @@ def decide(stock, regime):
         ]
         signal='BUY_CANDIDATE'
         reason='厳格な大底候補サイン。週足RSI30以下に加え、月足MACDがゴールデンクロス、またはGC手前でMACDとシグナルの差（ヒストグラム）が2か月連続で縮小。通常の押し目BUYとは別系統の長期底打ち候補として扱う。'
-        return _decision_result(signal, reason, [], checks, 'MONTHLY_BOTTOM')
+        return _decision_result(signal, reason, [], checks, 'MONTHLY_BOTTOM', dow=stock.get('dow'))
 
-    # 2) Bottom-reversal branch. Being positive on the day alone is NOT enough.
+    # 2) Dow-theory uptrend confirmation route. 大底からの上昇トレンド確定は
+    # 安全な買い場候補。トレンド終了そのものは買いサインにしない（保有中なら
+    # 売り検討の材料としてアイコン/詳細カードで表示する）。
+    dow = stock.get('dow') or {}
+    dow_route = None
+    weekly_dow = dow.get('weekly') or {}
+    monthly_dow = dow.get('monthly') or {}
+    weekly_confirmed = (weekly_dow.get('state') == '上昇トレンド中'
+                        and weekly_dow.get('bars_since_transition') is not None
+                        and weekly_dow.get('bars_since_transition') <= 4)
+    monthly_confirmed = (monthly_dow.get('state') == '上昇トレンド中'
+                         and monthly_dow.get('bars_since_transition') is not None
+                         and monthly_dow.get('bars_since_transition') <= 3)
+    if weekly_confirmed or monthly_confirmed:
+        vs20 = _f(regime.get('daily_vs20'))
+        rsi = _f(stock.get('rsi14'))
+        other_ok = (monthly_dow.get('state') != '下降トレンド中') if weekly_confirmed else (weekly_dow.get('state') != '下降トレンド中')
+        other_label = '月足ダウが下降トレンド中でない' if weekly_confirmed else '週足ダウが下降トレンド中でない'
+        other_value = monthly_dow.get('state') if weekly_confirmed else weekly_dow.get('state')
+        event_label = (f"週足ダウ上昇トレンド確定（{weekly_dow.get('bars_since_transition')}週前）" if weekly_confirmed
+                       else f"月足ダウ上昇トレンド確定（{monthly_dow.get('bars_since_transition')}か月前）")
+        dow_checks = [
+            {'label': 'ダウ上昇トレンド確定（直近）', 'ok': True, 'value': event_label, 'rule': '週足4週以内または月足3か月以内に上昇トレンド中へ転換'},
+            {'label': other_label, 'ok': bool(other_ok), 'value': other_value, 'rule': '反対側の時間軸が下降トレンド中でないこと'},
+            {'label': '20日MA回復（終値が20日MA以上）', 'ok': vs20 is not None and vs20 >= 0, 'value': vs20, 'rule': '20日MA乖離>=0%'},
+            {'label': 'RSIが過熱していない', 'ok': rsi is not None and rsi < 70, 'value': rsi, 'rule': 'RSI<70'},
+        ]
+        dow_missing = [c['label'] for c in dow_checks if not c['ok']]
+        if not dow_missing:
+            dow_route = _decision_result(
+                'BUY_CANDIDATE',
+                f"ダウ理論の上昇トレンド確定型。{event_label}で、反対側の時間軸も下降トレンド中ではなく、日足は20日MA上、RSIも過熱していません。大底からの上昇確定を確認した買い候補。",
+                [], dow_checks, 'DOW_UPTREND_CONFIRMED', dow=dow)
+            return dow_route
+        dow_route = _decision_result(
+            'WATCH',
+            f"ダウ理論の上昇トレンド確定直後（{event_label}）だが、買い条件未達。未達/確認待ち: " + ' / '.join(dow_missing),
+            dow_missing, dow_checks, 'DOW_UPTREND_CONFIRMED', dow=dow)
+
+    # 3) Bottom-reversal branch. Being positive on the day alone is NOT enough.
     if regime['regime'] in ('DOWNTREND_REVERSAL_WAIT','DOWNTREND_REVERSAL_CONFIRMED'):
         candle = stock.get('candle_signal') or {}
         vs20 = _f(regime.get('daily_vs20'))
@@ -350,13 +414,16 @@ def decide(stock, regime):
             # BUYの最終ゲート。条件一覧に載せないと「3/3成立なのにBUY接近」の
             # 理由が見えなくなるため、未達条件として明示する。
             ('20日MA回復（終値が20日MA以上）', vs20 is not None and vs20 >= 0, vs20, '20日MA乖離>=0%'),
-            ('ローソク足の大底反転確認', candle.get('status') == '大底反転サイン', candle.get('status') or 'なし', '大底圏での反転パターン＋当日確認（大底反転サイン）'),
+            ('大底反転確認（ローソク足／週足ダウ転換）',
+             candle.get('status') == '大底反転サイン' or _dow_reversal_confirmed(stock),
+             candle.get('status') if candle.get('status') == '大底反転サイン' else ('週足ダウ下降トレンド中から転換' if _dow_reversal_confirmed(stock) else (candle.get('status') or 'なし')),
+             '大底反転サイン、または週足ダウが直近4週以内に下降トレンド中から転換'),
         ]
         for label, ok, value, rule in conds:
             checks.append({'label': label, 'ok': bool(ok), 'value': value, 'rule': rule})
             if not ok: missing.append(label)
-        if regime['regime'] == 'DOWNTREND_REVERSAL_CONFIRMED' and not missing and candle.get('status') == '大底反転サイン':
-            signal='BUY_CANDIDATE'; reason='下降トレンド中だが、20日MA回復・大底反転サイン・反転条件を確認した暫定買い候補。'
+        if regime['regime'] == 'DOWNTREND_REVERSAL_CONFIRMED' and not missing:
+            signal='BUY_CANDIDATE'; reason='下降トレンド中だが、20日MA回復・大底反転確認・反転条件を確認した暫定買い候補。'
         else:
             signal='WATCH'
             reason='下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: ' + ' / '.join(missing)
@@ -479,6 +546,9 @@ def decide(stock, regime):
     else:
         signal='INSUFFICIENT'; reason='データ不足。'
 
+    # ダウ上昇確定直後で通常ルートがWATCHなら、ダウ条件の未達表示を優先する。
+    if signal == 'WATCH' and dow_route is not None:
+        return dow_route
     candle=stock.get('candle_signal') or {}
     if candle.get('status') in ('大底反転サイン','反転サイン'):
         reason += f" 🕯️{candle.get('status')}：{candle.get('reason','')}"
@@ -493,4 +563,4 @@ def decide(stock, regime):
         'RANGE_TRANSITION':'RANGE_TRANSITION',
         'DOWNTREND_CONTINUED':'DOWNTREND_CONTINUED',
     }.get(regime.get('regime'), 'UNKNOWN')
-    return _decision_result(signal, reason, missing, checks, signal_type, eligible=regime.get('regime') not in ('DOWNTREND_CONTINUED', 'INSUFFICIENT'))
+    return _decision_result(signal, reason, missing, checks, signal_type, eligible=regime.get('regime') not in ('DOWNTREND_CONTINUED', 'INSUFFICIENT'), dow=stock.get('dow'))

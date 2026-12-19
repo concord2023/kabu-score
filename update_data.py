@@ -353,7 +353,7 @@ def main():
                 s = calc(rows, breadth_cache, supply_info)
                 target_date = rows[0]['date']
 
-            regime = classify_regime(rows, s.get('candle_signal'), s.get('breakout_signal'))
+            regime = classify_regime(rows, s.get('candle_signal'), s.get('breakout_signal'), dow=s.get('dow'))
             # The decision model uses recent lows/support levels to distinguish
             # a healthy deep pullback from a broken trend. Keep raw rows internal
             # to the decision step only; never serialize them into stocks.json.
