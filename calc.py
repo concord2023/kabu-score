@@ -10,6 +10,7 @@ import statistics
 from indicators import (
     bollinger, bollinger_sigma_position, bollinger_signal, breadth_points,
     breakout_signal, build_period_chart_history, candle_reversal_signals,
+    dow_trend_state,
     macd_series, monthly_closes, monthly_macd_bottom_signal, pct,
     relative_points, rsi14, signal_icons, weekly_closes,
 )
@@ -169,7 +170,10 @@ def calc(rows, breadth_info=None, supply_info=None):
     momentum_text = '反発' if change is not None and change > 0 else '下落' if change is not None and change < 0 else '横ばい'
     candle_signal = candle_reversal_signals(rows)
     breakout = breakout_signal(rows)
-    icons = signal_icons(candle_signal, breakout, supply_info, vr, change, d20, r5, range_position60, rsi, rsi_weekly, bb_daily_signal, bb_weekly_signal, monthly_bottom)
+    chart_history_weekly = build_period_chart_history(rows, 'weekly', 60)
+    chart_history_monthly = build_period_chart_history(rows, 'monthly', 36)
+    dow = dow_trend_state(chart_history_weekly, chart_history_monthly)
+    icons = signal_icons(candle_signal, breakout, supply_info, vr, change, d20, r5, range_position60, rsi, rsi_weekly, bb_daily_signal, bb_weekly_signal, monthly_bottom, dow=dow)
 
     # Keep a compact recent history for the UI chart.  The chart is intentionally
     # presentation data only; decisions continue to use the full calculation above.
@@ -234,8 +238,6 @@ def calc(rows, breadth_info=None, supply_info=None):
             'macd_hist': round(macd_hist_values[idx], 3) if idx < len(macd_hist_values) else None,
         })
     chart_history.reverse()
-    chart_history_weekly = build_period_chart_history(rows, 'weekly', 60)
-    chart_history_monthly = build_period_chart_history(rows, 'monthly', 36)
 
     return {
         'date': rows[0].get('date'), 'price': close,
@@ -290,6 +292,7 @@ def calc(rows, breadth_info=None, supply_info=None):
         'data_points': len(vals), 'rows_received': len(rows),
         'candle_signal': candle_signal,
         'breakout_signal': breakout,
+        'dow': dow,
         'signal_icons': icons,
         'chart_history': chart_history,
         'chart_history_weekly': chart_history_weekly,
