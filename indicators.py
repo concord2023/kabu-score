@@ -14,7 +14,7 @@ import statistics
 def pct(a, b):
     return ((a / b) - 1) * 100 if a is not None and b not in (None, 0) else None
 
-def signal_icons(candle_signal, breakout, supply_info, volume_ratio, price_change, vs20, ret5, range_position60, rsi_daily=None, rsi_weekly=None, bb_daily=None, bb_weekly=None, monthly_bottom=None):
+def signal_icons(candle_signal, breakout, supply_info, volume_ratio, price_change, vs20, ret5, range_position60, rsi_daily=None, rsi_weekly=None, bb_daily=None, bb_weekly=None, monthly_bottom=None, dow=None):
     """Expose independent technical/supply clues as icons.
 
     These are clues, not recommendations. Each icon can light independently;
@@ -111,6 +111,35 @@ def signal_icons(candle_signal, breakout, supply_info, volume_ratio, price_chang
     for bb in (bb_daily, bb_weekly):
         if bb:
             icons.append(bb)
+
+    # Dow-theory trend context (weekly/monthly). Trend confirmation from a
+    # bottom is a buy clue; trend end / downtrend confirmation is a
+    # sell-consideration warning for holders, not a buy signal.
+    dw = dow or {}
+    for tf, unit, recent in (('weekly', '週', 2), ('monthly', 'か月', 2)):
+        info = dw.get(tf) or {}
+        state = info.get('state'); ago = info.get('bars_since_transition')
+        prev = info.get('prev_state')
+        if state == '上昇トレンド中' and ago is not None and ago <= recent:
+            icons.append({
+                'code': f'DOW_{tf.upper()}_UP_CONFIRMED', 'icon': '📐',
+                'label': f"{'週足' if tf=='weekly' else '月足'}ダウ上昇確定",
+                'strength': 'strong',
+                'reason': f"{'週足' if tf=='weekly' else '月足'}ダウ理論が{ago}{unit}前に上昇トレンド確定（{prev}→上昇トレンド中）。大底からの上昇確定は安全な買い場候補。"
+            })
+        elif state in ('上昇トレンド終了', '下降トレンド中') and prev in ('上昇トレンド中', '上昇トレンド終了') and ago is not None and ago <= recent:
+            icons.append({
+                'code': f'DOW_{tf.upper()}_SELL_WATCH', 'icon': '📉',
+                'label': f"{'週足' if tf=='weekly' else '月足'}ダウ{state}",
+                'strength': 'medium',
+                'reason': f"{'週足' if tf=='weekly' else '月足'}ダウ理論が{ago}{unit}前に{prev}→{state}。保有中なら売りを検討する局面。"
+            })
+    if (dw.get('weekly') or {}).get('state') == '下降トレンド中' and (dw.get('monthly') or {}).get('state') == '下降トレンド中':
+        icons.append({
+            'code': 'DOW_BOTH_DOWN', 'icon': '⚠️', 'label': '週月ダウ下降中',
+            'strength': 'medium',
+            'reason': '週足・月足ともダウ理論は下降トレンド中。買いサインが出ても長期トレンドには逆行している。'
+        })
 
     # Overextension warning is useful beside positive clues.
     if vs20 is not None and vs20 >= 15:
@@ -870,3 +899,156 @@ def build_period_chart_history(rows, timeframe, limit):
             })
         out.append(out_row)
     return list(reversed(out))
+
+
+def _dow_state_at(bars):
+    """detail.html dowTheory と同じピボット検出・状態ラベル（bars は古い順）。
+
+    状態は確定ピボットの直近2つの高値・安値の切り上げ/切り下げで決める。
+    上昇トレンド終了/下降トレンド終了は、トレンドの形は残るが終値が
+    直近ピボット安値/高値を割った/超えた状態。トレンド終了そのものは
+    買いサインではなく、保有中なら売り検討の材料として扱う。
+    """
+    highs = [float(r['high']) for r in bars]
+    lows = [float(r['low']) for r in bars]
+    closes = [float(r['close']) for r in bars]
+    n = len(bars)
+    if n < 5:
+        return '横ばい'
+
+    def arg_ext(frm, to, typ):
+        best = -1
+        for i in range(frm + 1, to + 1):
+            if best < 0 or (highs[i] >= highs[best] if typ == 'H' else lows[i] <= lows[best]):
+                best = i
+        return best
+
+    piv = []
+    seq = []
+    direction = None
+    cand = -1
+    start = 1
+    hi_c = lo_c = 0
+    for i in range(1, n):
+        if highs[i] >= highs[hi_c]:
+            hi_c = i
+        if lows[i] <= lows[lo_c]:
+            lo_c = i
+        trig_up = lo_c < i and highs[i] > highs[lo_c]
+        trig_dn = hi_c < i and lows[i] < lows[lo_c]
+        if not trig_up and not trig_dn:
+            continue
+        if trig_up and (not trig_dn or lo_c <= hi_c):
+            if hi_c < lo_c:
+                piv.append({'i': hi_c, 'type': 'H', 'v': highs[hi_c]})
+            piv.append({'i': lo_c, 'type': 'L', 'v': lows[lo_c]})
+            direction = 'up'
+            cand = arg_ext(lo_c, i, 'H')
+        else:
+            if lo_c < hi_c:
+                piv.append({'i': lo_c, 'type': 'L', 'v': lows[lo_c]})
+            piv.append({'i': hi_c, 'type': 'H', 'v': highs[hi_c]})
+            direction = 'down'
+            cand = arg_ext(hi_c, i, 'L')
+        start = i + 1
+        break
+    if direction is None:
+        if hi_c == lo_c:
+            seq = [{'i': hi_c, 'type': 'H', 'v': highs[hi_c]}]
+        elif hi_c < lo_c:
+            seq = [{'i': hi_c, 'type': 'H', 'v': highs[hi_c]}, {'i': lo_c, 'type': 'L', 'v': lows[lo_c]}]
+        else:
+            seq = [{'i': lo_c, 'type': 'L', 'v': lows[lo_c]}, {'i': hi_c, 'type': 'H', 'v': highs[hi_c]}]
+    else:
+        for i in range(start, n):
+            if direction == 'down':
+                if highs[i] > highs[cand]:
+                    pc = cand
+                    piv.append({'i': pc, 'type': 'L', 'v': lows[pc]})
+                    direction = 'up'
+                    cand = arg_ext(pc, i, 'H')
+                elif lows[i] <= lows[cand]:
+                    cand = i
+            else:
+                if lows[i] < lows[cand]:
+                    pc = cand
+                    piv.append({'i': pc, 'type': 'H', 'v': highs[pc]})
+                    direction = 'down'
+                    cand = arg_ext(pc, i, 'L')
+                elif highs[i] >= highs[cand]:
+                    cand = i
+        seq = piv + [{'i': cand, 'type': 'L' if direction == 'down' else 'H',
+                      'v': lows[cand] if direction == 'down' else highs[cand]}]
+
+    leg = 'none'
+    prev_h = prev_l = None
+    direct_last = None
+    for k in range(1, len(seq)):
+        frm, to = seq[k - 1], seq[k]
+        if to['type'] == 'H':
+            if leg == 'down':
+                if prev_h and to['v'] > prev_h['v']:
+                    if prev_l and frm['v'] > prev_l['v']:
+                        leg = 'up'
+                        if k == len(seq) - 1:
+                            direct_last = 'up'
+                    else:
+                        leg = 'none'
+            elif leg == 'none' and prev_h and prev_l and to['v'] > prev_h['v'] and frm['v'] > prev_l['v']:
+                leg = 'up'
+        else:
+            if leg == 'up':
+                if prev_l and to['v'] < prev_l['v']:
+                    if prev_h and frm['v'] < prev_h['v']:
+                        leg = 'down'
+                        if k == len(seq) - 1:
+                            direct_last = 'down'
+                    else:
+                        leg = 'none'
+            elif leg == 'none' and prev_h and prev_l and to['v'] < prev_l['v'] and frm['v'] < prev_h['v']:
+                leg = 'down'
+        if frm['type'] == 'H':
+            prev_h = frm
+        else:
+            prev_l = frm
+
+    ch = [x for x in piv if x['type'] == 'H']
+    cl = [x for x in piv if x['type'] == 'L']
+    state = '横ばい'
+    if len(ch) >= 2 and len(cl) >= 2:
+        hh = ch[-1]['v'] > ch[-2]['v']
+        hl = cl[-1]['v'] > cl[-2]['v']
+        lh = ch[-1]['v'] < ch[-2]['v']
+        ll = cl[-1]['v'] < cl[-2]['v']
+        if hh and hl:
+            state = '上昇トレンド終了' if closes[-1] < cl[-1]['v'] else '上昇トレンド中'
+        elif lh and ll:
+            state = '下降トレンド終了' if closes[-1] > ch[-1]['v'] else '下降トレンド中'
+    if direct_last == 'down':
+        state = '下降トレンド中'
+    elif direct_last == 'up':
+        state = '上昇トレンド中'
+    return state
+
+
+def _dow_trend_info(bars):
+    """現在のダウ状態と直近の転換（何本前・何から何へ）を返す。bars は古い順。"""
+    if not bars or len(bars) < 5:
+        return {'state': '横ばい', 'prev_state': None, 'bars_since_transition': None, 'transition_date': None}
+    states = [_dow_state_at(bars[:end]) if end >= 5 else '横ばい' for end in range(1, len(bars) + 1)]
+    info = {'state': states[-1], 'prev_state': None, 'bars_since_transition': None, 'transition_date': None}
+    for i in range(len(bars) - 1, 0, -1):
+        if states[i] != states[i - 1]:
+            info['prev_state'] = states[i - 1]
+            info['bars_since_transition'] = len(bars) - 1 - i
+            info['transition_date'] = bars[i].get('date')
+            break
+    return info
+
+
+def dow_trend_state(weekly_bars, monthly_bars):
+    """週足・月足のダウ理論トレンド状態（表示と判定の文脈用）。"""
+    return {
+        'weekly': _dow_trend_info(weekly_bars or []),
+        'monthly': _dow_trend_info(monthly_bars or []),
+    }
