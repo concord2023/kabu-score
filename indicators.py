@@ -319,7 +319,7 @@ def relative_points(x):
     if x <= -2: return 3
     return 0
 
-def candle_reversal_signals(rows):
+def _candle_reversal_signals_day(rows):
     """Detect bottom/reversal candlesticks conservatively.
 
     A candlestick by itself is NOT a bottom signal.  "大底反転" is only
@@ -516,6 +516,125 @@ def candle_reversal_signals(rows):
         'drawdown60': round(dd60, 1) if dd60 is not None else None,
         'ret20': round(ret20, 1) if ret20 is not None else None,
     }
+
+# 大底反転サインの有効期間（営業日）。サイン成立日と同日に20日MA回復まで
+# 揃うことは稀で、同日成立だけをBUYゲートにするとほぼ発火しないため、
+# 成立後この期間はサイン有効とする。候補（底値圏＋パターン）から確認
+# （陽線で値幅の上側）までの猶予も同じ期間。ただし成立（候補）日の安値を
+# 終値で割ったら底割れとして即無効にする。
+CANDLE_SIGN_GRACE_DAYS = 10
+CANDLE_SIGN_VALID_DAYS = 10
+
+
+def candle_reversal_signals(rows):
+    """大底反転サインに有効期間を持たせた判定。
+
+    rows は新しい順。当日の判定に加え、過去 CANDLE_SIGN_GRACE_DAYS +
+    CANDLE_SIGN_VALID_DAYS 営業日を走査し、
+    - サインが成立した日から CANDLE_SIGN_VALID_DAYS 営業日以内
+    - 候補が出てから CANDLE_SIGN_GRACE_DAYS 営業日以内に確認が出て成立し、
+      その日から CANDLE_SIGN_VALID_DAYS 営業日以内
+    のどちらかで、成立（候補）日の安値を終値で割っていなければ、
+    現在も大底反転サイン成立中として扱う。
+    """
+    base = _candle_reversal_signals_day(rows)
+    if not rows or base.get('status') == 'データ不足':
+        return base
+
+    def num(v):
+        try:
+            return float(v) if v is not None else None
+        except (TypeError, ValueError):
+            return None
+
+    def md(date):
+        parts = str(date or '').split('-')
+        return f"{int(parts[1])}/{int(parts[2])}" if len(parts) == 3 else str(date or '')
+
+    def fmt(v):
+        t = f"{v:,.2f}"
+        return t.rstrip('0').rstrip('.') if '.' in t else t
+
+    horizon = CANDLE_SIGN_GRACE_DAYS + CANDLE_SIGN_VALID_DAYS
+    # offset 0 = 当日。古い日から順に候補→成立の状態遷移をたどる。
+    offsets = list(range(min(horizon, len(rows) - 1), -1, -1))
+    day_status = {}
+    for k in offsets:
+        day_status[k] = _candle_reversal_signals_day(rows[k:]) if k else base
+
+    candidate = None  # (offset, floor_low, date)
+    events = []  # (offset, floor_low, sign_date, candidate_date or None)
+    for k in offsets:
+        status = day_status[k].get('status')
+        lows = [num(rows[k].get('low'))]
+        if k + 1 < len(rows):
+            lows.append(num(rows[k + 1].get('low')))
+        lows = [x for x in lows if x is not None]
+        floor = min(lows) if lows else None
+        if status == '大底反転サイン':
+            events.append((k, floor, rows[k].get('date'), None))
+            candidate = None
+        elif status == '大底反転候補':
+            candidate = (k, floor, rows[k].get('date'))
+        elif candidate is not None:
+            cand_offset, cand_floor, cand_date = candidate
+            close = num(rows[k].get('close'))
+            if cand_offset - k > CANDLE_SIGN_GRACE_DAYS or (close is not None and cand_floor is not None and close < cand_floor):
+                candidate = None
+            else:
+                o, h, l, c = (num(rows[k].get(x)) for x in ('open', 'high', 'low', 'close'))
+                if None not in (o, h, l, c) and c > o and c >= l + (h - l) * 0.60:
+                    events.append((k, cand_floor, rows[k].get('date'), cand_date))
+                    candidate = None
+
+    for sign_offset, floor, sign_date, cand_date in reversed(events):
+        if sign_offset > CANDLE_SIGN_VALID_DAYS:
+            continue
+        # 成立日から当日まで、安値（底）を終値で割っていないこと。
+        broken = False
+        for k in range(sign_offset, -1, -1):
+            close = num(rows[k].get('close'))
+            if close is not None and floor is not None and close < floor:
+                broken = True
+                break
+        if broken:
+            continue
+        if sign_offset == 0 and cand_date is None:
+            base = dict(base)
+            base['sign_date'] = sign_date
+            base['sign_floor'] = floor
+            base['reason'] = (base.get('reason', '') +
+                f" サインは成立から{CANDLE_SIGN_VALID_DAYS}営業日有効です"
+                f"（成立日の安値{fmt(floor)}円を終値で割ると無効）。" if floor is not None else base.get('reason', ''))
+            return base
+        result = dict(base)
+        result['status'] = '大底反転サイン'
+        result['strength'] = '強'
+        result['sign_date'] = sign_date
+        result['sign_floor'] = floor
+        if day_status[sign_offset].get('patterns'):
+            result['patterns'] = day_status[sign_offset]['patterns']
+            result['recent_patterns'] = day_status[sign_offset]['patterns']
+        floor_text = f"成立（候補）日の安値{fmt(floor)}円を終値で割ると無効" if floor is not None else '底割れで無効'
+        if cand_date:
+            result['reason'] = (
+                f"{md(cand_date)}に底値圏で反転パターンが出て大底反転候補となり、"
+                f"{md(sign_date)}の陽線確認（終値が値幅の上側）で大底反転サインが成立しました。"
+                f"成立から{CANDLE_SIGN_VALID_DAYS}営業日の有効期間内で、底は割れていません（{floor_text}）。")
+        else:
+            result['reason'] = (
+                f"{md(sign_date)}に大底反転サインが成立し、成立から{CANDLE_SIGN_VALID_DAYS}営業日の"
+                f"有効期間内で、底は割れていません（{floor_text}）。")
+        return result
+
+    if base.get('status') == '大底反転候補':
+        base = dict(base)
+        base['reason'] = (base.get('reason', '') +
+            f" 確認（陽線で終値が値幅の上側）が{CANDLE_SIGN_GRACE_DAYS}営業日以内に出れば"
+            "大底反転サイン成立となり、成立から"
+            f"{CANDLE_SIGN_VALID_DAYS}営業日有効です（候補日の安値を終値で割ると無効）。")
+    return base
+
 
 def breakout_signal(rows):
     """Detect a recent range breakout primarily from price action.
