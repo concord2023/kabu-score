@@ -54,5 +54,7 @@ _ghash = _hashlib.sha256(_json.dumps(_gout, ensure_ascii=False, sort_keys=True).
 # Hash updated 2026-12-19: candlestick explanation texts (reason/confirmation/
 # zone_reason) were rewritten in plain language with concrete dates/prices.
 # Verified that only those three text fields differ from the previous output.
-assert _ghash == '04fd28444fabef508ff223ed1d2eb3e44b9ab7a2e786fc97442e89177e7c5f31', _ghash
+# Hash updated 2026-12-19: calc() now includes weekly/monthly Dow-theory
+# trend state ('dow' key). Verified that only that key was added.
+assert _ghash == '9d60565e1fb70ed66bed312bfe1e7772cbdce00ec1ae8ca741efc0e8010b79e8', _ghash
 print('CALC GOLDEN OUTPUT OK: sha256 matches pre-refactor fixture')
