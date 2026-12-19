@@ -1,4 +1,4 @@
-const CACHE='kabu-score-v56-zigzag-envelope';
+const CACHE='kabu-score-v57-candle-explain';
 const CORE=['./','./index.html','./signals.html','./detail.html','./recommendations.html','./bottom.html','./daily_recommendations.html','./manifest.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

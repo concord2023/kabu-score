@@ -361,6 +361,16 @@ def candle_reversal_signals(rows):
     current = cs[0]
     prev = cs[1] if len(cs) > 1 else None
     patterns = []
+    evidence = {}
+
+    def fmt(v):
+        t = f"{v:,.2f}"
+        return t.rstrip('0').rstrip('.') if '.' in t else t
+
+    def md(c):
+        d = str(c.get('date') or '')
+        parts = d.split('-')
+        return f"{int(parts[1])}/{int(parts[2])}" if len(parts) == 3 else d
 
     # Pattern detection is intentionally strict.  The current/previous
     # 2 sessions are enough; older patterns are stale for a daily alert.
@@ -372,17 +382,32 @@ def candle_reversal_signals(rows):
                 and c['upper'] <= max(c['body'] * 0.6, c['range'] * 0.10) \
                 and c['close'] >= c['low'] + c['range'] * 0.65:
             patterns.append(('hammer', 'ハンマー'))
+            evidence.setdefault('hammer',
+                f"{md(c)}は下ヒゲの長い足で、安値{fmt(c['low'])}円まで売られた後に"
+                f"終値{fmt(c['close'])}円まで買い戻されました（下ヒゲが値幅の{c['lower'] / c['range'] * 100:.0f}%）")
         if p and p['bear'] and c['bull'] and c['open'] <= p['close'] and c['close'] >= p['open'] \
                 and c['body'] >= c['range'] * 0.45:
             patterns.append(('bullish_engulfing', '陽線の包み足'))
+            evidence.setdefault('bullish_engulfing',
+                f"{md(p)}の陰線（始値{fmt(p['open'])}円→終値{fmt(p['close'])}円）を、"
+                f"{md(c)}の陽線（始値{fmt(c['open'])}円→終値{fmt(c['close'])}円）が包みました")
         if p and p['bear'] and c['bull'] and c['close'] > (p['open'] + p['close']) / 2 \
                 and c['close'] < p['open'] and c['body'] >= c['range'] * 0.30:
             patterns.append(('piercing', '切り返し'))
+            evidence.setdefault('piercing',
+                f"{md(p)}の陰線の中心{fmt((p['open'] + p['close']) / 2)}円より上まで、"
+                f"{md(c)}の陽線が戻しました（終値{fmt(c['close'])}円）")
         if p and abs(c['low'] / p['low'] - 1) <= 0.003 and c['bull'] and c['close'] >= c['open'] + c['body'] * 0.5:
             patterns.append(('tweezer_bottom', '毛抜き底'))
+            evidence.setdefault('tweezer_bottom',
+                f"{md(p)}の安値{fmt(p['low'])}円と{md(c)}の安値{fmt(c['low'])}円がほぼ同じ水準で止まり、"
+                f"{md(c)}は陽線で終値{fmt(c['close'])}円まで戻しました。同じ下値で2回売りが止まった形です")
         if p and i == 0 and p['bear'] and p['body'] > p['range'] * 0.45 and c['bull'] \
                 and c['close'] > (p['open'] + p['close']) / 2:
             patterns.append(('morning_star', '明けの明星型'))
+            evidence.setdefault('morning_star',
+                f"{md(p)}の大きな陰線の後、{md(c)}の陽線がその中心{fmt((p['open'] + p['close']) / 2)}円より上まで"
+                f"戻しました（終値{fmt(c['close'])}円）")
 
     # Deduplicate.
     unique = []
@@ -395,7 +420,7 @@ def candle_reversal_signals(rows):
     # A bottom zone requires BOTH proximity to a recent low and evidence of
     # a meaningful prior decline.  The old OR-based rule was too permissive.
     bottom_zone = False
-    zone_reason = '大底圏の条件を満たしていない'
+    zone_reason = '底値圏（大きな下落後で直近安値に近い位置）ではない'
     decline_context = False
     pos20 = pos60 = dd60 = ret20 = None
     if len(closes) >= 21:
@@ -414,39 +439,66 @@ def candle_reversal_signals(rows):
         else:
             bottom_zone = decline_context and pos20 is not None and pos20 <= 8
         if bottom_zone:
-            zone_reason = '大きな下落後で、直近安値に近い底値圏'
+            zone_reason = '大きな下落の後で、直近安値に近い底値圏にある'
 
     # Confirmation is based on the current candle itself, not on reclaiming
     # the previous day's high.  This keeps the bottom/reversal check anchored
     # to the broader 20/60-day decline context instead of making the signal
     # depend on a single immediately preceding day's price.
     confirmed = bool(current and current['bull'] and current['close'] >= current['low'] + current['range'] * 0.60)
-    confirmation = ('反転方向の値動きを確認（当日陽線・終値が値幅の上側）'
-                    if confirmed else
-                    ('反発の形はあるが、当日の反転方向は弱い' if current and current['bull']
-                     else '当日は陰線。反転方向の確認待ち'))
+    if current is None:
+        confirmation = '本日の値動きは確認できません'
+    elif confirmed:
+        confirmation = (f"本日（{md(current)}）も陽線で、終値{fmt(current['close'])}円は当日の値幅"
+                        f"（安値{fmt(current['low'])}〜高値{fmt(current['high'])}円）の上側で引けており、"
+                        "反転方向の動きが続いています")
+    elif current['bull']:
+        confirmation = (f"本日（{md(current)}）は陽線ですが、終値{fmt(current['close'])}円は当日の値幅の下側にあり、"
+                        "反転の勢いはまだ弱いです")
+    else:
+        confirmation = f"本日（{md(current)}）は陰線（終値{fmt(current['close'])}円）で、反転方向の確認はまだ取れていません"
+
+    # Explanation text: show the actual dates/prices that triggered the
+    # pattern, why it is (or is not) treated as a major-bottom reversal,
+    # and today's confirmation, in plain language with numbers.
+    facts = []
+    if ret20 is not None:
+        facts.append(f"20日騰落率は{ret20:+.1f}%")
+    if pos60 is not None:
+        facts.append(f"60日安値からは+{pos60:.1f}%離れた位置")
+    elif pos20 is not None:
+        facts.append(f"20日安値からは+{pos20:.1f}%離れた位置")
+    if bottom_zone and dd60 is not None and pos60 is not None:
+        context = (f"株価は60日高値から{dd60:.1f}%下がり、60日安値から+{pos60:.1f}%の位置にある"
+                   "底値圏のため、大底反転として扱います")
+    elif bottom_zone:
+        context = "株価は直近安値に近い底値圏にあるため、大底反転として扱います"
+    else:
+        context = ("ただし底値圏（大きな下落後で直近安値に近い位置）ではありません"
+                   + (f"（{'、'.join(facts)}）" if facts else "")
+                   + "。大底反転ではなく、短期の下値支持の確認として扱います")
+    codes = [x['code'] for x in unique]
+    # 明けの明星型は切り返しの強い形で、根拠の説明が重なるため片方に絞る。
+    if 'morning_star' in codes and 'piercing' in codes:
+        codes.remove('piercing')
+    evidence_text = '。'.join(evidence[code] for code in codes if code in evidence)
 
     if not unique:
         status = 'なし'
         strength = '—'
-        reason = '直近2営業日に明確な強い反転ローソク足なし。'
+        reason = '直近2営業日に、底打ちを示す強いローソク足の形（ハンマー・陽線の包み足・毛抜き底など）は出ていません。'
     elif bottom_zone:
         # Do not call an unconfirmed candle a "signal".  It is a candidate.
-        if confirmed:
-            status = '大底反転サイン'
-            strength = '強'
-            reason = f"{', '.join(x['label'] for x in unique)}。{zone_reason}。{confirmation}。"
-        else:
-            status = '大底反転候補'
-            strength = '中'
-            reason = f"{', '.join(x['label'] for x in unique)}。{zone_reason}。{confirmation}。"
+        status = '大底反転サイン' if confirmed else '大底反転候補'
+        strength = '強' if confirmed else '中'
+        reason = f"{evidence_text}。{context}。{confirmation}。"
     else:
         # Avoid the vague label "反転サイン". Show the actual detected
         # candle pattern(s) so the user can tell what triggered the clue.
         labels = '・'.join(x['label'] for x in unique)
         status = labels
         strength = '中' if confirmed else '弱'
-        reason = f"{labels}。ただし大底圏の条件は未達。{confirmation}。"
+        reason = f"{evidence_text}。{context}。{confirmation}。"
 
     return {
         'status': status,

@@ -51,5 +51,8 @@ while len(_grows) < 400:
 _grows = list(reversed(_grows))
 _gout = ud.calc(_grows, breadth_info={'breadth': {'6d': 55.0, '10d': 54.0, '15d': 53.0, '25d': 52.0}}, supply_info=None)
 _ghash = _hashlib.sha256(_json.dumps(_gout, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-assert _ghash == 'c447f0d8fe5934d3731e9c86c69b10b8de2543e60d786e2fab9908d54673af16', _ghash
+# Hash updated 2026-12-19: candlestick explanation texts (reason/confirmation/
+# zone_reason) were rewritten in plain language with concrete dates/prices.
+# Verified that only those three text fields differ from the previous output.
+assert _ghash == '04fd28444fabef508ff223ed1d2eb3e44b9ab7a2e786fc97442e89177e7c5f31', _ghash
 print('CALC GOLDEN OUTPUT OK: sha256 matches pre-refactor fixture')
