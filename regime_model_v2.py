@@ -341,20 +341,25 @@ def decide(stock, regime):
 
     # 2) Bottom-reversal branch. Being positive on the day alone is NOT enough.
     if regime['regime'] in ('DOWNTREND_REVERSAL_WAIT','DOWNTREND_REVERSAL_CONFIRMED'):
+        candle = stock.get('candle_signal') or {}
+        vs20 = _f(regime.get('daily_vs20'))
         conds = [
             ('75日MAより5%以上下', vs75 is not None and vs75 <= -5, vs75, 'vs75<=-5%'),
             ('5日騰落率が-5%以上', ret5 is not None and ret5 >= -5, ret5, '5日騰落率>=-5%'),
-            ('10日騰落率が-10%以上', ret10 is not None and ret10 >= -10, ret10, '10日騰落率>=-10%')
+            ('10日騰落率が-10%以上', ret10 is not None and ret10 >= -10, ret10, '10日騰落率>=-10%'),
+            # BUYの最終ゲート。条件一覧に載せないと「3/3成立なのにBUY接近」の
+            # 理由が見えなくなるため、未達条件として明示する。
+            ('20日MA回復（終値が20日MA以上）', vs20 is not None and vs20 >= 0, vs20, '20日MA乖離>=0%'),
+            ('ローソク足の大底反転確認', candle.get('status') == '大底反転サイン', candle.get('status') or 'なし', '大底圏での反転パターン＋当日確認（大底反転サイン）'),
         ]
         for label, ok, value, rule in conds:
             checks.append({'label': label, 'ok': bool(ok), 'value': value, 'rule': rule})
             if not ok: missing.append(label)
-        candle = stock.get('candle_signal') or {}
         if regime['regime'] == 'DOWNTREND_REVERSAL_CONFIRMED' and not missing and candle.get('status') == '大底反転サイン':
             signal='BUY_CANDIDATE'; reason='下降トレンド中だが、20日MA回復・大底反転サイン・反転条件を確認した暫定買い候補。'
         else:
             signal='WATCH'
-            reason='下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: ' + (' / '.join(missing) if missing else '大底反転確認または20日MA回復')
+            reason='下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: ' + ' / '.join(missing)
     elif regime['regime'] == 'UPTREND_PULLBACK':
         # Pullback is NOT a breakout setup.  We deliberately moved the
         # primary entry reference from 20MA to the more commonly watched
@@ -449,10 +454,11 @@ def decide(stock, regime):
         else:
             reason='レンジ・転換監視。終値での上限ブレイクと突破水準維持などの価格条件を確認する。出来高増加は参考材料で、必須条件ではない。'
         checks=[
-            {'label':'レンジ上限に接近','ok':distance is not None and distance >= -3.0,'value':distance,'rule':'20日レンジ上限から-2.0%以上'},
+            {'label':'レンジ上限に接近','ok':distance is not None and distance >= -3.0,'value':distance,'rule':'20日レンジ上限から-3.0%以上'},
             {'label':'終値でブレイク目安を超える','ok':False,'value':trigger,'rule':f'終値{trigger:.0f}円以上' if trigger is not None else 'レンジ上限+0.5%を終値突破'},
             {'label':'突破水準を維持','ok':False,'value':bo.get('held'),'rule':'ブレイク後もレンジ上限以上を維持'},
         ]
+        missing=[c['label'] for c in checks if not c['ok']]
     elif regime['regime'] == 'DOWNTREND_CONTINUED':
         candle = stock.get('candle_signal') or {}
         weekly_rsi = _f(stock.get('rsi14_weekly'))
