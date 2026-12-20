@@ -901,6 +901,121 @@ def build_period_chart_history(rows, timeframe, limit):
     return list(reversed(out))
 
 
+def _dow_pivots_new(bars):
+    """前バー比較方式のダウ理論ピボット検出（detail.html dowPivotsNew と同一）。
+
+    上昇脚は高値切り上げで極値を更新し、安値切り下げバーで天井を確定して
+    下降脚へ移る。はらみ足では天井を確定して保留とし、はらみ範囲を抜けた
+    方向へ次の脚を開始する（下降脚は対称）。包み足は進行方向の順序で処理
+    する（下降中は安値→高値、上昇中は高値→安値）。
+    戻り値: (確定ピボット列 [(i, type, v)], 未確定終端 or None, 現在方向)
+    """
+    n = len(bars)
+    if n == 0:
+        return [], None, 'none'
+    H = [float(b['high']) for b in bars]
+    L = [float(b['low']) for b in bars]
+    piv = []
+    dir_ = None
+    extreme = None
+    pend = None
+    i = 1
+    while i < n and dir_ is None:
+        hh = H[i] > H[i-1]
+        ll = L[i] < L[i-1]
+        if hh and not ll:
+            lo = min(range(i), key=lambda k: L[k])
+            piv.append((lo, 'L', L[lo]))
+            dir_ = 'up'
+            extreme = (i, 'H', H[i])
+        elif ll and not hh:
+            hi = max(range(i), key=lambda k: H[k])
+            piv.append((hi, 'H', H[hi]))
+            dir_ = 'down'
+            extreme = (i, 'L', L[i])
+        elif hh and ll:
+            if float(bars[i]['close']) >= float(bars[i]['open']):
+                piv.append((i, 'L', L[i]))
+                dir_ = 'up'
+                extreme = (i, 'H', H[i])
+            else:
+                piv.append((i, 'H', H[i]))
+                dir_ = 'down'
+                extreme = (i, 'L', L[i])
+        i += 1
+    if dir_ is None:
+        return piv, None, 'none'
+    while i < n:
+        hh = H[i] > H[i-1]
+        ll = L[i] < L[i-1]
+        inside = (not hh) and (not ll)
+        outside = hh and ll
+        if dir_ == 'up':
+            if outside:
+                if H[i] > extreme[2]:
+                    extreme = (i, 'H', H[i])
+                piv.append(extreme)
+                dir_ = 'down'
+                extreme = (i, 'L', L[i])
+            elif ll:
+                piv.append(extreme)
+                dir_ = 'down'
+                extreme = (i, 'L', L[i])
+            elif inside:
+                piv.append(extreme)
+                dir_ = 'pending'
+                pend = {'pivot': extreme, 'hi': H[i], 'lo': L[i]}
+                extreme = None
+            elif H[i] > extreme[2]:
+                extreme = (i, 'H', H[i])
+        elif dir_ == 'down':
+            if outside:
+                if L[i] < extreme[2]:
+                    extreme = (i, 'L', L[i])
+                piv.append(extreme)
+                dir_ = 'up'
+                extreme = (i, 'H', H[i])
+            elif hh:
+                piv.append(extreme)
+                dir_ = 'up'
+                extreme = (i, 'H', H[i])
+            elif inside:
+                piv.append(extreme)
+                dir_ = 'pending'
+                pend = {'pivot': extreme, 'hi': H[i], 'lo': L[i]}
+                extreme = None
+            elif L[i] < extreme[2]:
+                extreme = (i, 'L', L[i])
+        else:  # pending
+            if H[i] > pend['hi'] and not ll:
+                if pend['pivot'][1] == 'H':
+                    piv.pop()
+                dir_ = 'up'
+                extreme = (i, 'H', H[i])
+                pend = None
+            elif L[i] < pend['lo'] and not hh:
+                if pend['pivot'][1] == 'L':
+                    piv.pop()
+                dir_ = 'down'
+                extreme = (i, 'L', L[i])
+                pend = None
+            elif outside:
+                if pend['pivot'][1] == 'H':
+                    piv[-1] = (i, 'H', H[i])
+                    dir_ = 'down'
+                    extreme = (i, 'L', L[i])
+                else:
+                    piv[-1] = (i, 'L', L[i])
+                    dir_ = 'up'
+                    extreme = (i, 'H', H[i])
+                pend = None
+            else:
+                pend['hi'] = max(pend['hi'], H[i])
+                pend['lo'] = min(pend['lo'], L[i])
+        i += 1
+    return piv, extreme, dir_
+
+
 def _dow_state_at(bars):
     """detail.html dowTheory と同じピボット検出・状態ラベル（bars は古い順）。
 
@@ -909,127 +1024,23 @@ def _dow_state_at(bars):
     直近ピボット安値/高値を割った/超えた状態。トレンド終了そのものは
     買いサインではなく、保有中なら売り検討の材料として扱う。
     """
-    highs = [float(r['high']) for r in bars]
-    lows = [float(r['low']) for r in bars]
-    closes = [float(r['close']) for r in bars]
-    n = len(bars)
-    if n < 5:
+    if len(bars) < 5:
         return '横ばい'
-
-    def arg_ext(frm, to, typ):
-        best = -1
-        for i in range(frm + 1, to + 1):
-            if best < 0 or (highs[i] >= highs[best] if typ == 'H' else lows[i] <= lows[best]):
-                best = i
-        return best
-
-    piv = []
-    seq = []
-    direction = None
-    cand = -1
-    start = 1
-    hi_c = lo_c = 0
-    for i in range(1, n):
-        if highs[i] >= highs[hi_c]:
-            hi_c = i
-        if lows[i] <= lows[lo_c]:
-            lo_c = i
-        trig_up = lo_c < i and highs[i] > highs[lo_c]
-        trig_dn = hi_c < i and lows[i] < lows[lo_c]
-        if not trig_up and not trig_dn:
-            continue
-        if trig_up and (not trig_dn or lo_c <= hi_c):
-            if hi_c < lo_c:
-                piv.append({'i': hi_c, 'type': 'H', 'v': highs[hi_c]})
-            piv.append({'i': lo_c, 'type': 'L', 'v': lows[lo_c]})
-            direction = 'up'
-            cand = arg_ext(lo_c, i, 'H')
-        else:
-            if lo_c < hi_c:
-                piv.append({'i': lo_c, 'type': 'L', 'v': lows[lo_c]})
-            piv.append({'i': hi_c, 'type': 'H', 'v': highs[hi_c]})
-            direction = 'down'
-            cand = arg_ext(hi_c, i, 'L')
-        start = i + 1
-        break
-    if direction is None:
-        if hi_c == lo_c:
-            seq = [{'i': hi_c, 'type': 'H', 'v': highs[hi_c]}]
-        elif hi_c < lo_c:
-            seq = [{'i': hi_c, 'type': 'H', 'v': highs[hi_c]}, {'i': lo_c, 'type': 'L', 'v': lows[lo_c]}]
-        else:
-            seq = [{'i': lo_c, 'type': 'L', 'v': lows[lo_c]}, {'i': hi_c, 'type': 'H', 'v': highs[hi_c]}]
-    else:
-        for i in range(start, n):
-            if direction == 'down':
-                if highs[i] > highs[cand]:
-                    pc = cand
-                    piv.append({'i': pc, 'type': 'L', 'v': lows[pc]})
-                    direction = 'up'
-                    cand = arg_ext(pc, i, 'H')
-                elif lows[i] <= lows[cand]:
-                    cand = i
-            else:
-                if lows[i] < lows[cand]:
-                    pc = cand
-                    piv.append({'i': pc, 'type': 'H', 'v': highs[pc]})
-                    direction = 'down'
-                    cand = arg_ext(pc, i, 'L')
-                elif highs[i] >= highs[cand]:
-                    cand = i
-        seq = piv + [{'i': cand, 'type': 'L' if direction == 'down' else 'H',
-                      'v': lows[cand] if direction == 'down' else highs[cand]}]
-
-    leg = 'none'
-    prev_h = prev_l = None
-    direct_last = None
-    for k in range(1, len(seq)):
-        frm, to = seq[k - 1], seq[k]
-        if to['type'] == 'H':
-            if leg == 'down':
-                if prev_h and to['v'] > prev_h['v']:
-                    if prev_l and frm['v'] > prev_l['v']:
-                        leg = 'up'
-                        if k == len(seq) - 1:
-                            direct_last = 'up'
-                    else:
-                        leg = 'none'
-            elif leg == 'none' and prev_h and prev_l and to['v'] > prev_h['v'] and frm['v'] > prev_l['v']:
-                leg = 'up'
-        else:
-            if leg == 'up':
-                if prev_l and to['v'] < prev_l['v']:
-                    if prev_h and frm['v'] < prev_h['v']:
-                        leg = 'down'
-                        if k == len(seq) - 1:
-                            direct_last = 'down'
-                    else:
-                        leg = 'none'
-            elif leg == 'none' and prev_h and prev_l and to['v'] < prev_l['v'] and frm['v'] < prev_h['v']:
-                leg = 'down'
-        if frm['type'] == 'H':
-            prev_h = frm
-        else:
-            prev_l = frm
-
-    ch = [x for x in piv if x['type'] == 'H']
-    cl = [x for x in piv if x['type'] == 'L']
-    state = '横ばい'
-    if len(ch) >= 2 and len(cl) >= 2:
-        hh = ch[-1]['v'] > ch[-2]['v']
-        hl = cl[-1]['v'] > cl[-2]['v']
-        lh = ch[-1]['v'] < ch[-2]['v']
-        ll = cl[-1]['v'] < cl[-2]['v']
-        if hh and hl:
-            state = '上昇トレンド終了' if closes[-1] < cl[-1]['v'] else '上昇トレンド中'
-        elif lh and ll:
-            state = '下降トレンド終了' if closes[-1] > ch[-1]['v'] else '下降トレンド中'
-    if direct_last == 'down':
-        state = '下降トレンド中'
-    elif direct_last == 'up':
-        state = '上昇トレンド中'
-    return state
-
+    piv, _extreme, _dir = _dow_pivots_new(bars)
+    ch = [p for p in piv if p[1] == 'H']
+    cl = [p for p in piv if p[1] == 'L']
+    if len(ch) < 2 or len(cl) < 2:
+        return '横ばい'
+    hh = ch[-1][2] > ch[-2][2]
+    hl = cl[-1][2] > cl[-2][2]
+    lh = ch[-1][2] < ch[-2][2]
+    ll = cl[-1][2] < cl[-2][2]
+    close = float(bars[-1]['close'])
+    if hh and hl:
+        return '上昇トレンド終了' if close < cl[-1][2] else '上昇トレンド中'
+    if lh and ll:
+        return '下降トレンド終了' if close > ch[-1][2] else '下降トレンド中'
+    return '横ばい'
 
 def _dow_trend_info(bars):
     """現在のダウ状態と直近の転換（何本前・何から何へ）を返す。bars は古い順。"""
