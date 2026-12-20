@@ -34,76 +34,70 @@ ${metric('株価',d.price)}${metric('前日比',d.change,'%',cls(d.change))}${me
 ${metric('5日騰落率',d.ret5,'%',cls(d.ret5))}${metric('10日騰落率',d.ret10,'%',cls(d.ret10))}${rsiMetric('RSI日足(14)',d.rsi14)}${rsiMetric('RSI週足(14)',d.rsi14_weekly)}
 ${metric('需給',ss,'',supplyClass(ss))}${metric('信用倍率',s.credit_ratio,'倍')}${metric('買い残 前週比',s.buy_change)}${metric('銘柄−日経',d.relative_strength,'%',cls(d.relative_strength))}
 </div>${bo.status&&bo.status!=='なし'&&bo.status!=='データ不足'?`<div class="candle" style="background:#eff6ff;border-color:#bfdbfe"><strong>📈 ${esc(bo.status)}（${esc(bo.strength||'—')}）</strong><div class="confirm">${esc(bo.reason||'')}</div></div>`:''}${c.status&&c.status!=='なし'&&c.status!=='データ不足'?`<div class="candle"><strong>🕯️ ${esc(c.status)}（${esc(c.strength||'—')}）</strong><div>${(c.patterns||[]).map(v=>`<span class="pattern">${esc(v.label)}</span>`).join('')}</div><div class="confirm">${esc(c.reason||'')}</div></div>`:''}`}
-function chartHover(timeframe,index,event){const x=window.__chartStock;if(!x)return;const h=(timeframe==='daily'?x.details?.chart_history:timeframe==='weekly'?x.details?.chart_history_weekly:x.details?.chart_history_monthly)||[];const r=h[index];if(!r)return;const wrap=document.querySelector('.chartwrap');const tip=document.getElementById('chart-hover-wrap');const line=document.getElementById('chart-crosshair-html');if(!wrap||!tip||!line)return;const w=820,left=58,right=16,profileW=(timeframe==='daily'||timeframe==='weekly')?112:0,plotRight=w-right-profileW;const xPos=left+(h.length-1?index/(h.length-1):0)*(plotRight-left);const H=Number(wrap.dataset.chartH)||300;const fmt=(v,d=2)=>v==null||!Number.isFinite(Number(v))?'—':Number(v).toFixed(d);const ma1=r.ma5,ma2=timeframe==='weekly'?r.ma13:r.ma25,ma3=timeframe==='weekly'?r.ma26:r.ma75;const rows=[`<b>${esc(String(r.date||''))}</b>`,`始値 ${fmt(r.open)} / 高値 ${fmt(r.high)} / 安値 ${fmt(r.low)} / 終値 ${fmt(r.close)}`,`出来高 ${Number.isFinite(Number(r.volume))?Number(r.volume).toLocaleString('ja-JP'):'—'}`,`MA ${fmt(ma1)} / ${fmt(ma2)} / ${fmt(ma3)}`,`RSI ${fmt(r.rsi14,1)} / MACD ${fmt(r.macd,3)} / Signal ${fmt(r.macd_signal,3)} / Hist ${fmt(r.macd_hist,3)}`];tip.innerHTML=rows.join('<br>');tip.style.display='block';const wrapRect=wrap.getBoundingClientRect();const svgRect=document.querySelector('.chartsvg')?.getBoundingClientRect();const scaleX=svgRect&&svgRect.width?svgRect.width/w:1;const lineLeft=(xPos*scaleX)+(svgRect?svgRect.left-wrapRect.left:0);line.style.left=Math.max(0,Math.min(wrapRect.width-1,lineLeft))+'px';line.style.height=Math.max(H*scaleX,wrapRect.height)+'px';line.style.display='block';}function chartHoverAt(event,timeframe){const target=event.currentTarget;const x=window.__chartStock;if(!target||!x)return;const h=(timeframe==='daily'?x.details?.chart_history:timeframe==='weekly'?x.details?.chart_history_weekly:x.details?.chart_history_monthly)||[];if(!h.length)return;const rect=target.getBoundingClientRect();const clientX=event.clientX??(event.touches&&event.touches[0]?.clientX);if(!Number.isFinite(clientX))return;const ratio=Math.max(0,Math.min(1,(clientX-rect.left)/rect.width));const index=Math.max(0,Math.min(h.length-1,Math.round(ratio*(h.length-1))));chartHover(timeframe,index,event);}function hideChartHover(){const tip=document.getElementById('chart-hover-wrap');const line=document.getElementById('chart-crosshair-html');if(line)line.style.display='none';}function initChartHover(timeframe){const x=window.__chartStock;if(!x)return;const h=(timeframe==='daily'?x.details?.chart_history:timeframe==='weekly'?x.details?.chart_history_weekly:x.details?.chart_history_monthly)||[];if(h.length)chartHover(timeframe,h.length-1);}function dowTheory(h){
-  const closes=h.map(r=>Number(r.close)),highs=h.map(r=>Number(r.high)),lows=h.map(r=>Number(r.low));
-  // ピボット検出は逐次ルールに一本化する: バーを先頭からたどり、方向と候補の極値バーを保持する。
-  // 下降方向では安値を更新するたびに底候補をそのバーへ移し、底候補バーの高値を後のバーが
-  // 上抜けたら、底候補の安値をピボットとして確定して上へ反転する（天井側は対称）。
-  // 同値の極値は後のバーを優先する（候補は <= / >= で移す）。1本のバーが候補バーの反対側を
-  // 抜けた場合は、そのバーの安値・高値の更新より反転を優先する。
-  // 初期は方向なしで天井・底の両候補を追跡し、先に反転条件が成立した側の候補を最初の
-  // ピボットとする（同一バーで両側が成立したら候補バーが早い方、同点なら底側を優先）。
-  // その際、それより前に現れた反対側の極値があれば先頭ピボットとして前に置く。
-  // 系列の最後に残った候補の極値が未確定の終端になり、seq の末尾に付く（piv は確定分のみ）。
-  const fin=i=>Number.isFinite(highs[i])&&Number.isFinite(lows[i]);
-  const argExt=(from,to,type)=>{
-    let best=-1;
-    for(let i=from+1;i<=to;i++){
-      if(!fin(i))continue;
-      if(best<0||(type==='H'?highs[i]>=highs[best]:lows[i]<=lows[best]))best=i;
+function chartHover(timeframe,index,event){const x=window.__chartStock;if(!x)return;const h=(timeframe==='daily'?x.details?.chart_history:timeframe==='weekly'?x.details?.chart_history_weekly:x.details?.chart_history_monthly)||[];const r=h[index];if(!r)return;const wrap=document.querySelector('.chartwrap');const tip=document.getElementById('chart-hover-wrap');const line=document.getElementById('chart-crosshair-html');if(!wrap||!tip||!line)return;const w=820,left=58,right=16,profileW=(timeframe==='daily'||timeframe==='weekly')?112:0,plotRight=w-right-profileW;const xPos=left+(h.length-1?index/(h.length-1):0)*(plotRight-left);const H=Number(wrap.dataset.chartH)||300;const fmt=(v,d=2)=>v==null||!Number.isFinite(Number(v))?'—':Number(v).toFixed(d);const ma1=r.ma5,ma2=timeframe==='weekly'?r.ma13:r.ma25,ma3=timeframe==='weekly'?r.ma26:r.ma75;const rows=[`<b>${esc(String(r.date||''))}</b>`,`始値 ${fmt(r.open)} / 高値 ${fmt(r.high)} / 安値 ${fmt(r.low)} / 終値 ${fmt(r.close)}`,`出来高 ${Number.isFinite(Number(r.volume))?Number(r.volume).toLocaleString('ja-JP'):'—'}`,`MA ${fmt(ma1)} / ${fmt(ma2)} / ${fmt(ma3)}`,`RSI ${fmt(r.rsi14,1)} / MACD ${fmt(r.macd,3)} / Signal ${fmt(r.macd_signal,3)} / Hist ${fmt(r.macd_hist,3)}`];tip.innerHTML=rows.join('<br>');tip.style.display='block';const wrapRect=wrap.getBoundingClientRect();const svgRect=document.querySelector('.chartsvg')?.getBoundingClientRect();const scaleX=svgRect&&svgRect.width?svgRect.width/w:1;const lineLeft=(xPos*scaleX)+(svgRect?svgRect.left-wrapRect.left:0);line.style.left=Math.max(0,Math.min(wrapRect.width-1,lineLeft))+'px';line.style.height=Math.max(H*scaleX,wrapRect.height)+'px';line.style.display='block';}function chartHoverAt(event,timeframe){const target=event.currentTarget;const x=window.__chartStock;if(!target||!x)return;const h=(timeframe==='daily'?x.details?.chart_history:timeframe==='weekly'?x.details?.chart_history_weekly:x.details?.chart_history_monthly)||[];if(!h.length)return;const rect=target.getBoundingClientRect();const clientX=event.clientX??(event.touches&&event.touches[0]?.clientX);if(!Number.isFinite(clientX))return;const ratio=Math.max(0,Math.min(1,(clientX-rect.left)/rect.width));const index=Math.max(0,Math.min(h.length-1,Math.round(ratio*(h.length-1))));chartHover(timeframe,index,event);}function hideChartHover(){const tip=document.getElementById('chart-hover-wrap');const line=document.getElementById('chart-crosshair-html');if(line)line.style.display='none';}function initChartHover(timeframe){const x=window.__chartStock;if(!x)return;const h=(timeframe==='daily'?x.details?.chart_history:timeframe==='weekly'?x.details?.chart_history_weekly:x.details?.chart_history_monthly)||[];if(h.length)chartHover(timeframe,h.length-1);}// ダウ理論ピボット検出（前バー比較方式）:
+// 上昇脚は高値切り上げで極値を更新し、安値切り下げバーで天井を確定して下降脚へ移る。
+// はらみ足（高値切り下げ＋安値切り上げ）では天井を確定して保留とし、
+// はらみ範囲を抜けた方向へ次の脚を開始する（下降脚は対称）。
+// 包み足（高値切り上げ＋安値切り下げ）は進行方向の順序で処理する
+// （下降中は安値→高値、上昇中は高値→安値）。これにより同じバー内の
+// 安値更新・高値更新がどちらも極値として辿られる。
+function dowPivotsNew(h){
+  const H=h.map(r=>Number(r.high)),L=h.map(r=>Number(r.low));
+  const n=h.length,piv=[];
+  let dir=null,extreme=null,pend=null,i=1;
+  while(i<n&&dir===null){
+    const hh=H[i]>H[i-1],ll=L[i]<L[i-1];
+    if(hh&&!ll){
+      let lo=0;for(let k=1;k<i;k++)if(L[k]<L[lo])lo=k;
+      piv.push({i:lo,type:'L',v:L[lo]});dir='up';extreme={i,type:'H',v:H[i]};
+    }else if(ll&&!hh){
+      let hi=0;for(let k=1;k<i;k++)if(H[k]>H[hi])hi=k;
+      piv.push({i:hi,type:'H',v:H[hi]});dir='down';extreme={i,type:'L',v:L[i]};
+    }else if(hh&&ll){
+      if(Number(h[i].close)>=Number(h[i].open)){piv.push({i,type:'L',v:L[i]});dir='up';extreme={i,type:'H',v:H[i]};}
+      else{piv.push({i,type:'H',v:H[i]});dir='down';extreme={i,type:'L',v:L[i]};}
     }
-    return best;
-  };
-  const piv=[];
-  let seq=[];
-  let first=-1;
-  for(let i=0;i<h.length;i++){if(fin(i)){first=i;break;}}
-  if(first>=0){
-    let dir=null,candI=-1,startI=first+1;
-    let hiC=first,loC=first;
-    for(let i=first+1;i<h.length&&dir===null;i++){
-      if(!fin(i))continue;
-      if(highs[i]>=highs[hiC])hiC=i;
-      if(lows[i]<=lows[loC])loC=i;
-      const trigUp=loC<i&&highs[i]>highs[loC];
-      const trigDn=hiC<i&&lows[i]<lows[hiC];
-      if(!trigUp&&!trigDn)continue;
-      if(trigUp&&(!trigDn||loC<=hiC)){
-        if(hiC<loC)piv.push({i:hiC,type:'H',v:highs[hiC]});
-        piv.push({i:loC,type:'L',v:lows[loC]});
-        dir='up';candI=argExt(loC,i,'H');
-      }else{
-        if(loC<hiC)piv.push({i:loC,type:'L',v:lows[loC]});
-        piv.push({i:hiC,type:'H',v:highs[hiC]});
-        dir='down';candI=argExt(hiC,i,'L');
-      }
-      startI=i+1;
-    }
-    if(dir===null){
-      // 最後まで反転が起きなかった場合は、両極値を時系列順に並べただけの列にする。
-      seq=hiC===loC?[{i:hiC,type:'H',v:highs[hiC]}]
-        :hiC<loC?[{i:hiC,type:'H',v:highs[hiC]},{i:loC,type:'L',v:lows[loC]}]
-        :[{i:loC,type:'L',v:lows[loC]},{i:hiC,type:'H',v:highs[hiC]}];
-    }else{
-      for(let i=startI;i<h.length;i++){
-        if(!fin(i))continue;
-        if(dir==='down'){
-          if(highs[i]>highs[candI]){
-            const pc=candI;
-            piv.push({i:pc,type:'L',v:lows[pc]});
-            dir='up';candI=argExt(pc,i,'H');
-          }else if(lows[i]<=lows[candI])candI=i;
-        }else{
-          if(lows[i]<lows[candI]){
-            const pc=candI;
-            piv.push({i:pc,type:'H',v:highs[pc]});
-            dir='down';candI=argExt(pc,i,'L');
-          }else if(highs[i]>=highs[candI])candI=i;
-        }
-      }
-      seq=[...piv,{i:candI,type:dir==='down'?'L':'H',v:dir==='down'?lows[candI]:highs[candI]}];
-    }
+    i++;
   }
+  while(i<n){
+    const hh=H[i]>H[i-1],ll=L[i]<L[i-1];
+    const inside=!hh&&!ll,outside=hh&&ll;
+    if(dir==='up'){
+      if(outside){
+        if(H[i]>extreme.v)extreme={i,type:'H',v:H[i]};
+        piv.push(extreme);dir='down';extreme={i,type:'L',v:L[i]};
+      }else if(ll){piv.push(extreme);dir='down';extreme={i,type:'L',v:L[i]};}
+      else if(inside){piv.push(extreme);dir='pending';pend={pivot:extreme,hi:H[i],lo:L[i]};extreme=null;}
+      else if(H[i]>extreme.v)extreme={i,type:'H',v:H[i]};
+    }else if(dir==='down'){
+      if(outside){
+        if(L[i]<extreme.v)extreme={i,type:'L',v:L[i]};
+        piv.push(extreme);dir='up';extreme={i,type:'H',v:H[i]};
+      }else if(hh){piv.push(extreme);dir='up';extreme={i,type:'H',v:H[i]};}
+      else if(inside){piv.push(extreme);dir='pending';pend={pivot:extreme,hi:H[i],lo:L[i]};extreme=null;}
+      else if(L[i]<extreme.v)extreme={i,type:'L',v:L[i]};
+    }else if(dir==='pending'){
+      if(H[i]>pend.hi&&!ll){
+        if(pend.pivot.type==='H')piv.pop();
+        dir='up';extreme={i,type:'H',v:H[i]};pend=null;
+      }else if(L[i]<pend.lo&&!hh){
+        if(pend.pivot.type==='L')piv.pop();
+        dir='down';extreme={i,type:'L',v:L[i]};pend=null;
+      }else if(outside){
+        if(pend.pivot.type==='H'){piv[piv.length-1]={i,type:'H',v:H[i]};dir='down';extreme={i,type:'L',v:L[i]};}
+        else{piv[piv.length-1]={i,type:'L',v:L[i]};dir='up';extreme={i,type:'H',v:H[i]};}
+        pend=null;
+      }else{pend.hi=Math.max(pend.hi,H[i]);pend.lo=Math.min(pend.lo,L[i]);}
+    }
+    i++;
+  }
+  return {piv,extreme,dir};
+}
+function dowTheory(h){
+  const closes=h.map(r=>Number(r.close)),highs=h.map(r=>Number(r.high)),lows=h.map(r=>Number(r.low));
+  const _dp=dowPivotsNew(h);
+  const piv=_dp.piv;
+  const seq=_dp.extreme?[...piv,_dp.extreme]:[...piv];
   const UP='#dc2626',DOWN='#2563eb',FLAT='#94a3b8';
   const segments=[];
   const transList=[];
@@ -142,51 +136,6 @@ function chartHover(timeframe,index,event){const x=window.__chartStock;if(!x)ret
     transList.push(trans);
     if(from.type==='H')prevH=from;else prevL=from;
   }
-  // トレンド線の形成区間の統合（A案）: トレンドが確定した脚（trans）については、
-  // 起点から確定脚の終点までを1本に統合し、途中のピボットは角にしない。
-  // 上昇の起点は、その区間の底（最安の安値ピボット）の後で最初に現れる切り上げ安値のうち、
-  // そこから確定脚の始点まで安値が起点を割り込まないものとする（下降は対称）。
-  // 統合は描画専用で、トレンド判定ラベルは従来どおり確定ピボット列（piv）から決める。
-  const mergedSegs=[];
-  let winStart=0;
-  for(let m=0;m<segments.length;m++){
-    const tr=transList[m];
-    if(tr!=='up'&&tr!=='down'){mergedSegs.push(segments[m]);continue;}
-    const isUp=tr==='up',wantType=isUp?'L':'H';
-    let extIdx=-1;
-    for(let j=winStart;j<=m;j++){
-      if(seq[j].type!==wantType)continue;
-      if(extIdx<0||(isUp?seq[j].v<=seq[extIdx].v:seq[j].v>=seq[extIdx].v))extIdx=j;
-    }
-    let origin=-1;
-    if(extIdx>=0){
-      for(let j=extIdx+1;j<=m&&origin<0;j++){
-        if(seq[j].type!==wantType)continue;
-        if(isUp?seq[j].v<=seq[extIdx].v:seq[j].v>=seq[extIdx].v)continue;
-        let ok=true;
-        for(let t=j;t<=m;t++){
-          if(seq[t].type!==wantType)continue;
-          if(isUp?seq[t].v<seq[j].v:seq[t].v>seq[j].v){ok=false;break;}
-        }
-        // 統合区間の包絡条件: 区間内の反対側ピボットが確定先の極値を超える場合は
-        // その区間は一つの形成とはみなさず、起点候補を次へ送る。
-        // （例: 天井を付けた後の反発確定で、天井より前の安値切り上げを起点にしない）
-        if(ok){
-          for(let t=j+1;t<m;t++){
-            if(seq[t].type===wantType)continue;
-            if(isUp?seq[t].v>segments[m].v2:seq[t].v<segments[m].v2){ok=false;break;}
-          }
-        }
-        if(ok)origin=j;
-      }
-    }
-    if(origin>=0&&origin<m){
-      const basePos=mergedSegs.length-(m-winStart);
-      mergedSegs.splice(basePos+(origin-winStart),m-origin);
-      mergedSegs.push({i1:seq[origin].i,v1:seq[origin].v,i2:segments[m].i2,v2:segments[m].v2,color:isUp?UP:DOWN,dashed:segments[m].dashed});
-    }else mergedSegs.push(segments[m]);
-    winStart=m+1;
-  }
   const cH=piv.filter(p=>p.type==='H'),cL=piv.filter(p=>p.type==='L');
   let state='横ばい',stateColor=FLAT;
   if(cH.length>=2&&cL.length>=2){
@@ -199,7 +148,7 @@ function chartHover(timeframe,index,event){const x=window.__chartStock;if(!x)ret
   // 最後の脚で直接確定が起きた場合は、ラベルも新トレンドにする。
   if(directLast==='down'){state='下降トレンド中';stateColor=DOWN;}
   else if(directLast==='up'){state='上昇トレンド中';stateColor=UP;}
-  return {segments:mergedSegs,state,stateColor};
+  return {segments,state,stateColor};
 }
 function chart(x,timeframe='daily'){
   const datasets={daily:x.details?.chart_history||[],weekly:x.details?.chart_history_weekly||[],monthly:x.details?.chart_history_monthly||[]};
