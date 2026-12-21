@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T00:02:52.730793+09:00",
-  "date": "2026-12-18",
+  "updated_at": "2026-12-22T02:52:37.060052+09:00",
+  "date": "2026-12-22",
   "title": "今日の注目5選",
   "status": "ok",
   "method": "同日公開の投資家話題・ニュース/開示・大量保有・カタリスト・アナリスト・テーマ・YouTubeを複数の検索角度から収集。投資家話題順位、情報源の種類、同日言及数、株価/出来高、具体的材料を組み合わせ、複数のルートのいずれかを満たす銘柄を最大5件表示する。無理に5件へ水増ししない。これはBUY判定ではない。",
   "source_policy": "各記事・動画へのリンクと発信元を保存。外部情報の注目度とkabu-scoreの総合BUY判定は別物として表示する。",
   "errors": [],
-  "candidate_pool": 72,
-  "eligible_count": 8,
+  "candidate_pool": 84,
+  "eligible_count": 13,
   "candidates": [
     {
       "code": "9434",
@@ -19,7 +19,7 @@
         "テーマ",
         "ニュース"
       ],
-      "score": 31.3,
+      "score": 27.3,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
@@ -28,9 +28,9 @@
       "heat_score": 10.0,
       "selection_basis": [
         "3種類の情報源",
-        "同日12件の言及"
+        "同日10件の言及"
       ],
-      "reason": "3種類の情報源＋同日12件の言及（話題強度10.0）。",
+      "reason": "3種類の情報源＋同日10件の言及（話題強度10.0）。",
       "movement_type": "複数情報源で話題",
       "material_summary": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞",
       "explanation": {
@@ -39,28 +39,28 @@
         "material_category": "投資家の話題・材料",
         "score_breakdown": {
           "source_types": 3,
-          "mentions": 12,
+          "mentions": 10,
           "investor_rank": null
         }
       },
       "research_memo": {
         "headline": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞",
-        "summary": "【話題の事実】情報源は3種類（YouTube・テーマ・ニュース）。同日言及は12件。【材料】今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞 / ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス / ソフトバンクGが米警備大手の買収検討、三菱電機は鴻海から出資/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月19日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
+        "summary": "【話題の事実】情報源は3種類（YouTube・テーマ・ニュース）。同日言及は10件。【材料】今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞 / ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス / 赤字のソフトバンクG値を戻す、住友不動産は上方修正＆増配！/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」11月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
         "category": "投資家の話題・材料",
         "evidence": [
           "情報源は3種類（YouTube・テーマ・ニュース）",
-          "同日言及は12件"
+          "同日言及は10件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 3,
-        "mention_count": 12,
+        "mention_count": 10,
         "sources": [
           "YouTube",
           "テーマ",
           "ニュース"
         ],
-        "detail": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞 / ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス / ソフトバンクGが米警備大手の買収検討、三菱電機は鴻海から出資/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月19日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+        "detail": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞 / ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス / 赤字のソフトバンクG値を戻す、住友不動産は上方修正＆増配！/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」11月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
         "heat_score": 10.0
       },
       "sources": [
@@ -79,6 +79,12 @@
         {
           "name": "ニュース・話題検索",
           "type": "ニュース",
+          "title": "赤字のソフトバンクG値を戻す、住友不動産は上方修正＆増配！/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」11月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUm84ZUlpazZobWloQS1QOHNWblBPb3pFaVFUYnFrUmZFX1BULXdpbVJ4VWdocDQ1bGl1TTFyR3NwdC1KWHNHa1hRZjJoWmhrcUdwRU85YWxvUnRZVWpCYnFkU1hGYzBsOGViNFBYYVBzWmdIVTFFMWVaaEkxTzBxZkgzY0tfUmc?oc=5"
+        },
+        {
+          "name": "ニュース・話題検索",
+          "type": "ニュース",
           "title": "ソフトバンクGが米警備大手の買収検討、三菱電機は鴻海から出資/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月19日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlelVzUGZDdTYtamQxSDBDdmwxMlUwejI5QzhidFJkMERmclVWU1g2NzZyVklWX2dKeW8xbUVEcDd4V21CZ2Ffb1RuOG5aTGczYllvU0FIZUlGWmZEbnJmbXM3SHpmeGJzekc1ZjBiYkxRSHM5dmZlTHVuaFRLc2s?oc=5"
         },
@@ -87,12 +93,6 @@
           "type": "ニュース",
           "title": "オープンAIの上場延期でソフトバンクGが急落、神戸物産は大幅高/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」9月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oRHJRUEgwT1MxX1pzeXVjY0VaWTQ5Q0tpSW1KZDJjVGc3Q2RmeGxFZUNFNlBJSEoyU25Ec2VxLXlKUDN6akJTTVU3RWU4TDlKcjM5Rl9EcF9YWWRSYTVnMDJBYjRlTGRPV2xVZFBacWNZX0NzckM5alhRRkJJaFE?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "円高でセリアや神戸物産が急伸、金利低下でソフトバンクグループも/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」9月4日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41Rl9qY1h0d2NCSFZnaWRIRWFBV054TlBramtacnNpU2FWa0tZZ2RWdk84OGFXaE4wYW5VVzBfclBpTVRkNDh1bW1OdXExQmNkeFNSQXF5bElzWVI4WEdCdEZQbnJ2NkhiYmNwcTZlT2ljX01uVEJvWjRqR2VHWlE?oc=5"
         },
         {
           "name": "テーマ・業界検索",
@@ -209,7 +209,7 @@
         "アナリスト",
         "ニュース"
       ],
-      "score": 18.0,
+      "score": 16.0,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
@@ -218,9 +218,9 @@
       "heat_score": 10.0,
       "selection_basis": [
         "3種類の情報源",
-        "同日6件の言及"
+        "同日5件の言及"
       ],
-      "reason": "3種類の情報源＋同日6件の言及（話題強度10.0）。",
+      "reason": "3種類の情報源＋同日5件の言及（話題強度10.0）。",
       "movement_type": "複数情報源で話題",
       "material_summary": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
       "explanation": {
@@ -229,28 +229,28 @@
         "material_category": "株価上昇・需給/値動き",
         "score_breakdown": {
           "source_types": 3,
-          "mentions": 6,
+          "mentions": 5,
           "investor_rank": null
         }
       },
       "research_memo": {
         "headline": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "summary": "【話題の事実】情報源は3種類（YouTube・アナリスト・ニュース）。同日言及は6件。【材料】半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 決算レポート：東京エレクトロン（AI半導体、CPU、メモリの増産による恩恵が大きい） - トウシル【値動き確認】日次株価データからの確認材料はありません。",
+        "summary": "【話題の事実】情報源は3種類（YouTube・アナリスト・ニュース）。同日言及は5件。【材料】半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - トウシル【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
         "category": "株価上昇・需給/値動き",
         "evidence": [
           "情報源は3種類（YouTube・アナリスト・ニュース）",
-          "同日言及は6件"
+          "同日言及は5件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 3,
-        "mention_count": 6,
+        "mention_count": 5,
         "sources": [
           "YouTube",
           "アナリスト",
           "ニュース"
         ],
-        "detail": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 決算レポート：東京エレクトロン（AI半導体、CPU、メモリの増産による恩恵が大きい） - トウシル",
+        "detail": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - トウシル",
         "heat_score": 10.0
       },
       "sources": [
@@ -269,20 +269,14 @@
         {
           "name": "アナリスト・レポート検索",
           "type": "アナリスト",
-          "title": "決算レポート：東京エレクトロン（AI半導体、CPU、メモリの増産による恩恵が大きい） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VUENIX1hXOE94UTNlZkNmZGZ0R1NKSFZoRDU4VlBXZVotMlBDMVdwYkJMMEZsazgyMG9CRkdkdVJlbC1qTTltcEpDRmthM0JSWDduV0xlVUdtQQ?oc=5"
+          "title": "特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - トウシル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KTEZCR0czdi1tZ0FZRXhxLXBDdGJ2ZFBiNVRfbFF5Z1huTlhRYTRVTGRkT2hVRHI5dkZBYUR5aVRPNDZtNXRyRUM5RjdZbXFMQlBYZUY0RXQxdw?oc=5"
         },
         {
           "name": "アナリスト・レポート検索",
           "type": "アナリスト",
           "title": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbktBa3ZWd3BDdmNyaU4tRlMxdDNxeTdhMmhpM2FjMENRWkI3WHpjUVdOX0dZanJVeG5QN0QtcmwtZFFaV1N6MzZxT3NwdnZLYzVDWDBrSHdGUQ?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KTEZCR0czdi1tZ0FZRXhxLXBDdGJ2ZFBiNVRfbFF5Z1huTlhRYTRVTGRkT2hVRHI5dkZBYUR5aVRPNDZtNXRyRUM5RjdZbXFMQlBYZUY0RXQxdw?oc=5"
         },
         {
           "name": "YouTube検索",
@@ -294,89 +288,9 @@
       "selection_eligible": true
     },
     {
-      "code": "6954",
-      "name": "ファナック",
+      "code": "6532",
+      "name": "ベイカレント",
       "market": "プライム（内国株式）",
-      "industry": null,
-      "source_types": [
-        "ニュース",
-        "開示"
-      ],
-      "score": 12.2,
-      "kabu_score": null,
-      "signal": null,
-      "rsi14": null,
-      "change": null,
-      "volume_ratio": null,
-      "heat_score": 8.0,
-      "selection_basis": [
-        "2種類の情報源",
-        "同日4件の言及"
-      ],
-      "reason": "2種類の情報源＋同日4件の言及（話題強度8.0）。",
-      "movement_type": "複数情報源で話題",
-      "material_summary": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン",
-      "explanation": {
-        "why_selected": "2種類の情報源",
-        "what_is_happening": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン",
-        "material_category": "決算・業績材料",
-        "score_breakdown": {
-          "source_types": 2,
-          "mentions": 4,
-          "investor_rank": null
-        }
-      },
-      "research_memo": {
-        "headline": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン",
-        "summary": "【話題の事実】情報源は2種類（ニュース・開示）。同日言及は4件。【材料】今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン / イビデン・NEC急伸/決算序盤戦、ファナック・キーエンス速報/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月24日号 - ダイヤモンド・オンライン / ファナックやKOA、川崎汽船が上方修正！ 半導体装置は売り/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月26日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
-        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "決算・業績材料",
-        "evidence": [
-          "情報源は2種類（ニュース・開示）",
-          "同日言及は4件"
-        ],
-        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
-        "source_count": 2,
-        "mention_count": 4,
-        "sources": [
-          "ニュース",
-          "開示"
-        ],
-        "detail": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン / イビデン・NEC急伸/決算序盤戦、ファナック・キーエンス速報/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月24日号 - ダイヤモンド・オンライン / ファナックやKOA、川崎汽船が上方修正！ 半導体装置は売り/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月26日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "heat_score": 8.0
-      },
-      "sources": [
-        {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "今週は大型テック決算＆中銀ウィーク/ファナックなどFA株が急伸/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月27日号 - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLLTlIVWhTbHZPbXQzS2I3UXZSc1hTblhQZ3ZJSDVxTW1FM0dwVE1OXzZNVURhZ01RbjhYOTFGUi1oVURzSFZZLXV4M1RlZ2Y2Rld3?oc=5"
-        },
-        {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "イビデン・NEC急伸/決算序盤戦、ファナック・キーエンス速報/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月24日号 - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LTjN3dkhSWV9PUUM5TWVWQlJNbG9kcFY1TldRQlAza1NoNTE1QkdwRnY1aTVHU2huQ0dXOXRqbUFuZzZVNUZQdm1sTDByVmtySUdJ?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "ファナックやKOA、川崎汽船が上方修正！ 半導体装置は売り/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月26日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfNG5kdndpajFrMmlKMF85aGlEMmFmWGhnWEVGaVBQWGtYWngza29GUVdMdU5nejdJN3VGbkx2em10d2NtU3BnX25MWUF0cTNlLWhhNFdTeEdlVFM5bTFpMTBOQThteUY0aW9jMW1GQlh1MlRhMFhQNEtnekJYNmc?oc=5"
-        },
-        {
-          "name": "大量保有・開示検索",
-          "type": "開示",
-          "title": "ファナック(株)【6954】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QRzgyVmF5TTNTbm01TGZWblkzbHBRTGJjQl9zYVcxaW55VGlMbHFMaXNNUUVoTFlYZkcxU18tREQydUpncHR1WWFiYTA5V2RETXc?oc=5"
-        }
-      ],
-      "selection_eligible": true
-    },
-    {
-      "code": "4716",
-      "name": "日本オラクル",
-      "market": "スタンダード（内国株式）",
       "industry": null,
       "source_types": [
         "YouTube",
@@ -395,10 +309,10 @@
       ],
       "reason": "2種類の情報源＋同日3件の言及（話題強度7.0）。",
       "movement_type": "複数情報源で話題",
-      "material_summary": "小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
+      "material_summary": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
       "explanation": {
         "why_selected": "2種類の情報源",
-        "what_is_happening": "小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
+        "what_is_happening": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
         "material_category": "株価上昇・需給/値動き",
         "score_breakdown": {
           "source_types": 2,
@@ -407,8 +321,8 @@
         }
       },
       "research_memo": {
-        "headline": "小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
-        "summary": "【話題の事実】情報源は2種類（YouTube・ニュース）。同日言及は3件。【材料】小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 【ライブ】東京海上HDと米バークシャーと提携/日経平均株価 続く乱高下/日本板硝子 株式の非公開化を検討/日本オラクル決算など/株式投資/最新情報｜3月24日(火)〈Every Stock NEWS〉 - YouTube【値動き確認】日次株価データからの確認材料はありません。",
+        "headline": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+        "summary": "【話題の事実】情報源は2種類（YouTube・ニュース）。同日言及は3件。【材料】決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 【10月16日(金)東京株式市場】日経平均株価は7日ぶり反発📈898円高／コアウィーブ信用不安和らぎ米株上昇／ベイカレントなどストップ高、「AI脅威論」後退か／キオクシアとSBGは200日線割れを警戒 - YouTube【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
         "category": "株価上昇・需給/値動き",
         "evidence": [
@@ -422,27 +336,98 @@
           "YouTube",
           "ニュース"
         ],
-        "detail": "小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 【ライブ】東京海上HDと米バークシャーと提携/日経平均株価 続く乱高下/日本板硝子 株式の非公開化を検討/日本オラクル決算など/株式投資/最新情報｜3月24日(火)〈Every Stock NEWS〉 - YouTube",
+        "detail": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 【10月16日(金)東京株式市場】日経平均株価は7日ぶり反発📈898円高／コアウィーブ信用不安和らぎ米株上昇／ベイカレントなどストップ高、「AI脅威論」後退か／キオクシアとSBGは200日線割れを警戒 - YouTube",
         "heat_score": 7.0
       },
       "sources": [
         {
-          "name": "ニュース・話題検索",
+          "name": "ニュース・材料検索",
           "type": "ニュース",
-          "title": "小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSm9JTmJCZm9YMHlwUzlqZmk0Mkl5V0doRl83RWF5Ql9hR25xdFhiQ2dCdHZRck1QajE2OGw5ZUl2RmVwUEJfMlljblhDVTg3dmpjLWdWOWI1RFhjbURmXzR4cXpuTS1fSXBYcTllV2k4dnZIclNiQkZLYlRod1MzbnVtNVhIVkhmaWJSWk1n?oc=5"
+          "title": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1ZjM3R2d5cnpQMVNzcFhzMkhLLS1tWklodlhlcFhRa1FTeVZYUEZKWDR3TlhNSHNseXdiQkstNEhfNE82RV9oXzJOZ0lzNkxKVnJyWjFUaXZBakpIRm9yOHJNeU05bUl4NkZjdnVEaldQWm5ObWR0M0tiRUhLNWc?oc=5"
         },
         {
           "name": "ニュース・話題検索",
           "type": "ニュース",
-          "title": "小林製薬に買収提案、日本オラクル好決算、カバー上方修正も急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月25日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VlFSemZlcENkMExadmlMTUx1YnIyMDNGU1VOaklxNHRaWm5rcDJTWnItUWw3UVFEcGlxYjBQM05OX1RnVFJmeF9ELUcyMkNVZDRWakNfaDE0cWVkYnRWc1E3ZGlpQmd4NjBfZmU2WFN3UENGcFcyX3d1VmtfUWc?oc=5"
+          "title": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1ZjM3R2d5cnpQMVNzcFhzMkhLLS1tWklodlhlcFhRa1FTeVZYUEZKWDR3TlhNSHNseXdiQkstNEhfNE82RV9oXzJOZ0lzNkxKVnJyWjFUaXZBakpIRm9yOHJNeU05bUl4NkZjdnVEaldQWm5ObWR0M0tiRUhLNWc?oc=5"
         },
         {
           "name": "YouTube検索",
           "type": "YouTube",
-          "title": "【ライブ】東京海上HDと米バークシャーと提携/日経平均株価 続く乱高下/日本板硝子 株式の非公開化を検討/日本オラクル決算など/株式投資/最新情報｜3月24日(火)〈Every Stock NEWS〉 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GRXBRY0doM3lCUkZvTlhZX0ZuWENLc0xndGNlX3UwRk5wc09pa2FGeHlQX0FvU2FnMmxIcFBwelNSSGFNSlVVeEk3N1RhamRUODJNTEl3?oc=5"
+          "title": "【10月16日(金)東京株式市場】日経平均株価は7日ぶり反発📈898円高／コアウィーブ信用不安和らぎ米株上昇／ベイカレントなどストップ高、「AI脅威論」後退か／キオクシアとSBGは200日線割れを警戒 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FN0Z3WU1xSENBWnFvekpKa0VrLUt2QVJxWERQRkx5MGV4OG4zaXhHNUJwakJfTURKeV9BVE1EZUNkelQ0WlhET2VwTmoyLWFnVGhiNDJB?oc=5"
+        }
+      ],
+      "selection_eligible": true
+    },
+    {
+      "code": "7203",
+      "name": "トヨタ自動車",
+      "market": "プライム（内国株式）",
+      "industry": null,
+      "source_types": [
+        "アナリスト",
+        "開示"
+      ],
+      "score": 6.7,
+      "kabu_score": 9,
+      "signal": "WATCH",
+      "rsi14": 49.8,
+      "change": 3.8,
+      "volume_ratio": 1.02,
+      "heat_score": 7.0,
+      "selection_basis": [
+        "2種類の情報源",
+        "同日2件の言及",
+        "前日比+3.80%"
+      ],
+      "reason": "2種類の情報源＋同日2件の言及＋前日比+3.80%（話題強度7.0）。",
+      "movement_type": "複数情報源で話題",
+      "material_summary": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "explanation": {
+        "why_selected": "2種類の情報源",
+        "what_is_happening": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "material_category": "投資家の話題・材料",
+        "score_breakdown": {
+          "source_types": 2,
+          "mentions": 2,
+          "investor_rank": null
+        }
+      },
+      "research_memo": {
+        "headline": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "summary": "【話題の事実】情報源は2種類（アナリスト・開示）。同日言及は2件。【材料】トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス【値動き確認】株価は前日比+3.80%。出来高は平常比1.0倍。",
+        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
+        "category": "投資家の話題・材料",
+        "evidence": [
+          "情報源は2種類（アナリスト・開示）",
+          "同日言及は2件",
+          "株価は前日比+3.80%",
+          "出来高は平常比1.0倍"
+        ],
+        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
+        "source_count": 2,
+        "mention_count": 2,
+        "sources": [
+          "アナリスト",
+          "開示"
+        ],
+        "detail": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス",
+        "heat_score": 7.0
+      },
+      "sources": [
+        {
+          "name": "大量保有・開示検索",
+          "type": "開示",
+          "title": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DQkM1WTNHT0laZ1dmVk1yeTY4YjB0Y2tQV1MzNUdxVXJzNThLWFotdUd2NDdwZmpQWkpUWWhaOUVhU0VJU05QbFk5YWNOUTRKc3c?oc=5"
+        },
+        {
+          "name": "アナリスト・レポート検索",
+          "type": "アナリスト",
+          "title": "トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lZm92cnNDWE5CN05nTTNuS3BiVVNMX1AyM0xNRmVMZ044Nzd6dnlXZG5falpzQTYxMC1oMGI5SHdUM0c4MW1RNTJrdU8xR2Z3SThTOEFEbUZOQmpCd2JocnRxNDJuRHFVUEo5NGFuVQ?oc=5"
         }
       ],
       "selection_eligible": true
