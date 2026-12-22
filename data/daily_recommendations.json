@@ -1,104 +1,94 @@
 {
-  "updated_at": "2026-12-22T02:52:37.060052+09:00",
-  "date": "2026-12-22",
+  "updated_at": "2026-12-23T00:50:02.341088+09:00",
+  "date": "2026-12-23",
   "title": "今日の注目5選",
   "status": "ok",
   "method": "同日公開の投資家話題・ニュース/開示・大量保有・カタリスト・アナリスト・テーマ・YouTubeを複数の検索角度から収集。投資家話題順位、情報源の種類、同日言及数、株価/出来高、具体的材料を組み合わせ、複数のルートのいずれかを満たす銘柄を最大5件表示する。無理に5件へ水増ししない。これはBUY判定ではない。",
   "source_policy": "各記事・動画へのリンクと発信元を保存。外部情報の注目度とkabu-scoreの総合BUY判定は別物として表示する。",
-  "errors": [],
-  "candidate_pool": 84,
-  "eligible_count": 13,
+  "errors": [
+    "news_material: HTTPError: HTTP Error 429: Too Many Requests",
+    "news_attention: HTTPError: HTTP Error 429: Too Many Requests",
+    "catalyst: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "candidate_pool": 58,
+  "eligible_count": 9,
   "candidates": [
     {
-      "code": "9434",
-      "name": "ソフトバンク",
+      "code": "7203",
+      "name": "トヨタ自動車",
       "market": "プライム（内国株式）",
       "industry": null,
       "source_types": [
-        "YouTube",
-        "テーマ",
-        "ニュース"
+        "investor",
+        "アナリスト",
+        "開示"
       ],
-      "score": 27.3,
-      "kabu_score": null,
-      "signal": null,
-      "rsi14": null,
-      "change": null,
-      "volume_ratio": null,
-      "heat_score": 10.0,
+      "score": 16.2,
+      "kabu_score": 13,
+      "signal": "BUY_CANDIDATE",
+      "rsi14": 60.7,
+      "change": 3.87,
+      "volume_ratio": 1.4,
+      "heat_score": 13.0,
       "selection_basis": [
         "3種類の情報源",
-        "同日10件の言及"
+        "同日3件の言及",
+        "前日比+3.87%"
       ],
-      "reason": "3種類の情報源＋同日10件の言及（話題強度10.0）。",
+      "reason": "3種類の情報源＋同日3件の言及＋前日比+3.87%（話題強度13.0）。",
       "movement_type": "複数情報源で話題",
-      "material_summary": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞",
+      "material_summary": "イン会社説明会開催のお知らせ フィジカルAI関連としての物色) 7位 (43) ユビキタスＡＩ(3858) Y K 掲 AIコメント ユビキタスAI、耐量子技術で騰勢継続！(耐量子暗号（PQC）関連 年初来高値更新 出来高・売買代金) 8位 (42) シンバイオ製薬(4582) Y K 掲 AIコメント シンバイオ製薬、急騰で投資家歓喜(値上がり率ランキング１位 ３桁復活、出来高あり 個人が売らされてる？) 9位 (35) トヨタ自動車(7203) Y K 掲 AIコメント トヨタ株、円安追い風で続伸！過去最高益への期待高まる(円安基調継続による業績への追い風 一時9カ月ぶり高値更新、堅調な値動き 従業員への自社株購入補助拡充による株主目線醸成) 10位 (33) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、承認でも乱高下！投資家は翻弄(CONPRAY中国新薬承認でマイルストーン発生 大幅続伸から一",
       "explanation": {
-        "why_selected": "3種類の情報源",
-        "what_is_happening": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞",
-        "material_category": "投資家の話題・材料",
+        "why_selected": "投資家話題ランキング6位＋3種類の情報源",
+        "what_is_happening": "イン会社説明会開催のお知らせ フィジカルAI関連としての物色) 7位 (43) ユビキタスＡＩ(3858) Y K 掲 AIコメント ユビキタスAI、耐量子技術で騰勢継続！(耐量子暗号（PQC）関連 年初来高値更新 出来高・売買代金) 8位 (42) シンバイオ製薬(4582) Y K 掲 AIコメント シンバイオ製薬、急騰で投資家歓喜(値上がり率ランキング１位 ３桁復活、出来高あり 個人が売らされてる？) 9位 (35) トヨタ自動車(7203) Y K 掲 AIコメント トヨタ株、円安追い風で続伸！過去最高益への期待高まる(円安基調継続による業績への追い風 一時9カ月ぶり高値更新、堅調な値動き 従業員への自社株購入補助拡充による株主目線醸成) 10位 (33) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、承認でも乱高下！投資家は翻弄(CONPRAY中国新薬承認でマイルストーン発生 大幅続伸から一",
+        "material_category": "株価上昇・需給/値動き",
         "score_breakdown": {
           "source_types": 3,
-          "mentions": 10,
-          "investor_rank": null
+          "mentions": 3,
+          "investor_rank": 6
         }
       },
       "research_memo": {
-        "headline": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞",
-        "summary": "【話題の事実】情報源は3種類（YouTube・テーマ・ニュース）。同日言及は10件。【材料】今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞 / ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス / 赤字のソフトバンクG値を戻す、住友不動産は上方修正＆増配！/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」11月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス【値動き確認】日次株価データからの確認材料はありません。",
+        "headline": "イン会社説明会開催のお知らせ フィジカルAI関連としての物色) 7位 (43) ユビキタスＡＩ(3858) Y K 掲 AIコメント ユビキタスAI、耐量子技術で騰勢継続！(耐量子暗号（PQC）関連 年初来高値更新 出来高・売買代金) 8位 (42) シンバイオ製薬(4582) Y K 掲 AIコメント シンバイオ製薬、急騰で投資家歓喜(値上がり率ランキング１位 ３桁復活、出来高あり 個人が売らされてる？) 9位 (35) トヨタ自動車(7203) Y K 掲 AIコメント トヨタ株、円安追い風で続伸！過去最高益への期待高まる(円安基調継続による業績への追い風 一時9カ月ぶり高値更新、堅調な値動き 従業員への自社株購入補助拡充による株主目線醸成) 10位 (33) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、承認でも乱高下！投資家は翻弄(CONPRAY中国新薬承認でマイルストーン発生 大幅続伸から一",
+        "summary": "【話題の事実】投資家話題ランキングは6位。情報源は3種類（投資家話題・アナリスト・開示）。同日言及は3件。【材料】イン会社説明会開催のお知らせ フィジカルAI関連としての物色) 7位 (43) ユビキタスＡＩ(3858) Y K 掲 AIコメント ユビキタスAI、耐量子技術で騰勢継続！(耐量子暗号（PQC）関連 年初来高値更新 出来高・売買代金) 8位 (42) シンバイオ製薬(4582) Y K 掲 AIコメント シンバイオ製薬、急騰で投資家歓喜(値上がり率ランキング１位 ３桁復活、出来高あり 個人が売らされてる？) 9位 (35) トヨタ自動車(7203) Y K 掲 AIコメント トヨタ株、円安追い風で続伸！過去最高益への期待高まる(円安基調継続による業績への追い風 一時9カ月ぶり高値更新、堅調な値動き 従業員への自社株購入補助拡充による株主目線醸成) 10位 (33) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、承認でも乱高下！投資家は翻弄(CONPRAY中国新薬承認でマイルストーン発生 大幅続伸から一 / トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス【値動き確認】株価は前日比+3.87%。出来高は平常比1.4倍。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "投資家の話題・材料",
+        "category": "株価上昇・需給/値動き",
         "evidence": [
-          "情報源は3種類（YouTube・テーマ・ニュース）",
-          "同日言及は10件"
+          "投資家話題ランキングは6位",
+          "情報源は3種類（投資家話題・アナリスト・開示）",
+          "同日言及は3件",
+          "株価は前日比+3.87%",
+          "出来高は平常比1.4倍"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 3,
-        "mention_count": 10,
+        "mention_count": 3,
         "sources": [
-          "YouTube",
-          "テーマ",
-          "ニュース"
+          "投資家話題",
+          "アナリスト",
+          "開示"
         ],
-        "detail": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞 / ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス / 赤字のソフトバンクG値を戻す、住友不動産は上方修正＆増配！/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」11月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
-        "heat_score": 10.0
+        "detail": "イン会社説明会開催のお知らせ フィジカルAI関連としての物色) 7位 (43) ユビキタスＡＩ(3858) Y K 掲 AIコメント ユビキタスAI、耐量子技術で騰勢継続！(耐量子暗号（PQC）関連 年初来高値更新 出来高・売買代金) 8位 (42) シンバイオ製薬(4582) Y K 掲 AIコメント シンバイオ製薬、急騰で投資家歓喜(値上がり率ランキング１位 ３桁復活、出来高あり 個人が売らされてる？) 9位 (35) トヨタ自動車(7203) Y K 掲 AIコメント トヨタ株、円安追い風で続伸！過去最高益への期待高まる(円安基調継続による業績への追い風 一時9カ月ぶり高値更新、堅調な値動き 従業員への自社株購入補助拡充による株主目線醸成) 10位 (33) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、承認でも乱高下！投資家は翻弄(CONPRAY中国新薬承認でマイルストーン発生 大幅続伸から一 / トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス",
+        "heat_score": 13.0
       },
       "sources": [
         {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "今日の株価材料（新聞など、19〜24日）ソフトバンクG、外債1.7兆円発行へ - 日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZ05wOUJnM05oNmZKSzd5cDZZZHhnX3ZJWU9TZXpwY3Y1WXhYTzJ3NlpqckdNLTFJcllVQ29saFlvNzJsdGtQb1o3Nkw3d1NaeVprelBHWTZ3NkNQOUNwTE14bWVXbHlJR1E1Uw?oc=5"
+          "name": "チャートなび",
+          "type": "investor",
+          "title": "イン会社説明会開催のお知らせ フィジカルAI関連としての物色) 7位 (43) ユビキタスＡＩ(3858) Y K 掲 AIコメント ユビキタスAI、耐量子技術で騰勢継続！(耐量子暗号（PQC）関連 年初来高値更新 出来高・売買代金) 8位 (42) シンバイオ製薬(4582) Y K 掲 AIコメント シンバイオ製薬、急騰で投資家歓喜(値上がり率ランキング１位 ３桁復活、出来高あり 個人が売らされてる？) 9位 (35) トヨタ自動車(7203) Y K 掲 AIコメント トヨタ株、円安追い風で続伸！過去最高益への期待高まる(円安基調継続による業績への追い風 一時9カ月ぶり高値更新、堅調な値動き 従業員への自社株購入補助拡充による株主目線醸成) 10位 (33) ジーエヌアイグループ(2160) Y K 掲 AIコメント ジーエヌアイ、承認でも乱高下！投資家は翻弄(CONPRAY中国新薬承認でマイルストーン発生 大幅続伸から一",
+          "url": "https://chartnavi.com/scan/wadai/date/_20261223/"
         },
         {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "ソフトバンクG買い先行、住友電工・NECはメタと海底ケーブル/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月24日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNamJUQkU0c3Jsajh0S1M0X3hkY0xrVFEyT1ZhLTI1dV9vaS16QmhsdDhMU2FGRnhPMl9jbHdnRG1FUVNiRXZVbml5c0xvd1hIZU8zTzJ4RlpaNWVYU3Ywd3FDMlhIbnZ3U1V5MUNwRmhjdU9CcnFjVERVZUJsQVZJODhLSTZpRlU?oc=5"
+          "name": "大量保有・開示検索",
+          "type": "開示",
+          "title": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DQkM1WTNHT0laZ1dmVk1yeTY4YjB0Y2tQV1MzNUdxVXJzNThLWFotdUd2NDdwZmpQWkpUWWhaOUVhU0VJU05QbFk5YWNOUTRKc3c?oc=5"
         },
         {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "赤字のソフトバンクG値を戻す、住友不動産は上方修正＆増配！/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」11月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUm84ZUlpazZobWloQS1QOHNWblBPb3pFaVFUYnFrUmZFX1BULXdpbVJ4VWdocDQ1bGl1TTFyR3NwdC1KWHNHa1hRZjJoWmhrcUdwRU85YWxvUnRZVWpCYnFkU1hGYzBsOGViNFBYYVBzWmdIVTFFMWVaaEkxTzBxZkgzY0tfUmc?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "ソフトバンクGが米警備大手の買収検討、三菱電機は鴻海から出資/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」10月19日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlelVzUGZDdTYtamQxSDBDdmwxMlUwejI5QzhidFJkMERmclVWU1g2NzZyVklWX2dKeW8xbUVEcDd4V21CZ2Ffb1RuOG5aTGczYllvU0FIZUlGWmZEbnJmbXM3SHpmeGJzekc1ZjBiYkxRSHM5dmZlTHVuaFRLc2s?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "オープンAIの上場延期でソフトバンクGが急落、神戸物産は大幅高/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」9月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oRHJRUEgwT1MxX1pzeXVjY0VaWTQ5Q0tpSW1KZDJjVGc3Q2RmeGxFZUNFNlBJSEoyU25Ec2VxLXlKUDN6akJTTVU3RWU4TDlKcjM5Rl9EcF9YWWRSYTVnMDJBYjRlTGRPV2xVZFBacWNZX0NzckM5alhRRkJJaFE?oc=5"
-        },
-        {
-          "name": "テーマ・業界検索",
-          "type": "テーマ",
-          "title": "「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxR1ZjdFBnRjctRnBUYWpKNFhHYTRZSUN2NE85eUtjcEZlakVhaTlhZzdqMUlvYkR3ZUR5RjQtMWNvX2JKX0Y4bVFiYjkzUEZOTFBV?oc=5"
+          "name": "アナリスト・レポート検索",
+          "type": "アナリスト",
+          "title": "トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lZm92cnNDWE5CN05nTTNuS3BiVVNMX1AyM0xNRmVMZ044Nzd6dnlXZG5falpzQTYxMC1oMGI5SHdUM0c4MW1RNTJrdU8xR2Z3SThTOEFEbUZOQmpCd2JocnRxNDJuRHFVUEo5NGFuVQ?oc=5"
         }
       ],
       "selection_eligible": true
@@ -111,105 +101,9 @@
       "source_types": [
         "YouTube",
         "アナリスト",
-        "テーマ",
-        "ニュース"
+        "テーマ"
       ],
-      "score": 22.8,
-      "kabu_score": null,
-      "signal": null,
-      "rsi14": null,
-      "change": null,
-      "volume_ratio": null,
-      "heat_score": 10.0,
-      "selection_basis": [
-        "4種類の情報源",
-        "同日7件の言及"
-      ],
-      "reason": "4種類の情報源＋同日7件の言及（話題強度10.0）。",
-      "movement_type": "複数情報源で話題",
-      "material_summary": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-      "explanation": {
-        "why_selected": "4種類の情報源",
-        "what_is_happening": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-        "material_category": "AI・半導体/データセンターテーマ",
-        "score_breakdown": {
-          "source_types": 4,
-          "mentions": 7,
-          "investor_rank": null
-        }
-      },
-      "research_memo": {
-        "headline": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-        "summary": "【話題の事実】情報源は4種類（YouTube・アナリスト・テーマ・ニュース）。同日言及は7件。【材料】来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン / 業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 金利低下でアドバンテストなど半導体株急伸、霞ヶ関Cは上方修正/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月18日号（ダイヤモンド・ザイ） - Yahoo!ニュース【値動き確認】日次株価データからの確認材料はありません。",
-        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "AI・半導体/データセンターテーマ",
-        "evidence": [
-          "情報源は4種類（YouTube・アナリスト・テーマ・ニュース）",
-          "同日言及は7件"
-        ],
-        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
-        "source_count": 4,
-        "mention_count": 7,
-        "sources": [
-          "YouTube",
-          "アナリスト",
-          "テーマ",
-          "ニュース"
-        ],
-        "detail": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン / 業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 金利低下でアドバンテストなど半導体株急伸、霞ヶ関Cは上方修正/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月18日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "heat_score": 10.0
-      },
-      "sources": [
-        {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xTTJ4RHpnSzVySDlFamlwck40SHBTUDlJNE5FQWFkRk1Tb2NuYUFLUGlQdHpxZEEwMmNYVzRVdVpFbDVLS0tsMWJINnNoeTh3NEZJ?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xT0lBclNJVERxTG9YYnB4VXVhTXM3OW9OR0xRTTBBMGxvS3RkaDhQWGdHblMwb3lTNk1KUGFfQmFjc0JqLXE4LWFBTWV6ZGZxdUZIdGM2bmZDUGFWY2FVX2dXZVlvQTZ1cU1ZZjZQYXlkSFhHVVF2ODFHNzIzSXc?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "金利低下でアドバンテストなど半導体株急伸、霞ヶ関Cは上方修正/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」9月18日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GYUNBUGIzV2liM21LbnBqNF9TUDlQcjMzT29GWlcyX0FqZlc3Q0p4cC1Da3FRaWFtbHBkYnJWUmJVYlg5ZmwwSy1QRndhNXQ3X2RKSVpibWEwcE1wM1V3ZE9OWl8xdHVnd05EY2RibVhBdEZ0RmFKeExab0xNRUk?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "銘柄レポート：アドバンテスト（業績予想を上方修正し、目標株価を引き上げる） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RM0JZRmduMFRZVVpHeXVqRUVMRXpOMU1FRS0xX3dQYU1JUEJhSTFGN2V4MDZlVG9TNkZFYXFXbWNsQkZ1dDE5S2x4VzU5UGVBN0J6WFhReUQ2QQ?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wVlJfMnlQR1I1WnRxUEhSdFlhVzlUSWcwaTF3a3ZWR3dsdm1EeTh0SzMyLTdZQkJHcXo1UUc3cTdMb0ROcDdOVFpsODI4dFg4UE1jaWotMjYyUQ?oc=5"
-        },
-        {
-          "name": "テーマ・業界検索",
-          "type": "テーマ",
-          "title": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xTTJ4RHpnSzVySDlFamlwck40SHBTUDlJNE5FQWFkRk1Tb2NuYUFLUGlQdHpxZEEwMmNYVzRVdVpFbDVLS0tsMWJINnNoeTh3NEZJ?oc=5"
-        }
-      ],
-      "selection_eligible": true
-    },
-    {
-      "code": "8035",
-      "name": "東京エレクトロン",
-      "market": "プライム（内国株式）",
-      "industry": null,
-      "source_types": [
-        "YouTube",
-        "アナリスト",
-        "ニュース"
-      ],
-      "score": 16.0,
+      "score": 14.8,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
@@ -222,11 +116,11 @@
       ],
       "reason": "3種類の情報源＋同日5件の言及（話題強度10.0）。",
       "movement_type": "複数情報源で話題",
-      "material_summary": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+      "material_summary": "決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル",
       "explanation": {
         "why_selected": "3種類の情報源",
-        "what_is_happening": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "material_category": "株価上昇・需給/値動き",
+        "what_is_happening": "決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル",
+        "material_category": "決算・業績材料",
         "score_breakdown": {
           "source_types": 3,
           "mentions": 5,
@@ -234,12 +128,12 @@
         }
       },
       "research_memo": {
-        "headline": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "summary": "【話題の事実】情報源は3種類（YouTube・アナリスト・ニュース）。同日言及は5件。【材料】半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - トウシル【値動き確認】日次株価データからの確認材料はありません。",
+        "headline": "決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル",
+        "summary": "【話題の事実】情報源は3種類（YouTube・アナリスト・テーマ）。同日言及は5件。【材料】決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル / 銘柄レポート：アドバンテスト（業績予想を上方修正し、目標株価を引き上げる） - トウシル / 来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "株価上昇・需給/値動き",
+        "category": "決算・業績材料",
         "evidence": [
-          "情報源は3種類（YouTube・アナリスト・ニュース）",
+          "情報源は3種類（YouTube・アナリスト・テーマ）",
           "同日言及は5件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
@@ -248,186 +142,253 @@
         "sources": [
           "YouTube",
           "アナリスト",
-          "ニュース"
+          "テーマ"
         ],
-        "detail": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース / 特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - トウシル",
+        "detail": "決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル / 銘柄レポート：アドバンテスト（業績予想を上方修正し、目標株価を引き上げる） - トウシル / 来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
         "heat_score": 10.0
       },
       "sources": [
         {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYR2ZMQm55c2FpVk5RbkxVUHdyZWV5SWUxaC1wMzFtZjAtRk01ekZwMnROeFJKM0UzdG9XWWotQUx0aC1HRUtERGNVVkhfS0wxUEJpcFBOT1A3MGluRGNQYnpaR2c5eE5KV0c0YW1FUjI5azh1OXJhNkFYbHI2UTA?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "半導体はキオクシアが急落、東京エレクトロンは上昇と明暗分かれる/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月2日号 (ダイヤモンド・ザイ) - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORy0yMGk0d3BpR21reDR5UWhOVlB1Tk9NRDhvWXVVdzVid2s5TE0yVlNxc0x5UzltVURVRldPRU1GRnZoYVVnQk1tS0lQNHdrbkpibWxTRENZQ00yeHlCMzJqS1ZXY1B2ZnN6Ujd3elRKbGF0dXhsSkVCQl9QWWJyMDBEYXlvVWY0R05jQWl3?oc=5"
+          "name": "アナリスト・レポート検索",
+          "type": "アナリスト",
+          "title": "決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wVlJfMnlQR1I1WnRxUEhSdFlhVzlUSWcwaTF3a3ZWR3dsdm1EeTh0SzMyLTdZQkJHcXo1UUc3cTdMb0ROcDdOVFpsODI4dFg4UE1jaWotMjYyUQ?oc=5"
         },
         {
           "name": "アナリスト・レポート検索",
           "type": "アナリスト",
-          "title": "特集：5Gの現状と展望（日本電気、アンリツ） 銘柄レポート：東京エレクトロン（2021年3月期会社予想を公表、二桁増収増益へ） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KTEZCR0czdi1tZ0FZRXhxLXBDdGJ2ZFBiNVRfbFF5Z1huTlhRYTRVTGRkT2hVRHI5dkZBYUR5aVRPNDZtNXRyRUM5RjdZbXFMQlBYZUY0RXQxdw?oc=5"
+          "title": "銘柄レポート：アドバンテスト（業績予想を上方修正し、目標株価を引き上げる） - トウシル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RM0JZRmduMFRZVVpHeXVqRUVMRXpOMU1FRS0xX3dQYU1JUEJhSTFGN2V4MDZlVG9TNkZFYXFXbWNsQkZ1dDE5S2x4VzU5UGVBN0J6WFhReUQ2QQ?oc=5"
         },
         {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：東京エレクトロン（業績好調。先端ロジック、先端メモリともに製造装置需要の増加が続こう） - トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbktBa3ZWd3BDdmNyaU4tRlMxdDNxeTdhMmhpM2FjMENRWkI3WHpjUVdOX0dZanJVeG5QN0QtcmwtZFFaV1N6MzZxT3NwdnZLYzVDWDBrSHdGUQ?oc=5"
+          "name": "テーマ・業界検索",
+          "type": "テーマ",
+          "title": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xTTJ4RHpnSzVySDlFamlwck40SHBTUDlJNE5FQWFkRk1Tb2NuYUFLUGlQdHpxZEEwMmNYVzRVdVpFbDVLS0tsMWJINnNoeTh3NEZJ?oc=5"
         },
         {
           "name": "YouTube検索",
           "type": "YouTube",
           "title": "【ライブ】日経平均株価下落/商船三井 上場来高値/半導体株下落 東京エレクトロン キオクシア アドバンテスト/株式投資/最新情報｜3月19日(木)〈Every Stock NEWS〉 - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vWXIxaDdqSzRZemxLaVYzZWFyV0VQMkdXUjYtRWRZbFVKZDNvQzB5WmMyWVhpenkzVDlLSl9sLWRwOFNIUVFhcE1sWHFiaUZSUlpKMkdn?oc=5"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "【10月19日(月)東京株式市場】日経平均株価は反落📉407円安／アドバンテストやキオクシアなど下げ渋り／米株先物が上昇、相場を支えた「4つの理由」／金利低下で小型株・REITに追い風か？ - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaFJLUnQxQmt5UWhOUjhFejB1WEMtRy1GYWZmWnpoN3Y5SU5mOGMxMlo0ekRuc2FNSUpXMTl1TFh2ZEVYaUJiMzRxSmFOS0czRmtSSHRn?oc=5"
         }
       ],
       "selection_eligible": true
     },
     {
-      "code": "6532",
-      "name": "ベイカレント",
+      "code": "9434",
+      "name": "ソフトバンク",
       "market": "プライム（内国株式）",
       "industry": null,
       "source_types": [
         "YouTube",
-        "ニュース"
+        "テーマ"
       ],
-      "score": 9.5,
+      "score": 14.3,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
       "change": null,
       "volume_ratio": null,
-      "heat_score": 7.0,
+      "heat_score": 8.0,
       "selection_basis": [
         "2種類の情報源",
-        "同日3件の言及"
+        "同日6件の言及"
       ],
-      "reason": "2種類の情報源＋同日3件の言及（話題強度7.0）。",
+      "reason": "2種類の情報源＋同日6件の言及（話題強度8.0）。",
       "movement_type": "複数情報源で話題",
-      "material_summary": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+      "material_summary": "「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン",
       "explanation": {
         "why_selected": "2種類の情報源",
-        "what_is_happening": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "material_category": "株価上昇・需給/値動き",
+        "what_is_happening": "「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン",
+        "material_category": "AI・半導体/データセンターテーマ",
         "score_breakdown": {
           "source_types": 2,
-          "mentions": 3,
+          "mentions": 6,
           "investor_rank": null
         }
       },
       "research_memo": {
-        "headline": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-        "summary": "【話題の事実】情報源は2種類（YouTube・ニュース）。同日言及は3件。【材料】決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 【10月16日(金)東京株式市場】日経平均株価は7日ぶり反発📈898円高／コアウィーブ信用不安和らぎ米株上昇／ベイカレントなどストップ高、「AI脅威論」後退か／キオクシアとSBGは200日線割れを警戒 - YouTube【値動き確認】日次株価データからの確認材料はありません。",
+        "headline": "「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン",
+        "summary": "【話題の事実】情報源は2種類（YouTube・テーマ）。同日言及は6件。【材料】「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン / 日経平均株価 大幅下落/ソフトバンクG 株価急落/アンソロピック 米ナスダックに上場 初値は好発進も米株は下落/株式投資/最新情報｜11月20日(金)〈Every Stock NEWS〉 - YouTube / 【6月23日(火)東京株式市場】日経平均株価は9日ぶり反落📉7万円下回る／アーム株安の影響でソフトバンクG急落／太陽誘電は投資判断引き下げで下落／フジクラ一時14%高まで上昇、目標株価に接近 - YouTube【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "株価上昇・需給/値動き",
+        "category": "AI・半導体/データセンターテーマ",
         "evidence": [
-          "情報源は2種類（YouTube・ニュース）",
-          "同日言及は3件"
+          "情報源は2種類（YouTube・テーマ）",
+          "同日言及は6件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 2,
-        "mention_count": 3,
+        "mention_count": 6,
         "sources": [
           "YouTube",
-          "ニュース"
+          "テーマ"
         ],
-        "detail": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース / 【10月16日(金)東京株式市場】日経平均株価は7日ぶり反発📈898円高／コアウィーブ信用不安和らぎ米株上昇／ベイカレントなどストップ高、「AI脅威論」後退か／キオクシアとSBGは200日線割れを警戒 - YouTube",
-        "heat_score": 7.0
+        "detail": "「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン / 日経平均株価 大幅下落/ソフトバンクG 株価急落/アンソロピック 米ナスダックに上場 初値は好発進も米株は下落/株式投資/最新情報｜11月20日(金)〈Every Stock NEWS〉 - YouTube / 【6月23日(火)東京株式市場】日経平均株価は9日ぶり反落📉7万円下回る／アーム株安の影響でソフトバンクG急落／太陽誘電は投資判断引き下げで下落／フジクラ一時14%高まで上昇、目標株価に接近 - YouTube",
+        "heat_score": 8.0
       },
       "sources": [
         {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1ZjM3R2d5cnpQMVNzcFhzMkhLLS1tWklodlhlcFhRa1FTeVZYUEZKWDR3TlhNSHNseXdiQkstNEhfNE82RV9oXzJOZ0lzNkxKVnJyWjFUaXZBakpIRm9yOHJNeU05bUl4NkZjdnVEaldQWm5ObWR0M0tiRUhLNWc?oc=5"
-        },
-        {
-          "name": "ニュース・話題検索",
-          "type": "ニュース",
-          "title": "決算でベイカレントとSHIFTがストップ高！ GOは堅調決算も大幅安/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」10月16日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1ZjM3R2d5cnpQMVNzcFhzMkhLLS1tWklodlhlcFhRa1FTeVZYUEZKWDR3TlhNSHNseXdiQkstNEhfNE82RV9oXzJOZ0lzNkxKVnJyWjFUaXZBakpIRm9yOHJNeU05bUl4NkZjdnVEaldQWm5ObWR0M0tiRUhLNWc?oc=5"
+          "name": "テーマ・業界検索",
+          "type": "テーマ",
+          "title": "「AIデータセンター」関連銘柄を紹介！ オープンAIがソフトバンクGやオラクルなどと提携して｢巨大AIデータセンター｣建設を発表するなど、世界中で需要拡大！ - ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxR1ZjdFBnRjctRnBUYWpKNFhHYTRZSUN2NE85eUtjcEZlakVhaTlhZzdqMUlvYkR3ZUR5RjQtMWNvX2JKX0Y4bVFiYjkzUEZOTFBV?oc=5"
         },
         {
           "name": "YouTube検索",
           "type": "YouTube",
-          "title": "【10月16日(金)東京株式市場】日経平均株価は7日ぶり反発📈898円高／コアウィーブ信用不安和らぎ米株上昇／ベイカレントなどストップ高、「AI脅威論」後退か／キオクシアとSBGは200日線割れを警戒 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FN0Z3WU1xSENBWnFvekpKa0VrLUt2QVJxWERQRkx5MGV4OG4zaXhHNUJwakJfTURKeV9BVE1EZUNkelQ0WlhET2VwTmoyLWFnVGhiNDJB?oc=5"
+          "title": "日経平均株価 大幅下落/ソフトバンクG 株価急落/アンソロピック 米ナスダックに上場 初値は好発進も米株は下落/株式投資/最新情報｜11月20日(金)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qa21iZHhCWndZdFA1RHVsTEtCYWNaNVRpRngxSG92dm5RbWdKQmNqS3BfRzhtZnYwVG1zcS1aRnRJeTg0RFJmWnI3V0ViNWliVkVnYWRR?oc=5"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "【6月23日(火)東京株式市場】日経平均株価は9日ぶり反落📉7万円下回る／アーム株安の影響でソフトバンクG急落／太陽誘電は投資判断引き下げで下落／フジクラ一時14%高まで上昇、目標株価に接近 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ka0VaeVpzZlozcmZ6S0dTZXNDLTNoeUp1d2cyRkl2QWlTSlZIajlYc1RWT2dsR19aS21sdlZYV296ZzJ4MHRjMDM2YlBYSlAtTjBvTk53?oc=5"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "【6月3日(水)東京株式市場】日経平均株価は最高値更新📈初の6万8000円台／ソフトバンクGは利益確定売りか／IHIや三菱重など宇宙・防衛関連銘柄が下落／日経平均は2倍でも日本経済は2倍ではない - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42blowczQtQW1INEt0V0NwMTVlbVFibXExcUwzSEUyM29iNmRUdHJ1RHB5cXo4NU5iUk0ya1RrVzhQcmc0ZlBIX0lydzZkOV9vQUhyb3RR?oc=5"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "【ライブ】日経平均株価 大幅続落 １ドル160円台へ /ソフトバンクG 下落/東京のオフィス空室率が上昇/《決算速報》象印/株式投資/最新情報｜3月30日(月)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91RkJNcWY2Z09Bb042SlpBbF9hRDB4c3dNa1BuNml3WHpncmh5TDJKOE5uT1NndFBDRV9ZVmhLX1FicGd5SWJNNzBKb09kWlYwVzBEQUt3?oc=5"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "【ライブ】日経平均株価下落/アンソロピック IPO申請/ソフトバンクG 時価総額が首位に/株式投資/最新情報｜6月2日(火)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVbUFCV25BSW1lN2s4VVg2RkZNRUh6dDNjdGl1NnItQmRBdmJaN2xqZE45Qi1rU05OblVNUTJjb21CWC03T3lGckR3NWxIS2lUSTNYT2tB?oc=5"
         }
       ],
       "selection_eligible": true
     },
     {
-      "code": "7203",
-      "name": "トヨタ自動車",
-      "market": "プライム（内国株式）",
+      "code": "4498",
+      "name": "サイバートラスト",
+      "market": "グロース（内国株式）",
       "industry": null,
       "source_types": [
-        "アナリスト",
-        "開示"
+        "investor"
       ],
-      "score": 6.7,
-      "kabu_score": 9,
-      "signal": "WATCH",
-      "rsi14": 49.8,
-      "change": 3.8,
-      "volume_ratio": 1.02,
-      "heat_score": 7.0,
+      "score": 9.0,
+      "kabu_score": null,
+      "signal": null,
+      "rsi14": null,
+      "change": null,
+      "volume_ratio": null,
+      "heat_score": 6.0,
       "selection_basis": [
-        "2種類の情報源",
-        "同日2件の言及",
-        "前日比+3.80%"
+        "投資家話題1位以内"
       ],
-      "reason": "2種類の情報源＋同日2件の言及＋前日比+3.80%（話題強度7.0）。",
-      "movement_type": "複数情報源で話題",
-      "material_summary": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "reason": "投資家話題1位以内（話題強度6.0）。",
+      "movement_type": "話題集中",
+      "material_summary": "評価 ビーエイブル 米国 100 確定 ウインテスト シンバイオ 原油 報告 トヨタ ＜＜ 前日へ 2026/12/23 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(672",
       "explanation": {
-        "why_selected": "2種類の情報源",
-        "what_is_happening": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "material_category": "投資家の話題・材料",
+        "why_selected": "投資家話題ランキング1位＋当日の話題化",
+        "what_is_happening": "評価 ビーエイブル 米国 100 確定 ウインテスト シンバイオ 原油 報告 トヨタ ＜＜ 前日へ 2026/12/23 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(672",
+        "material_category": "株価下落・警戒",
         "score_breakdown": {
-          "source_types": 2,
-          "mentions": 2,
-          "investor_rank": null
+          "source_types": 1,
+          "mentions": 1,
+          "investor_rank": 1
         }
       },
       "research_memo": {
-        "headline": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "summary": "【話題の事実】情報源は2種類（アナリスト・開示）。同日言及は2件。【材料】トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス【値動き確認】株価は前日比+3.80%。出来高は平常比1.0倍。",
-        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "投資家の話題・材料",
+        "headline": "評価 ビーエイブル 米国 100 確定 ウインテスト シンバイオ 原油 報告 トヨタ ＜＜ 前日へ 2026/12/23 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(672",
+        "summary": "【話題の事実】投資家話題ランキングは1位。情報源は1種類（投資家話題）。同日言及は1件。【材料】評価 ビーエイブル 米国 100 確定 ウインテスト シンバイオ 原油 報告 トヨタ ＜＜ 前日へ 2026/12/23 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(672【値動き確認】日次株価データからの確認材料はありません。",
+        "why": "【選定理由】投資家話題の上位に入り、上記の情報量・材料・値動きの確認がそろったため、当日の注目候補として残しました。",
+        "category": "株価下落・警戒",
         "evidence": [
-          "情報源は2種類（アナリスト・開示）",
-          "同日言及は2件",
-          "株価は前日比+3.80%",
-          "出来高は平常比1.0倍"
+          "投資家話題ランキングは1位",
+          "情報源は1種類（投資家話題）",
+          "同日言及は1件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
-        "source_count": 2,
-        "mention_count": 2,
+        "source_count": 1,
+        "mention_count": 1,
         "sources": [
-          "アナリスト",
-          "開示"
+          "投資家話題"
         ],
-        "detail": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス",
-        "heat_score": 7.0
+        "detail": "評価 ビーエイブル 米国 100 確定 ウインテスト シンバイオ 原油 報告 トヨタ ＜＜ 前日へ 2026/12/23 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(672",
+        "heat_score": 6.0
       },
       "sources": [
         {
-          "name": "大量保有・開示検索",
-          "type": "開示",
-          "title": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DQkM1WTNHT0laZ1dmVk1yeTY4YjB0Y2tQV1MzNUdxVXJzNThLWFotdUd2NDdwZmpQWkpUWWhaOUVhU0VJU05QbFk5YWNOUTRKc3c?oc=5"
-        },
+          "name": "チャートなび",
+          "type": "investor",
+          "title": "評価 ビーエイブル 米国 100 確定 ウインテスト シンバイオ 原油 報告 トヨタ ＜＜ 前日へ 2026/12/23 投資家の話題まとめ 話題の銘柄 本日話題になっている日本株のランキングです。 1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(672",
+          "url": "https://chartnavi.com/scan/wadai/date/_20261223/"
+        }
+      ],
+      "selection_eligible": true
+    },
+    {
+      "code": "9984",
+      "name": "ソフトバンクグループ",
+      "market": "プライム（内国株式）",
+      "industry": null,
+      "source_types": [
+        "investor"
+      ],
+      "score": 8.6,
+      "kabu_score": null,
+      "signal": null,
+      "rsi14": null,
+      "change": null,
+      "volume_ratio": null,
+      "heat_score": 6.0,
+      "selection_basis": [
+        "投資家話題2位以内"
+      ],
+      "reason": "投資家話題2位以内（話題強度6.0）。",
+      "movement_type": "話題集中",
+      "material_summary": "1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(6721) Y K 掲 AIコメント ウインテスト、昨日のS高から一転急落(大手製造企業への「ＰＵＲＥ－ＫＡＬＩＳ」正式採用 株価調整の動きと買い支えライン 今後の事業展開への期待と短期的な値動き) 5位 ",
+      "explanation": {
+        "why_selected": "投資家話題ランキング2位＋当日の話題化",
+        "what_is_happening": "1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(6721) Y K 掲 AIコメント ウインテスト、昨日のS高から一転急落(大手製造企業への「ＰＵＲＥ－ＫＡＬＩＳ」正式採用 株価調整の動きと買い支えライン 今後の事業展開への期待と短期的な値動き) 5位",
+        "material_category": "株価上昇・需給/値動き",
+        "score_breakdown": {
+          "source_types": 1,
+          "mentions": 1,
+          "investor_rank": 2
+        }
+      },
+      "research_memo": {
+        "headline": "1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(6721) Y K 掲 AIコメント ウインテスト、昨日のS高から一転急落(大手製造企業への「ＰＵＲＥ－ＫＡＬＩＳ」正式採用 株価調整の動きと買い支えライン 今後の事業展開への期待と短期的な値動き) 5位",
+        "summary": "【話題の事実】投資家話題ランキングは2位。情報源は1種類（投資家話題）。同日言及は1件。【材料】1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(6721) Y K 掲 AIコメント ウインテスト、昨日のS高から一転急落(大手製造企業への「ＰＵＲＥ－ＫＡＬＩＳ」正式採用 株価調整の動きと買い支えライン 今後の事業展開への期待と短期的な値動き) 5位【値動き確認】日次株価データからの確認材料はありません。",
+        "why": "【選定理由】投資家話題の上位に入り、上記の情報量・材料・値動きの確認がそろったため、当日の注目候補として残しました。",
+        "category": "株価上昇・需給/値動き",
+        "evidence": [
+          "投資家話題ランキングは2位",
+          "情報源は1種類（投資家話題）",
+          "同日言及は1件"
+        ],
+        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
+        "source_count": 1,
+        "mention_count": 1,
+        "sources": [
+          "投資家話題"
+        ],
+        "detail": "1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(6721) Y K 掲 AIコメント ウインテスト、昨日のS高から一転急落(大手製造企業への「ＰＵＲＥ－ＫＡＬＩＳ」正式採用 株価調整の動きと買い支えライン 今後の事業展開への期待と短期的な値動き) 5位",
+        "heat_score": 6.0
+      },
+      "sources": [
         {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lZm92cnNDWE5CN05nTTNuS3BiVVNMX1AyM0xNRmVMZ044Nzd6dnlXZG5falpzQTYxMC1oMGI5SHdUM0c4MW1RNTJrdU8xR2Z3SThTOEFEbUZOQmpCd2JocnRxNDJuRHFVUEo5NGFuVQ?oc=5"
+          "name": "チャートなび",
+          "type": "investor",
+          "title": "1位 (233) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、自社株買いも重い展開(自社株買い開始も株価は下落傾向 東芝からの売り圧力との攻防 信用期日通過後の動向に注目) 2位 (90) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号で新章突入！(耐量子計算機暗号関連での物色 上場来高値更新の勢い 機関投資家の買い集め示唆) 3位 (85) ソフトバンクグループ(9984) Y K 掲 AIコメント ソフトバンクＧ、激しい値動きに投資家騒然(オープンＡＩ関連の好感度 アルゴリズムによる値動き クロージングオプションの動向) 4位 (62) ウインテスト(6721) Y K 掲 AIコメント ウインテスト、昨日のS高から一転急落(大手製造企業への「ＰＵＲＥ－ＫＡＬＩＳ」正式採用 株価調整の動きと買い支えライン 今後の事業展開への期待と短期的な値動き) 5位 ",
+          "url": "https://chartnavi.com/scan/wadai/date/_20261223/"
         }
       ],
       "selection_eligible": true
