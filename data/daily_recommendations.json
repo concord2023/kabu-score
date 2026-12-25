@@ -1,14 +1,84 @@
 {
-  "updated_at": "2026-12-25T00:40:36.714211+09:00",
-  "date": "2026-12-25",
+  "updated_at": "2026-12-26T00:40:43.524547+09:00",
+  "date": "2026-12-26",
   "title": "今日の注目5選",
   "status": "ok",
   "method": "同日公開の投資家話題・ニュース/開示・大量保有・カタリスト・アナリスト・テーマ・YouTubeを複数の検索角度から収集。投資家話題順位、情報源の種類、同日言及数、株価/出来高、具体的材料を組み合わせ、複数のルートのいずれかを満たす銘柄を最大5件表示する。無理に5件へ水増ししない。これはBUY判定ではない。",
   "source_policy": "各記事・動画へのリンクと発信元を保存。外部情報の注目度とkabu-scoreの総合BUY判定は別物として表示する。",
   "errors": [],
-  "candidate_pool": 84,
-  "eligible_count": 14,
+  "candidate_pool": 79,
+  "eligible_count": 13,
   "candidates": [
+    {
+      "code": "4498",
+      "name": "サイバートラスト",
+      "market": "グロース（内国株式）",
+      "industry": null,
+      "source_types": [
+        "YouTube",
+        "investor"
+      ],
+      "score": 13.1,
+      "kabu_score": null,
+      "signal": null,
+      "rsi14": null,
+      "change": null,
+      "volume_ratio": null,
+      "heat_score": 11.0,
+      "selection_basis": [
+        "投資家話題2位以内",
+        "2種類の情報源",
+        "同日2件の言及"
+      ],
+      "reason": "投資家話題2位以内＋2種類の情報源＋同日2件の言及（話題強度11.0）。",
+      "movement_type": "複数情報源で話題",
+      "material_summary": "コリス、クリスマスに悲鳴！(3日連続ストップ安、株価半値以下に暴落 新規治療施設6施設追加も、悪材料か？ 個人投資家の悲痛な叫び、恐怖と混乱) 2位 (226) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、ジェットコースター級の激しい値動きに投資家困惑(自社株買いの動向が株価に影響 輸出規制法案による中国メモリ脅威軽減で追い風との見方も 信用買い残の多さが需給の重し) 3位 (132) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号でS高！(耐量子暗号（PQC）関連銘柄として注目 政府の工程表策定報道が後押し ストップ高で高値更新の勢い) 4位 (81) メドレックス(4586) Y K 掲 AIコメント メドレックス、業績予想下方修正＆上市延期(今期最終赤字幅拡大 「Bondlido」上市時期延期 PTSストップ安) 5位 (80) ハーモニック・ドライブ",
+      "explanation": {
+        "why_selected": "投資家話題ランキング2位＋2種類の情報源",
+        "what_is_happening": "コリス、クリスマスに悲鳴！(3日連続ストップ安、株価半値以下に暴落 新規治療施設6施設追加も、悪材料か？ 個人投資家の悲痛な叫び、恐怖と混乱) 2位 (226) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、ジェットコースター級の激しい値動きに投資家困惑(自社株買いの動向が株価に影響 輸出規制法案による中国メモリ脅威軽減で追い風との見方も 信用買い残の多さが需給の重し) 3位 (132) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号でS高！(耐量子暗号（PQC）関連銘柄として注目 政府の工程表策定報道が後押し ストップ高で高値更新の勢い) 4位 (81) メドレックス(4586) Y K 掲 AIコメント メドレックス、業績予想下方修正＆上市延期(今期最終赤字幅拡大 「Bondlido」上市時期延期 PTSストップ安) 5位 (80) ハーモニック・ドライブ",
+        "material_category": "株価上昇・需給/値動き",
+        "score_breakdown": {
+          "source_types": 2,
+          "mentions": 2,
+          "investor_rank": 2
+        }
+      },
+      "research_memo": {
+        "headline": "コリス、クリスマスに悲鳴！(3日連続ストップ安、株価半値以下に暴落 新規治療施設6施設追加も、悪材料か？ 個人投資家の悲痛な叫び、恐怖と混乱) 2位 (226) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、ジェットコースター級の激しい値動きに投資家困惑(自社株買いの動向が株価に影響 輸出規制法案による中国メモリ脅威軽減で追い風との見方も 信用買い残の多さが需給の重し) 3位 (132) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号でS高！(耐量子暗号（PQC）関連銘柄として注目 政府の工程表策定報道が後押し ストップ高で高値更新の勢い) 4位 (81) メドレックス(4586) Y K 掲 AIコメント メドレックス、業績予想下方修正＆上市延期(今期最終赤字幅拡大 「Bondlido」上市時期延期 PTSストップ安) 5位 (80) ハーモニック・ドライブ",
+        "summary": "【話題の事実】投資家話題ランキングは2位。情報源は2種類（YouTube・投資家話題）。同日言及は2件。【材料】コリス、クリスマスに悲鳴！(3日連続ストップ安、株価半値以下に暴落 新規治療施設6施設追加も、悪材料か？ 個人投資家の悲痛な叫び、恐怖と混乱) 2位 (226) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、ジェットコースター級の激しい値動きに投資家困惑(自社株買いの動向が株価に影響 輸出規制法案による中国メモリ脅威軽減で追い風との見方も 信用買い残の多さが需給の重し) 3位 (132) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号でS高！(耐量子暗号（PQC）関連銘柄として注目 政府の工程表策定報道が後押し ストップ高で高値更新の勢い) 4位 (81) メドレックス(4586) Y K 掲 AIコメント メドレックス、業績予想下方修正＆上市延期(今期最終赤字幅拡大 「Bondlido」上市時期延期 PTSストップ安) 5位 (80) ハーモニック・ドライブ / マイナポータル情報漏洩/サイバートラスト/ユビキタスAI/《決算速報》 高島屋 営業利益9.4%増/日経平均株価 下落/株式情報/最新情報12月25日(金)〈Every Stock NEWS〉 - YouTube【値動き確認】日次株価データからの確認材料はありません。",
+        "why": "【選定理由】投資家話題の上位に入り、上記の情報量・材料・値動きの確認がそろったため、当日の注目候補として残しました。",
+        "category": "株価上昇・需給/値動き",
+        "evidence": [
+          "投資家話題ランキングは2位",
+          "情報源は2種類（YouTube・投資家話題）",
+          "同日言及は2件"
+        ],
+        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
+        "source_count": 2,
+        "mention_count": 2,
+        "sources": [
+          "YouTube",
+          "投資家話題"
+        ],
+        "detail": "コリス、クリスマスに悲鳴！(3日連続ストップ安、株価半値以下に暴落 新規治療施設6施設追加も、悪材料か？ 個人投資家の悲痛な叫び、恐怖と混乱) 2位 (226) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、ジェットコースター級の激しい値動きに投資家困惑(自社株買いの動向が株価に影響 輸出規制法案による中国メモリ脅威軽減で追い風との見方も 信用買い残の多さが需給の重し) 3位 (132) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号でS高！(耐量子暗号（PQC）関連銘柄として注目 政府の工程表策定報道が後押し ストップ高で高値更新の勢い) 4位 (81) メドレックス(4586) Y K 掲 AIコメント メドレックス、業績予想下方修正＆上市延期(今期最終赤字幅拡大 「Bondlido」上市時期延期 PTSストップ安) 5位 (80) ハーモニック・ドライブ / マイナポータル情報漏洩/サイバートラスト/ユビキタスAI/《決算速報》 高島屋 営業利益9.4%増/日経平均株価 下落/株式情報/最新情報12月25日(金)〈Every Stock NEWS〉 - YouTube",
+        "heat_score": 11.0
+      },
+      "sources": [
+        {
+          "name": "チャートなび",
+          "type": "investor",
+          "title": "コリス、クリスマスに悲鳴！(3日連続ストップ安、株価半値以下に暴落 新規治療施設6施設追加も、悪材料か？ 個人投資家の悲痛な叫び、恐怖と混乱) 2位 (226) キオクシアホールディングス(285A) Y K 掲 AIコメント キオクシア、ジェットコースター級の激しい値動きに投資家困惑(自社株買いの動向が株価に影響 輸出規制法案による中国メモリ脅威軽減で追い風との見方も 信用買い残の多さが需給の重し) 3位 (132) サイバートラスト(4498) Y K 掲 AIコメント サイバートラスト、耐量子暗号でS高！(耐量子暗号（PQC）関連銘柄として注目 政府の工程表策定報道が後押し ストップ高で高値更新の勢い) 4位 (81) メドレックス(4586) Y K 掲 AIコメント メドレックス、業績予想下方修正＆上市延期(今期最終赤字幅拡大 「Bondlido」上市時期延期 PTSストップ安) 5位 (80) ハーモニック・ドライブ",
+          "url": "https://chartnavi.com/scan/wadai/date/_20261226/"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "マイナポータル情報漏洩/サイバートラスト/ユビキタスAI/《決算速報》 高島屋 営業利益9.4%増/日経平均株価 下落/株式情報/最新情報12月25日(金)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92NmZxQVFNMGFSRGJkdUtYN2tXV1VZQ1k3RGdnMUdwbC04NFNfMWYtUHJTYlFKVVBTNWlLdFZvcUFBbjhSbFUtN3FZR2ZaZV9BWWF0aGt3?oc=5"
+        }
+      ],
+      "selection_eligible": true
+    },
     {
       "code": "6857",
       "name": "アドバンテスト",
@@ -20,7 +90,7 @@
         "テーマ",
         "ニュース"
       ],
-      "score": 22.3,
+      "score": 23.8,
       "kabu_score": null,
       "signal": null,
       "rsi14": null,
@@ -29,49 +99,43 @@
       "heat_score": 10.0,
       "selection_basis": [
         "4種類の情報源",
-        "同日7件の言及"
+        "同日8件の言及"
       ],
-      "reason": "4種類の情報源＋同日7件の言及（話題強度10.0）。",
+      "reason": "4種類の情報源＋同日8件の言及（話題強度10.0）。",
       "movement_type": "複数情報源で話題",
-      "material_summary": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
+      "material_summary": "業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
       "explanation": {
         "why_selected": "4種類の情報源",
-        "what_is_happening": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-        "material_category": "AI・半導体/データセンターテーマ",
+        "what_is_happening": "業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+        "material_category": "株価上昇・需給/値動き",
         "score_breakdown": {
           "source_types": 4,
-          "mentions": 7,
+          "mentions": 8,
           "investor_rank": null
         }
       },
       "research_memo": {
-        "headline": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-        "summary": "【話題の事実】情報源は4種類（YouTube・アナリスト・テーマ・ニュース）。同日言及は7件。【材料】来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン / 業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース / ［動画］銘柄レポート：アドバンテスト（楽天証券の業績予想を上方修正し、目標株価を引き上げる） - media.rakuten-sec.net【値動き確認】日次株価データからの確認材料はありません。",
+        "headline": "業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+        "summary": "【話題の事実】情報源は4種類（YouTube・アナリスト・テーマ・ニュース）。同日言及は8件。【材料】業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース / ［動画］銘柄レポート：アドバンテスト（楽天証券の業績予想を上方修正し、目標株価を引き上げる） - media.rakuten-sec.net / 決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル【値動き確認】日次株価データからの確認材料はありません。",
         "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "AI・半導体/データセンターテーマ",
+        "category": "株価上昇・需給/値動き",
         "evidence": [
           "情報源は4種類（YouTube・アナリスト・テーマ・ニュース）",
-          "同日言及は7件"
+          "同日言及は8件"
         ],
         "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
         "source_count": 4,
-        "mention_count": 7,
+        "mention_count": 8,
         "sources": [
           "YouTube",
           "アナリスト",
           "テーマ",
           "ニュース"
         ],
-        "detail": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン / 業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース / ［動画］銘柄レポート：アドバンテスト（楽天証券の業績予想を上方修正し、目標株価を引き上げる） - media.rakuten-sec.net",
+        "detail": "業績上方修正のアドバンテストが大幅高！ 日立・NECは急落/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」10月29日号（ダイヤモンド・ザイ） - Yahoo!ニュース / ［動画］銘柄レポート：アドバンテスト（楽天証券の業績予想を上方修正し、目標株価を引き上げる） - media.rakuten-sec.net / 決算レポート：アドバンテスト（会社側は2026年3月期業績予想を上方修正した） - トウシル",
         "heat_score": 10.0
       },
       "sources": [
-        {
-          "name": "ニュース・材料検索",
-          "type": "ニュース",
-          "title": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xTTJ4RHpnSzVySDlFamlwck40SHBTUDlJNE5FQWFkRk1Tb2NuYUFLUGlQdHpxZEEwMmNYVzRVdVpFbDVLS0tsMWJINnNoeTh3NEZJ?oc=5"
-        },
         {
           "name": "ニュース・話題検索",
           "type": "ニュース",
@@ -101,6 +165,12 @@
           "type": "テーマ",
           "title": "来週（8/31～9/4）の日経平均株価の予想レンジは、6万4000～6万9000円！ 米･長期金利の動向や、キオクシア、アドバンテストなど半導体株の動向に注目！ - ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xTTJ4RHpnSzVySDlFamlwck40SHBTUDlJNE5FQWFkRk1Tb2NuYUFLUGlQdHpxZEEwMmNYVzRVdVpFbDVLS0tsMWJINnNoeTh3NEZJ?oc=5"
+        },
+        {
+          "name": "YouTube検索",
+          "type": "YouTube",
+          "title": "【ライブ】日経平均株価下落/商船三井 上場来高値/半導体株下落 東京エレクトロン キオクシア アドバンテスト/株式投資/最新情報｜3月19日(木)〈Every Stock NEWS〉 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vWXIxaDdqSzRZemxLaVYzZWFyV0VQMkdXUjYtRWRZbFVKZDNvQzB5WmMyWVhpenkzVDlLSl9sLWRwOFNIUVFhcE1sWHFiaUZSUlpKMkdn?oc=5"
         }
       ],
       "selection_eligible": true
@@ -181,14 +251,14 @@
         {
           "name": "YouTube検索",
           "type": "YouTube",
-          "title": "【6月3日(水)東京株式市場】日経平均株価は最高値更新📈初の6万8000円台／ソフトバンクGは利益確定売りか／IHIや三菱重など宇宙・防衛関連銘柄が下落／日経平均は2倍でも日本経済は2倍ではない - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42blowczQtQW1INEt0V0NwMTVlbVFibXExcUwzSEUyM29iNmRUdHJ1RHB5cXo4NU5iUk0ya1RrVzhQcmc0ZlBIX0lydzZkOV9vQUhyb3RR?oc=5"
+          "title": "【6月23日(火)東京株式市場】日経平均株価は9日ぶり反落📉7万円下回る／アーム株安の影響でソフトバンクG急落／太陽誘電は投資判断引き下げで下落／フジクラ一時14%高まで上昇、目標株価に接近 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ka0VaeVpzZlozcmZ6S0dTZXNDLTNoeUp1d2cyRkl2QWlTSlZIajlYc1RWT2dsR19aS21sdlZYV296ZzJ4MHRjMDM2YlBYSlAtTjBvTk53?oc=5"
         },
         {
           "name": "YouTube検索",
           "type": "YouTube",
-          "title": "【6月23日(火)東京株式市場】日経平均株価は9日ぶり反落📉7万円下回る／アーム株安の影響でソフトバンクG急落／太陽誘電は投資判断引き下げで下落／フジクラ一時14%高まで上昇、目標株価に接近 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ka0VaeVpzZlozcmZ6S0dTZXNDLTNoeUp1d2cyRkl2QWlTSlZIajlYc1RWT2dsR19aS21sdlZYV296ZzJ4MHRjMDM2YlBYSlAtTjBvTk53?oc=5"
+          "title": "【6月3日(水)東京株式市場】日経平均株価は最高値更新📈初の6万8000円台／ソフトバンクGは利益確定売りか／IHIや三菱重など宇宙・防衛関連銘柄が下落／日経平均は2倍でも日本経済は2倍ではない - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42blowczQtQW1INEt0V0NwMTVlbVFibXExcUwzSEUyM29iNmRUdHJ1RHB5cXo4NU5iUk0ya1RrVzhQcmc0ZlBIX0lydzZkOV9vQUhyb3RR?oc=5"
         },
         {
           "name": "YouTube検索",
@@ -357,82 +427,6 @@
           "type": "YouTube",
           "title": "【日経平均急落】6万円割れは買い時なのか／米中間選挙・民主党圧勝でAI相場ついに崩壊？キオクシアの命運／トヨタ・サイゼリヤ・リクルート…半導体以外の注目銘柄《井出真吾の速報解説》 - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QVjZzai16ZlI0Qjc3bDNlQ2p0RVJ2M25ORVJSdG9wRERYZ0JRSlpCRHZmOEhaUDBMZmVBUFhqQUNWN2lOd1RIYTVNbVJSc0RINzFNUTZ3?oc=5"
-        }
-      ],
-      "selection_eligible": true
-    },
-    {
-      "code": "7203",
-      "name": "トヨタ自動車",
-      "market": "プライム（内国株式）",
-      "industry": null,
-      "source_types": [
-        "アナリスト",
-        "開示"
-      ],
-      "score": 8.7,
-      "kabu_score": 4,
-      "signal": "BUY_CANDIDATE",
-      "rsi14": 55.0,
-      "change": -1.22,
-      "volume_ratio": 0.82,
-      "heat_score": 7.0,
-      "selection_basis": [
-        "2種類の情報源",
-        "同日3件の言及"
-      ],
-      "reason": "2種類の情報源＋同日3件の言及（話題強度7.0）。",
-      "movement_type": "複数情報源で話題",
-      "material_summary": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-      "explanation": {
-        "why_selected": "2種類の情報源",
-        "what_is_happening": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "material_category": "投資家の話題・材料",
-        "score_breakdown": {
-          "source_types": 2,
-          "mentions": 3,
-          "investor_rank": null
-        }
-      },
-      "research_memo": {
-        "headline": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "summary": "【話題の事実】情報源は2種類（アナリスト・開示）。同日言及は3件。【材料】トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス / 決算レポート：任天堂（新作ソフトに加え前期発売の定番ソフトが順調）、トヨタ自動車（足元の業績は順調だが、アメリカの輸入関税が懸念材料） - media.rakuten-sec.net【値動き確認】株価は前日比-1.22%。出来高は平常比0.8倍。",
-        "why": "【選定理由】複数種類の情報源で同日に言及が重なったため、単一記事だけの話題ではないと判断して残しました。",
-        "category": "投資家の話題・材料",
-        "evidence": [
-          "情報源は2種類（アナリスト・開示）",
-          "同日言及は3件",
-          "株価は前日比-1.22%",
-          "出来高は平常比0.8倍"
-        ],
-        "check_point": "見出しだけでは因果関係を断定しません。決算短信・適時開示・原記事本文など、リンク先の一次情報を確認してください。",
-        "source_count": 2,
-        "mention_count": 3,
-        "sources": [
-          "アナリスト",
-          "開示"
-        ],
-        "detail": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス / トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス / 決算レポート：任天堂（新作ソフトに加え前期発売の定番ソフトが順調）、トヨタ自動車（足元の業績は順調だが、アメリカの輸入関税が懸念材料） - media.rakuten-sec.net",
-        "heat_score": 7.0
-      },
-      "sources": [
-        {
-          "name": "大量保有・開示検索",
-          "type": "開示",
-          "title": "トヨタ自動車(株)【7203】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DQkM1WTNHT0laZ1dmVk1yeTY4YjB0Y2tQV1MzNUdxVXJzNThLWFotdUd2NDdwZmpQWkpUWWhaOUVhU0VJU05QbFk5YWNOUTRKc3c?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "トヨタ自動車は今後も有望な投資先か？ 注目企業の決算レポート特集 - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lZm92cnNDWE5CN05nTTNuS3BiVVNMX1AyM0xNRmVMZ044Nzd6dnlXZG5falpzQTYxMC1oMGI5SHdUM0c4MW1RNTJrdU8xR2Z3SThTOEFEbUZOQmpCd2JocnRxNDJuRHFVUEo5NGFuVQ?oc=5"
-        },
-        {
-          "name": "アナリスト・レポート検索",
-          "type": "アナリスト",
-          "title": "決算レポート：任天堂（新作ソフトに加え前期発売の定番ソフトが順調）、トヨタ自動車（足元の業績は順調だが、アメリカの輸入関税が懸念材料） - media.rakuten-sec.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzUmotRlVWLVhrYXN4OHFvdmdUUUFhN0tGRFYtcjFQVEprVTNPZHB0bGd4MG9POUJwYk9oT1FodklUVGJhbWd1LW9yQUZ5MU4xdnhNcVRMaG9jZw?oc=5"
         }
       ],
       "selection_eligible": true
