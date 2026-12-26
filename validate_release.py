@@ -236,10 +236,14 @@ bo_no_volume = breakout_signal(synthetic_rows)
 assert_true(bo_no_volume.get('confirmed') is True, 'price breakout should confirm without elevated volume')
 assert_true(bo_no_volume.get('volume_ok') is False, 'synthetic breakout should explicitly show volume is not elevated')
 from regime_model_v2 import decide
-no_volume_stock = {'breakout_signal': {'confirmed': True, 'volume_ok': False, 'held': True, 'ma20_ok': True, 'trend_ok': True, 'extension_ok': True, 'breakout_level': 100, 'breakout_volume_ratio': 1.0, 'distance_from_breakout': 2.0, 'ret5': 2.0}, 'vs20': 2.0, 'ret5': 2.0}
+no_volume_stock = {'breakout_signal': {'confirmed': True, 'volume_ok': False, 'held': True, 'ma20_ok': True, 'trend_ok': True, 'extension_ok': True, 'breakout_level': 100, 'breakout_volume_ratio': 1.0, 'distance_from_breakout': 2.0, 'ret5': 2.0}, 'vs20': 2.0, 'ret5': 2.0, 'rsi14': 60.0, 'vs25': 4.0, 'dow': {'weekly': {'state': '横ばい'}, 'monthly': {'state': '横ばい'}}}
 no_volume_result = decide(no_volume_stock, {'regime': 'RANGE_BREAKOUT'})
 assert_true(no_volume_result.get('signal') == 'BUY_CANDIDATE', 'range breakout route must not require elevated volume')
 assert_true(all(c['label'] != '突破日の出来高1.5倍以上' for c in no_volume_result.get('condition_checks', [])), 'volume must not appear as a mandatory breakout condition')
+overheated_stock = {**no_volume_stock, 'rsi14': 77.0}
+overheated_result = decide(overheated_stock, {'regime': 'RANGE_BREAKOUT'})
+assert_true(overheated_result.get('signal') != 'BUY_CANDIDATE', 'overheated breakout (RSI>=70) must not be BUY')
+assert_true('RSIが過熱していない' in overheated_result.get('missing_conditions', []), 'overheated breakout must name the RSI gate as missing')
 
 # 6. HTML JS syntax is checked separately in CI when Node is available.
 for p in ROOT.glob('*.html'):
@@ -283,7 +287,7 @@ assert_true('IRBANK /usage から残り回数を確認できない' in (ROOT/'ma
 daily_workflow=(ROOT/'.github/workflows/daily-update.yml').read_text(encoding='utf-8')
 assert_true(daily_workflow.count('cron:') == 1 and "'10 17 * * 1-5'" in daily_workflow and '40 17' not in daily_workflow, 'daily update must have exactly one scheduled run and no backup')
 sw=(ROOT/'sw.js').read_text(encoding='utf-8')
-assert_true('kabu-score-v62-dow-pivot' in sw, 'service worker cache must be bumped for the dow pivot method change')
+assert_true('kabu-score-v63-breakout-gates' in sw, 'service worker cache must be bumped for the breakout gate change')
 
 assert_true('Calculate period indicators from the full available monthly history' in (ROOT/'indicators.py').read_text(encoding='utf-8'), 'monthly indicators must be calculated before presentation trimming')
 html=(ROOT/'detail.html').read_text(encoding='utf-8')
@@ -365,7 +369,7 @@ assert_true("if(a<10)return 'neutral'" in inline and "if(a<20)return 'strong '" 
 assert_true('deviation-detail' in detail and "if(a<20)return 'strong '" in detail and "return 'invert '" in detail, 'detail deviation styling must match the main table')
 assert_true('chartHover(timeframe,index,event)' in detail and 'hoverTargets' in detail and 'chart-hover-wrap' in detail, 'technical charts must provide cursor hover values')
 assert_true("const tip=document.getElementById('chart-hover-wrap')" in detail and "function hideChartHover(){const tip=document.getElementById('chart-hover-wrap')" in detail, 'chart tooltip must show/hide the visible wrapper element')
-assert_true('kabu-score-v62-dow-pivot' in sw, 'service worker cache must be bumped for the dow pivot method change')
+assert_true('kabu-score-v63-breakout-gates' in sw, 'service worker cache must be bumped for the breakout gate change')
 assert_true('.chart-hover{margin:0 0 8px' in detail and '.chart-hover{position:absolute' not in detail, 'chart cursor values must be shown outside the chart, not as an overlay covering it')
 assert_true(detail.index('id="chart-hover-wrap"') < detail.index('<div class="chartwrap" data-chart-h'), 'chart cursor value area must be placed outside/above the chart wrap')
 assert_true('initChartHover' in detail, 'chart must show the latest bar values in the outside area on open')

@@ -723,7 +723,7 @@ def breakout_signal(rows):
     ret5=(current/closes[5]-1)*100 if len(closes)>5 else None
     trend_ok=ret5 is not None and ret5>0
     dist=(current/b['level']-1)*100
-    extension_ok=dist <= 15
+    extension_ok=dist <= 5
     confirmed=held and ma_ok and trend_ok and extension_ok
     if confirmed:
         status='レンジ抜け・再上昇'
