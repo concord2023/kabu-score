@@ -331,18 +331,33 @@ def decide(stock, regime):
     # when it is nowhere near a bottom.
     bo = stock.get('breakout_signal') or {}
     if (bo.get('confirmed') or regime.get('regime') == 'RANGE_BREAKOUT') and regime.get('regime') not in ('UPTREND_PULLBACK',):
+        # 過熱ゲート: 20日高値更新は上昇相場では日常的に起きるため、
+        # RSI70以上・25日MA乖離10%超の「伸び切り」で買うと成績が崩れる
+        # （2026-12-26検証: ブレイクBUYの20日後平均は現行-2.9%、
+        # RSI70以上だけだと-6.5%、RSI70未満に限ると+1.7%）。
+        # 週足・月足ともダウ下降中の逆行BUYも認めない。
+        rsi = _f(stock.get('rsi14'))
+        vs25 = _f(stock.get('vs25'))
+        dow = stock.get('dow') or {}
+        both_dow_down = ((dow.get('weekly') or {}).get('state') == '下降トレンド中'
+                         and (dow.get('monthly') or {}).get('state') == '下降トレンド中')
         conds = [
             ('20日レンジ高値を突破', True, bo.get('breakout_level'), '直近20日レンジ高値を終値で突破'),
             ('現在も突破水準を維持', bool(bo.get('held')), bo.get('distance_from_breakout'), '突破水準を維持'),
             ('20日MAより上', bool(bo.get('ma20_ok')), stock.get('vs20'), '現在値>20日MA'),
             ('5日騰落率がプラス', bool(bo.get('trend_ok')), bo.get('ret5'), '5日騰落率>0%'),
-            ('ブレイク水準から過熱していない', bool(bo.get('extension_ok')), bo.get('distance_from_breakout'), 'ブレイク水準から+15%以内'),
+            ('ブレイク水準から過熱していない', bool(bo.get('extension_ok')), bo.get('distance_from_breakout'), 'ブレイク水準から+5%以内'),
+            ('RSIが過熱していない', rsi is not None and rsi < 70, rsi, 'RSI<70'),
+            ('25日MA乖離が伸び切っていない', vs25 is not None and vs25 <= 10, vs25, '25日MA乖離<=+10%'),
+            ('週足・月足ともダウ下降中でない', not both_dow_down,
+             f"週:{(dow.get('weekly') or {}).get('state')} 月:{(dow.get('monthly') or {}).get('state')}",
+             '長期トレンドへの逆行でないこと'),
         ]
         checks = [{'label':a,'ok':bool(b),'value':c,'rule':d} for a,b,c,d in conds]
         missing = [c['label'] for c in checks if not c['ok']]
         if not missing:
             signal='BUY_CANDIDATE'
-            reason='レンジブレイク中・再上昇型。レンジ高値突破、突破水準維持、20日MA上、5日騰落率プラス、過熱していないことを確認。出来高増加は信頼度の参考材料で、必須条件ではない。' + (f" 突破日の出来高は平均の{bo.get('breakout_volume_ratio'):.1f}倍。" if _f(bo.get('breakout_volume_ratio')) is not None else '')
+            reason='レンジブレイク中・再上昇型。レンジ高値突破、突破水準維持、20日MA上、5日騰落率プラス、ブレイク水準+5%以内、RSI70未満、25日MA乖離+10%以内、週月ダウ逆行でないことを確認。出来高増加は信頼度の参考材料で、必須条件ではない。' + (f" 突破日の出来高は平均の{bo.get('breakout_volume_ratio'):.1f}倍。" if _f(bo.get('breakout_volume_ratio')) is not None else '')
         else:
             signal='WATCH'
             reason='レンジブレイク中だが、買い条件未達。突破水準維持・20日MA上・短期上昇・過熱していないことを確認してからBUY候補。出来高増加は参考材料で必須ではない。'
