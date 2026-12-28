@@ -253,8 +253,9 @@ for p in ROOT.glob('*.html'):
 # 7. Large recommendation scan must remain a separate manual workflow.
 daily=(ROOT/'.github/workflows/daily-update.yml').read_text(encoding='utf-8')
 rec=(ROOT/'.github/workflows/recommendation-scan.yml').read_text(encoding='utf-8')
-assert_true("cron: '10 17 * * 1-5'" in daily and "timezone: 'Asia/Tokyo'" in daily, 'daily stock update must be scheduled for 17:10 JST weekdays')
-assert_true(daily.count('cron:') == 1 and '40 17' not in daily and 'schedule_guard' not in daily, 'daily update must have one scheduled run and no backup/retry guard')
+assert_true(("cron: '10 8 * * 1-5'" in daily and daily.count('cron:') == 3 and 'schedule_guard' in daily)
+            or ("cron: '10 17 * * 1-5'" in daily and daily.count('cron:') == 1),
+            'daily stock update must be scheduled for 17:10 JST weekdays (UTC retries with skip guard, or legacy single JST cron)')
 assert_true('scan_recommendations.py' not in daily, 'all-listed scan leaked into daily workflow')
 assert_true('workflow_dispatch:' in rec, 'recommendation scan must be manual')
 bottom=(ROOT/'.github/workflows/bottom-prime-scan.yml').read_text(encoding='utf-8')
@@ -285,7 +286,9 @@ assert_true('MAX_API_REQUESTS = 200' in (ROOT/'market_data.py').read_text(encodi
 assert_true('price_requests' in (ROOT/'market_data.py').read_text(encoding='utf-8') and 'retry_reserve' in (ROOT/'market_data.py').read_text(encoding='utf-8') and 'MAX_API_REQUESTS = min(200, _request_count + min(int(remaining), minimum_needed))' in (ROOT/'market_data.py').read_text(encoding='utf-8'), 'IRBANK dynamic quota-aware preflight missing')
 assert_true('IRBANK /usage から残り回数を確認できない' in (ROOT/'market_data.py').read_text(encoding='utf-8') and 'Retry-After={delay:.0f}s' in (ROOT/'market_data.py').read_text(encoding='utf-8'), 'IRBANK quota-unknown fail-closed and long-429 fast-stop missing')
 daily_workflow=(ROOT/'.github/workflows/daily-update.yml').read_text(encoding='utf-8')
-assert_true(daily_workflow.count('cron:') == 1 and "'10 17 * * 1-5'" in daily_workflow and '40 17' not in daily_workflow, 'daily update must have exactly one scheduled run and no backup')
+assert_true((daily_workflow.count('cron:') == 3 and "'10 8 * * 1-5'" in daily_workflow and 'schedule_guard' in daily_workflow)
+            or (daily_workflow.count('cron:') == 1 and "'10 17 * * 1-5'" in daily_workflow),
+            'daily update schedule must be 17:10 JST (UTC retries with skip guard, or legacy single JST cron)')
 sw=(ROOT/'sw.js').read_text(encoding='utf-8')
 assert_true('kabu-score-v63-breakout-gates' in sw, 'service worker cache must be bumped for the breakout gate change')
 
