@@ -1,10 +1,14 @@
 name: Daily stock update
 on:
   schedule:
-    # Exactly one scheduled daily analysis: weekdays at 17:10 Japan time.
-    # No backup schedule or automatic retry.
-    - cron: '10 17 * * 1-5'
-      timezone: 'Asia/Tokyo'
+    # Weekdays 17:10 JST (=08:10 UTC). GitHub scheduled runs are
+    # best-effort and were observed starting hours late (around
+    # 00:37 JST), so two later retries are scheduled and a guard
+    # step skips the analysis if today's data is already saved.
+    # Cron is written in UTC to avoid timezone interpretation drift.
+    - cron: '10 8 * * 1-5'
+    - cron: '40 8 * * 1-5'
+    - cron: '10 9 * * 1-5'
   workflow_dispatch:
     inputs:
       add_stock:
@@ -54,7 +58,27 @@ jobs:
         if: ${{ github.event_name == 'issues' }}
         id: issue_request
         run: python stock_change_from_issue.py
+      - name: Skip if today's analysis is already saved
+        id: schedule_guard
+        if: ${{ github.event_name == 'schedule' }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone, timedelta
+          today = datetime.now(timezone(timedelta(hours=9))).strftime('%Y-%m-%d')
+          skip = 'false'
+          try:
+              updated = json.load(open('data/decision_ranking.json')).get('updated_at', '')
+              if str(updated)[:10] == today:
+                  skip = 'true'
+          except Exception:
+              pass
+          print(f'today={today} skip={skip}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'skip={skip}\n')
+          PY
       - name: Run daily analysis
+        if: ${{ steps.schedule_guard.outputs.skip != 'true' }}
         id: daily_analysis
         env:
           IRBANK_API_KEY: ${{ secrets.IRBANK_API_KEY }}
