@@ -9,7 +9,7 @@ import statistics
 
 from indicators import (
     bollinger, bollinger_sigma_position, bollinger_signal, breadth_points,
-    breakout_signal, build_period_chart_history, candle_reversal_signals,
+    breakout_signal, build_period_chart_history, candle_reversal_signals, structure_confirmation,
     dow_trend_state,
     macd_series, monthly_closes, monthly_macd_bottom_signal, pct,
     relative_points, rsi14, signal_icons, weekly_closes,
@@ -170,6 +170,7 @@ def calc(rows, breadth_info=None, supply_info=None):
     momentum_text = '反発' if change is not None and change > 0 else '下落' if change is not None and change < 0 else '横ばい'
     candle_signal = candle_reversal_signals(rows)
     breakout = breakout_signal(rows)
+    structure = structure_confirmation(rows)
     chart_history_weekly = build_period_chart_history(rows, 'weekly', 60)
     chart_history_monthly = build_period_chart_history(rows, 'monthly', 36)
     dow = dow_trend_state(chart_history_weekly, chart_history_monthly)
@@ -292,6 +293,7 @@ def calc(rows, breadth_info=None, supply_info=None):
         'data_points': len(vals), 'rows_received': len(rows),
         'candle_signal': candle_signal,
         'breakout_signal': breakout,
+        'structure': structure,
         'dow': dow,
         'signal_icons': icons,
         'chart_history': chart_history,
