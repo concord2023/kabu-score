@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:01:57.426333+09:00",
+  "updated_at": "2027-01-01T01:21:51.106908+09:00",
   "latest_market_date": "2026-12-30",
   "source": "IRBANK API + 豆腐ハードボイルド（騰落銘柄数）",
   "api_strategy": "price:800-row target/stock; weekly margin:1 endpoint/stock only when cache is stale; valuations:20 fiscal years/stock; Yahoo company forecast PER/EPS/stock; breadth:1/run; monthly MACD:1000-row target only for weekly-RSI<=30; quota preflight via /usage",
@@ -117,6 +117,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -8.48,
         "reason": "現在値2554円。20日レンジ上限2790円、明確な終値ブレイク目安2804円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 1012.0,
+        "prev_low": 1106.0,
+        "swing_high": 1133.0
       },
       "dow": {
         "weekly": {
@@ -4151,9 +4159,11 @@
       "weekly_direction": "DOWN",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
       "regime_reason": "週足は下向きだが、日足が20日MAを回復し、大底反転ローソク足も確認。反転確認済み。",
-      "signal": "BUY_CANDIDATE",
-      "signal_reason": "下降トレンド中だが、20日MA回復・大底反転確認・反転条件を確認した暫定買い候補。",
-      "missing_conditions": [],
+      "signal": "WATCH",
+      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 構造確認（安値切り上げ＋スイング高値上抜け）",
+      "missing_conditions": [
+        "構造確認（安値切り上げ＋スイング高値上抜け）"
+      ],
       "condition_checks": [
         {
           "label": "75日MAより5%以上下",
@@ -4184,11 +4194,17 @@
           "ok": true,
           "value": "週足ダウ下降トレンド中から転換",
           "rule": "大底反転サイン、または週足ダウが直近4週以内に下降トレンド中から転換"
+        },
+        {
+          "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
+          "ok": false,
+          "value": "安値切り上げなし（1106.0→1012.0） / スイング高値1133.0上抜けなし",
+          "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY",
-      "buy_proximity": 1.0,
+      "buy_stage": "BUY接近",
+      "buy_proximity": 0.83,
       "signal_type": "BOTTOM_REVERSAL",
       "code": "5803",
       "name": "フジクラ",
@@ -4273,7 +4289,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:02:08.140653+09:00",
+      "per_updated_at": "2027-01-01T01:22:00.547743+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -4295,7 +4311,7 @@
         "period_end": "2026-12-30",
         "bars": 2967,
         "total_volume": 10459622700.0,
-        "built_at": "2026-12-31T01:02:09.966383+09:00",
+        "built_at": "2027-01-01T01:22:02.429577+09:00",
         "arr": [
           {
             "price": 659.64,
@@ -4653,6 +4669,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -2.24,
         "reason": "現在値4284円。20日レンジ上限4382円、明確な終値ブレイク目安4404円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 11100.0,
+        "prev_low": 10540.0,
+        "swing_high": 11540.0
       },
       "dow": {
         "weekly": {
@@ -8800,7 +8824,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:02:15.213933+09:00",
+      "per_updated_at": "2027-01-01T01:22:07.391800+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -8822,7 +8846,7 @@
         "period_end": "2026-12-30",
         "bars": 2993,
         "total_volume": 3997738900.0,
-        "built_at": "2026-12-31T01:02:17.221509+09:00",
+        "built_at": "2027-01-01T01:22:09.147035+09:00",
         "arr": [
           {
             "price": 2995.46,
@@ -9187,6 +9211,14 @@
         "extension_ok": true,
         "ret5": 8.53,
         "reason": "2026-12-30に20日レンジ高値6030円を終値で上抜け。突破日の出来高は直前20日平均の0.9倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 4790.0,
+        "prev_low": 4710.0,
+        "swing_high": 4915.0
       },
       "dow": {
         "weekly": {
@@ -13222,9 +13254,10 @@
       "regime": "RANGE_BREAKOUT",
       "regime_reason": "レンジ上限を確認付きでブレイク中。現在の買いシグナルは通常の上昇トレンドではなく、レンジブレイク・再上昇型。",
       "signal": "WATCH",
-      "signal_reason": "レンジブレイク中だが、買い条件未達。突破水準維持・20日MA上・短期上昇・過熱していないことを確認してからBUY候補。出来高増加は参考材料で必須ではない。",
+      "signal_reason": "レンジブレイク中だが、買い条件未達（ブレイク候補・WATCH）。強候補条件（突破出来高1.5倍以上＋200日MA上）を含む全条件を確認してからBUY候補。未達: 25日MA乖離が伸び切っていない / 強候補条件（突破出来高1.5倍以上＋200日MA上）",
       "missing_conditions": [
-        "25日MA乖離が伸び切っていない"
+        "25日MA乖離が伸び切っていない",
+        "強候補条件（突破出来高1.5倍以上＋200日MA上）"
       ],
       "condition_checks": [
         {
@@ -13270,6 +13303,12 @@
           "rule": "25日MA乖離<=+10%"
         },
         {
+          "label": "強候補条件（突破出来高1.5倍以上＋200日MA上）",
+          "ok": false,
+          "value": "出来高0.95倍 / 200日MA乖離35.75%",
+          "rule": "突破出来高>=1.5倍 かつ 現在値>200日MA"
+        },
+        {
           "label": "週足・月足ともダウ下降中でない",
           "ok": true,
           "value": "週:横ばい 月:横ばい",
@@ -13278,7 +13317,7 @@
       ],
       "one_condition_away": false,
       "buy_stage": "BUY接近",
-      "buy_proximity": 0.89,
+      "buy_proximity": 0.8,
       "signal_type": "RANGE_BREAKOUT",
       "code": "6701",
       "name": "NEC",
@@ -13379,7 +13418,7 @@
         "switch_date_basis": "取得できず"
       },
       "per_forecast_error": "Yahooから会社予想PER/EPSを取得できませんでした (timeseries: Yahoo forward P/E unavailable (https://query1.finance.yahoo.com: unavailable; https://query2.finance.yahoo.com: unavailable); https://query1.finance.yahoo.com: HTTP Error 401: Unauthorized; https://query2.finance.yahoo.com: HTTP Error 401: Unauthorized)",
-      "per_updated_at": "2026-12-31T01:02:21.535794+09:00",
+      "per_updated_at": "2027-01-01T01:22:13.638577+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -13401,7 +13440,7 @@
         "period_end": "2026-12-30",
         "bars": 2996,
         "total_volume": 1562669600.0,
-        "built_at": "2026-12-31T01:02:23.428368+09:00",
+        "built_at": "2027-01-01T01:22:15.660624+09:00",
         "arr": [
           {
             "price": 2528.18,
@@ -13766,6 +13805,14 @@
         "extension_ok": true,
         "ret5": 7.63,
         "reason": "2026-12-29に20日レンジ高値2712円を終値で上抜け。突破日の出来高は直前20日平均の0.9倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 4805.0,
+        "prev_low": 4650.0,
+        "swing_high": 5090.0
       },
       "dow": {
         "weekly": {
@@ -17807,9 +17854,11 @@
       "weekly_direction": "DOWN",
       "regime": "RANGE_BREAKOUT",
       "regime_reason": "レンジ上限を確認付きでブレイク中。現在の買いシグナルは通常の上昇トレンドではなく、レンジブレイク・再上昇型。",
-      "signal": "BUY_CANDIDATE",
-      "signal_reason": "レンジブレイク中・再上昇型。レンジ高値突破、突破水準維持、20日MA上、5日騰落率プラス、ブレイク水準+5%以内、RSI70未満、25日MA乖離+10%以内、週月ダウ逆行でないことを確認。出来高増加は信頼度の参考材料で、必須条件ではない。 突破日の出来高は平均の0.9倍。",
-      "missing_conditions": [],
+      "signal": "WATCH",
+      "signal_reason": "レンジブレイク中だが、買い条件未達（ブレイク候補・WATCH）。強候補条件（突破出来高1.5倍以上＋200日MA上）を含む全条件を確認してからBUY候補。未達: 強候補条件（突破出来高1.5倍以上＋200日MA上）",
+      "missing_conditions": [
+        "強候補条件（突破出来高1.5倍以上＋200日MA上）"
+      ],
       "condition_checks": [
         {
           "label": "20日レンジ高値を突破",
@@ -17854,6 +17903,12 @@
           "rule": "25日MA乖離<=+10%"
         },
         {
+          "label": "強候補条件（突破出来高1.5倍以上＋200日MA上）",
+          "ok": false,
+          "value": "出来高0.9倍 / 200日MA乖離-4.9%",
+          "rule": "突破出来高>=1.5倍 かつ 現在値>200日MA"
+        },
+        {
           "label": "週足・月足ともダウ下降中でない",
           "ok": true,
           "value": "週:横ばい 月:下降トレンド中",
@@ -17861,8 +17916,8 @@
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY",
-      "buy_proximity": 1.0,
+      "buy_stage": "BUY接近",
+      "buy_proximity": 0.9,
       "signal_type": "RANGE_BREAKOUT",
       "code": "6762",
       "name": "TDK",
@@ -17963,7 +18018,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:02:28.473586+09:00",
+      "per_updated_at": "2027-01-01T01:22:20.803127+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -17985,7 +18040,7 @@
         "period_end": "2026-12-30",
         "bars": 2988,
         "total_volume": 2750224200.0,
-        "built_at": "2026-12-31T01:02:30.560519+09:00",
+        "built_at": "2027-01-01T01:22:22.697501+09:00",
         "arr": [
           {
             "price": 1203.15,
@@ -18343,6 +18398,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -2.5,
         "reason": "現在値4483円。20日レンジ上限4598円、明確な終値ブレイク目安4621円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 4415.0,
+        "prev_low": 4475.0,
+        "swing_high": 4620.0
       },
       "dow": {
         "weekly": {
@@ -22520,7 +22583,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:02:35.123422+09:00",
+      "per_updated_at": "2027-01-01T01:22:28.063891+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -22542,7 +22605,7 @@
         "period_end": "2026-12-30",
         "bars": 2994,
         "total_volume": 1239746700.0,
-        "built_at": "2026-12-31T01:02:37.036700+09:00",
+        "built_at": "2027-01-01T01:22:30.032111+09:00",
         "arr": [
           {
             "price": 2629.42,
@@ -22907,6 +22970,14 @@
         "extension_ok": true,
         "ret5": 3.78,
         "reason": "2026-12-30に20日レンジ高値5969円を終値で上抜け。突破日の出来高は直前20日平均の0.8倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 7231.0,
+        "prev_low": 7004.0,
+        "swing_high": 7369.0
       },
       "dow": {
         "weekly": {
@@ -26948,9 +27019,11 @@
       "weekly_direction": "UP",
       "regime": "RANGE_BREAKOUT",
       "regime_reason": "レンジ上限を確認付きでブレイク中。現在の買いシグナルは通常の上昇トレンドではなく、レンジブレイク・再上昇型。",
-      "signal": "BUY_CANDIDATE",
-      "signal_reason": "レンジブレイク中・再上昇型。レンジ高値突破、突破水準維持、20日MA上、5日騰落率プラス、ブレイク水準+5%以内、RSI70未満、25日MA乖離+10%以内、週月ダウ逆行でないことを確認。出来高増加は信頼度の参考材料で、必須条件ではない。 突破日の出来高は平均の0.8倍。",
-      "missing_conditions": [],
+      "signal": "WATCH",
+      "signal_reason": "レンジブレイク中だが、買い条件未達（ブレイク候補・WATCH）。強候補条件（突破出来高1.5倍以上＋200日MA上）を含む全条件を確認してからBUY候補。未達: 強候補条件（突破出来高1.5倍以上＋200日MA上）",
+      "missing_conditions": [
+        "強候補条件（突破出来高1.5倍以上＋200日MA上）"
+      ],
       "condition_checks": [
         {
           "label": "20日レンジ高値を突破",
@@ -26995,6 +27068,12 @@
           "rule": "25日MA乖離<=+10%"
         },
         {
+          "label": "強候補条件（突破出来高1.5倍以上＋200日MA上）",
+          "ok": false,
+          "value": "出来高0.83倍 / 200日MA乖離16.66%",
+          "rule": "突破出来高>=1.5倍 かつ 現在値>200日MA"
+        },
+        {
           "label": "週足・月足ともダウ下降中でない",
           "ok": true,
           "value": "週:横ばい 月:横ばい",
@@ -27002,8 +27081,8 @@
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY",
-      "buy_proximity": 1.0,
+      "buy_stage": "BUY接近",
+      "buy_proximity": 0.9,
       "signal_type": "RANGE_BREAKOUT",
       "code": "6501",
       "name": "日立製作所",
@@ -27104,7 +27183,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:02:41.239581+09:00",
+      "per_updated_at": "2027-01-01T01:22:35.777356+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -27126,7 +27205,7 @@
         "period_end": "2026-12-30",
         "bars": 2991,
         "total_volume": 3386086300.0,
-        "built_at": "2026-12-31T01:02:43.011881+09:00",
+        "built_at": "2027-01-01T01:22:37.639256+09:00",
         "arr": [
           {
             "price": 2696.74,
@@ -27496,6 +27575,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -8.64,
         "reason": "現在値3100円。20日レンジ上限3393円、明確な終値ブレイク目安3410円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 734.2,
+        "prev_low": 736.3,
+        "swing_high": 765.4
       },
       "dow": {
         "weekly": {
@@ -31672,7 +31759,7 @@
         "switch_date_basis": "取得できず"
       },
       "per_forecast_error": "Yahooから会社予想PER/EPSを取得できませんでした (timeseries: Yahoo forward P/E unavailable (https://query1.finance.yahoo.com: unavailable; https://query2.finance.yahoo.com: unavailable); https://query1.finance.yahoo.com: HTTP Error 401: Unauthorized; https://query2.finance.yahoo.com: HTTP Error 401: Unauthorized)",
-      "per_updated_at": "2026-12-31T01:02:47.414388+09:00",
+      "per_updated_at": "2027-01-01T01:22:42.554455+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -31694,7 +31781,7 @@
         "period_end": "2026-12-30",
         "bars": 2995,
         "total_volume": 12848672000.0,
-        "built_at": "2026-12-31T01:02:49.155405+09:00",
+        "built_at": "2027-01-01T01:22:44.558060+09:00",
         "arr": [
           {
             "price": 1467.21,
@@ -32052,6 +32139,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -0.38,
         "reason": "現在値3627円。20日レンジ上限3641円、明確な終値ブレイク目安3659円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 1997.5,
+        "prev_low": 1928.0,
+        "swing_high": 2025.0
       },
       "dow": {
         "weekly": {
@@ -36222,7 +36317,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:02:54.247791+09:00",
+      "per_updated_at": "2027-01-01T01:22:49.604416+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -36244,7 +36339,7 @@
         "period_end": "2026-12-30",
         "bars": 2994,
         "total_volume": 7075030900.0,
-        "built_at": "2026-12-31T01:02:55.761351+09:00",
+        "built_at": "2027-01-01T01:22:51.448716+09:00",
         "arr": [
           {
             "price": 2258.28,
@@ -36612,6 +36707,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -1.26,
         "reason": "現在値3618円。20日レンジ上限3664円、明確な終値ブレイク目安3682円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 982.0,
+        "prev_low": 998.0,
+        "swing_high": 1030.0
       },
       "dow": {
         "weekly": {
@@ -40767,7 +40870,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:00.292832+09:00",
+      "per_updated_at": "2027-01-01T01:22:57.155552+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -40789,7 +40892,7 @@
         "period_end": "2026-12-30",
         "bars": 2989,
         "total_volume": 711660900.0,
-        "built_at": "2026-12-31T01:03:02.211721+09:00",
+        "built_at": "2027-01-01T01:22:58.999679+09:00",
         "arr": [
           {
             "price": 1822.49,
@@ -41147,6 +41250,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": 0.27,
         "reason": "現在値1678円。20日レンジ上限1674円、明確な終値ブレイク目安1682円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 4860.0,
+        "prev_low": 4800.0,
+        "swing_high": 5070.0
       },
       "dow": {
         "weekly": {
@@ -45302,7 +45413,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:07.632795+09:00",
+      "per_updated_at": "2027-01-01T01:23:03.513593+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -45324,7 +45435,7 @@
         "period_end": "2026-12-30",
         "bars": 2992,
         "total_volume": 98438800.0,
-        "built_at": "2026-12-31T01:03:09.590085+09:00",
+        "built_at": "2027-01-01T01:23:05.255644+09:00",
         "arr": [
           {
             "price": 1064.96,
@@ -45694,6 +45805,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -4.25,
         "reason": "現在値912円。20日レンジ上限953円、明確な終値ブレイク目安958円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 1714.0,
+        "prev_low": 1784.0,
+        "swing_high": 1873.0
       },
       "dow": {
         "weekly": {
@@ -49735,9 +49854,11 @@
       "weekly_direction": "DOWN",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
       "regime_reason": "週足は下向きだが、日足が20日MAを回復し、大底反転ローソク足も確認。反転確認済み。",
-      "signal": "BUY_CANDIDATE",
-      "signal_reason": "下降トレンド中だが、20日MA回復・大底反転確認・反転条件を確認した暫定買い候補。 🕯️大底反転サイン：12/29に大底反転サインが成立し、成立から10営業日の有効期間内で、底は割れていません（成立（候補）日の安値885.2円を終値で割ると無効）。",
-      "missing_conditions": [],
+      "signal": "WATCH",
+      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 構造確認（安値切り上げ＋スイング高値上抜け） 🕯️大底反転サイン：12/29に大底反転サインが成立し、成立から10営業日の有効期間内で、底は割れていません（成立（候補）日の安値885.2円を終値で割ると無効）。",
+      "missing_conditions": [
+        "構造確認（安値切り上げ＋スイング高値上抜け）"
+      ],
       "condition_checks": [
         {
           "label": "75日MAより5%以上下",
@@ -49768,11 +49889,17 @@
           "ok": true,
           "value": "大底反転サイン",
           "rule": "大底反転サイン、または週足ダウが直近4週以内に下降トレンド中から転換"
+        },
+        {
+          "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
+          "ok": false,
+          "value": "安値切り上げなし（1784.0→1714.0） / スイング高値1873.0上抜けなし",
+          "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY",
-      "buy_proximity": 1.0,
+      "buy_stage": "BUY接近",
+      "buy_proximity": 0.83,
       "signal_type": "BOTTOM_REVERSAL",
       "code": "3923",
       "name": "ラクス",
@@ -49873,7 +50000,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:14.316067+09:00",
+      "per_updated_at": "2027-01-01T01:23:10.609526+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -49895,7 +50022,7 @@
         "period_end": "2026-12-30",
         "bars": 2998,
         "total_volume": 542468900.0,
-        "built_at": "2026-12-31T01:03:16.152602+09:00",
+        "built_at": "2027-01-01T01:23:12.406721+09:00",
         "arr": [
           {
             "price": 727.49,
@@ -50253,6 +50380,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -8.25,
         "reason": "現在値37700円。20日レンジ上限41090円、明確な終値ブレイク目安41295円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 24540.0,
+        "prev_low": 25135.0,
+        "swing_high": 27780.0
       },
       "dow": {
         "weekly": {
@@ -54424,7 +54559,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:20.870302+09:00",
+      "per_updated_at": "2027-01-01T01:23:16.871812+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -54446,7 +54581,7 @@
         "period_end": "2026-12-30",
         "bars": 2993,
         "total_volume": 2006213700.0,
-        "built_at": "2026-12-31T01:03:22.892522+09:00",
+        "built_at": "2027-01-01T01:23:19.017416+09:00",
         "arr": [
           {
             "price": 10678.88,
@@ -54816,6 +54951,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -7.73,
         "reason": "現在値1670円。20日レンジ上限1810円、明確な終値ブレイク目安1819円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 2100.0,
+        "prev_low": 2080.0,
+        "swing_high": 2835.0
       },
       "dow": {
         "weekly": {
@@ -58313,9 +58456,11 @@
       "weekly_direction": "DOWN",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
       "regime_reason": "週足は下向きだが、日足が20日MAを回復し、大底反転ローソク足も確認。反転確認済み。",
-      "signal": "BUY_CANDIDATE",
-      "signal_reason": "下降トレンド中だが、20日MA回復・大底反転確認・反転条件を確認した暫定買い候補。 🕯️大底反転サイン：12/28に大底反転サインが成立し、成立から10営業日の有効期間内で、底は割れていません（成立（候補）日の安値1,460円を終値で割ると無効）。",
-      "missing_conditions": [],
+      "signal": "WATCH",
+      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 構造確認（安値切り上げ＋スイング高値上抜け） 🕯️大底反転サイン：12/28に大底反転サインが成立し、成立から10営業日の有効期間内で、底は割れていません（成立（候補）日の安値1,460円を終値で割ると無効）。",
+      "missing_conditions": [
+        "構造確認（安値切り上げ＋スイング高値上抜け）"
+      ],
       "condition_checks": [
         {
           "label": "75日MAより5%以上下",
@@ -58346,11 +58491,17 @@
           "ok": true,
           "value": "大底反転サイン",
           "rule": "大底反転サイン、または週足ダウが直近4週以内に下降トレンド中から転換"
+        },
+        {
+          "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
+          "ok": false,
+          "value": "安値切り上げあり（2080.0→2100.0） / スイング高値2835.0上抜けなし",
+          "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY",
-      "buy_proximity": 1.0,
+      "buy_stage": "BUY接近",
+      "buy_proximity": 0.83,
       "signal_type": "BOTTOM_REVERSAL",
       "code": "485A",
       "name": "パワーエックス",
@@ -58370,7 +58521,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:26.252667+09:00",
+      "per_updated_at": "2027-01-01T01:23:22.487687+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -58392,7 +58543,7 @@
         "period_end": "2026-12-30",
         "bars": 1492,
         "total_volume": 874315500.0,
-        "built_at": "2026-12-31T01:03:27.824630+09:00",
+        "built_at": "2027-01-01T01:23:24.314713+09:00",
         "arr": [
           {
             "price": 513.88,
@@ -58750,6 +58901,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -4.01,
         "reason": "現在値5528円。20日レンジ上限5759円、明確な終値ブレイク目安5788円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 2133.5,
+        "prev_low": 2136.5,
+        "swing_high": 2230.5
       },
       "dow": {
         "weekly": {
@@ -62785,10 +62944,11 @@
       "regime": "DOWNTREND_REVERSAL_WAIT",
       "regime_reason": "週足は下向きだが、日足に下げ止まり/反発の兆候。ローソク足・20日MAの反転確認待ち。",
       "signal": "WATCH",
-      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 75日MAより5%以上下 / 大底反転確認（ローソク足／週足ダウ転換）",
+      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 75日MAより5%以上下 / 大底反転確認（ローソク足／週足ダウ転換） / 構造確認（安値切り上げ＋スイング高値上抜け）",
       "missing_conditions": [
         "75日MAより5%以上下",
-        "大底反転確認（ローソク足／週足ダウ転換）"
+        "大底反転確認（ローソク足／週足ダウ転換）",
+        "構造確認（安値切り上げ＋スイング高値上抜け）"
       ],
       "condition_checks": [
         {
@@ -62820,11 +62980,17 @@
           "ok": false,
           "value": "なし",
           "rule": "大底反転サイン、または週足ダウが直近4週以内に下降トレンド中から転換"
+        },
+        {
+          "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
+          "ok": false,
+          "value": "安値切り上げなし（2136.5→2133.5） / スイング高値2230.5上抜けなし",
+          "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
       "one_condition_away": false,
       "buy_stage": "WATCH",
-      "buy_proximity": 0.6,
+      "buy_proximity": 0.5,
       "signal_type": "BOTTOM_REVERSAL",
       "code": "8591",
       "name": "オリックス",
@@ -62925,7 +63091,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:32.153892+09:00",
+      "per_updated_at": "2027-01-01T01:23:29.145807+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -62947,7 +63113,7 @@
         "period_end": "2026-12-30",
         "bars": 2991,
         "total_volume": 833502500.0,
-        "built_at": "2026-12-31T01:03:34.040432+09:00",
+        "built_at": "2027-01-01T01:23:31.066150+09:00",
         "arr": [
           {
             "price": 2635.43,
@@ -63305,6 +63471,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": 0.38,
         "reason": "現在値2393円。20日レンジ上限2384円、明確な終値ブレイク目安2396円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": true,
+        "last_low": 4135.0,
+        "prev_low": 4166.0,
+        "swing_high": 4234.0
       },
       "dow": {
         "weekly": {
@@ -67468,7 +67642,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:39.429625+09:00",
+      "per_updated_at": "2027-01-01T01:23:35.786214+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -67490,7 +67664,7 @@
         "period_end": "2026-12-30",
         "bars": 2990,
         "total_volume": 2211054300.0,
-        "built_at": "2026-12-31T01:03:41.368030+09:00",
+        "built_at": "2027-01-01T01:23:37.877482+09:00",
         "arr": [
           {
             "price": 1214.24,
@@ -67848,6 +68022,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -2.94,
         "reason": "現在値5283円。20日レンジ上限5443円、明確な終値ブレイク目安5470円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 4398.0,
+        "prev_low": 4453.0,
+        "swing_high": 4625.0
       },
       "dow": {
         "weekly": {
@@ -72014,7 +72196,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:46.790109+09:00",
+      "per_updated_at": "2027-01-01T01:23:42.319451+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -72036,7 +72218,7 @@
         "period_end": "2026-12-30",
         "bars": 2990,
         "total_volume": 2762273000.0,
-        "built_at": "2026-12-31T01:03:48.629189+09:00",
+        "built_at": "2027-01-01T01:23:44.209722+09:00",
         "arr": [
           {
             "price": 2343.68,
@@ -72422,6 +72604,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -11.22,
         "reason": "現在値3023円。20日レンジ上限3405円、明確な終値ブレイク目安3422円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 1231.0,
+        "prev_low": 1210.0,
+        "swing_high": 1284.0
       },
       "dow": {
         "weekly": {
@@ -76463,9 +76653,11 @@
       "weekly_direction": "DOWN",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
       "regime_reason": "週足は下向きだが、日足が20日MAを回復し、大底反転ローソク足も確認。反転確認済み。",
-      "signal": "BUY_CANDIDATE",
-      "signal_reason": "下降トレンド中だが、20日MA回復・大底反転確認・反転条件を確認した暫定買い候補。 🕯️大底反転サイン：12/28に大底反転サインが成立し、成立から10営業日の有効期間内で、底は割れていません（成立（候補）日の安値2,885.5円を終値で割ると無効）。",
-      "missing_conditions": [],
+      "signal": "WATCH",
+      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 構造確認（安値切り上げ＋スイング高値上抜け） 🕯️大底反転サイン：12/28に大底反転サインが成立し、成立から10営業日の有効期間内で、底は割れていません（成立（候補）日の安値2,885.5円を終値で割ると無効）。",
+      "missing_conditions": [
+        "構造確認（安値切り上げ＋スイング高値上抜け）"
+      ],
       "condition_checks": [
         {
           "label": "75日MAより5%以上下",
@@ -76496,11 +76688,17 @@
           "ok": true,
           "value": "大底反転サイン",
           "rule": "大底反転サイン、または週足ダウが直近4週以内に下降トレンド中から転換"
+        },
+        {
+          "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
+          "ok": false,
+          "value": "安値切り上げあり（1210.0→1231.0） / スイング高値1284.0上抜けなし",
+          "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY",
-      "buy_proximity": 1.0,
+      "buy_stage": "BUY接近",
+      "buy_proximity": 0.83,
       "signal_type": "BOTTOM_REVERSAL",
       "code": "6752",
       "name": "パナソニック ホールディングス",
@@ -76601,7 +76799,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:03:56.608328+09:00",
+      "per_updated_at": "2027-01-01T01:23:51.018165+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -76623,7 +76821,7 @@
         "period_end": "2026-12-30",
         "bars": 2984,
         "total_volume": 2538680000.0,
-        "built_at": "2026-12-31T01:03:58.543548+09:00",
+        "built_at": "2027-01-01T01:23:52.810963+09:00",
         "arr": [
           {
             "price": 1409.32,
@@ -76981,6 +77179,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -21.1,
         "reason": "現在値9081円。20日レンジ上限11510円、明確な終値ブレイク目安11568円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 1553.0,
+        "prev_low": 1585.0,
+        "swing_high": 1930.0
       },
       "dow": {
         "weekly": {
@@ -80807,9 +81013,10 @@
       "regime": "DOWNTREND_REVERSAL_WAIT",
       "regime_reason": "週足は下向きだが、日足に下げ止まり/反発の兆候。ローソク足・20日MAの反転確認待ち。",
       "signal": "WATCH",
-      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 20日MA回復（終値が20日MA以上）",
+      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 20日MA回復（終値が20日MA以上） / 構造確認（安値切り上げ＋スイング高値上抜け）",
       "missing_conditions": [
-        "20日MA回復（終値が20日MA以上）"
+        "20日MA回復（終値が20日MA以上）",
+        "構造確認（安値切り上げ＋スイング高値上抜け）"
       ],
       "condition_checks": [
         {
@@ -80841,11 +81048,17 @@
           "ok": true,
           "value": "週足ダウ下降トレンド中から転換",
           "rule": "大底反転サイン、または週足ダウが直近4週以内に下降トレンド中から転換"
+        },
+        {
+          "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
+          "ok": false,
+          "value": "安値切り上げなし（1585.0→1553.0） / スイング高値1930.0上抜けなし",
+          "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY接近",
-      "buy_proximity": 0.8,
+      "buy_stage": "WATCH",
+      "buy_proximity": 0.67,
       "signal_type": "BOTTOM_REVERSAL",
       "code": "285A",
       "name": "キオクシアホールディングス",
@@ -80882,7 +81095,7 @@
         "switch_date_basis": "取得できず"
       },
       "per_forecast_error": "Yahooから会社予想PER/EPSを取得できませんでした (timeseries: Yahoo forward P/E unavailable (https://query1.finance.yahoo.com: unavailable; https://query2.finance.yahoo.com: unavailable); https://query1.finance.yahoo.com: HTTP Error 401: Unauthorized; https://query2.finance.yahoo.com: HTTP Error 401: Unauthorized)",
-      "per_updated_at": "2026-12-31T01:04:03.180440+09:00",
+      "per_updated_at": "2027-01-01T01:23:57.119636+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -80904,7 +81117,7 @@
         "period_end": "2026-12-30",
         "bars": 2965,
         "total_volume": 13200681600.0,
-        "built_at": "2026-12-31T01:04:04.831844+09:00",
+        "built_at": "2027-01-01T01:23:59.110792+09:00",
         "arr": [
           {
             "price": 812.19,
@@ -81269,6 +81482,14 @@
         "extension_ok": true,
         "ret5": 2.3,
         "reason": "2026-12-30に20日レンジ高値6228円を終値で上抜け。突破日の出来高は直前20日平均の0.8倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 3050.0,
+        "prev_low": 3073.0,
+        "swing_high": 3185.0
       },
       "dow": {
         "weekly": {
@@ -85310,9 +85531,11 @@
       "weekly_direction": "DOWN",
       "regime": "RANGE_BREAKOUT",
       "regime_reason": "レンジ上限を確認付きでブレイク中。現在の買いシグナルは通常の上昇トレンドではなく、レンジブレイク・再上昇型。",
-      "signal": "BUY_CANDIDATE",
-      "signal_reason": "レンジブレイク中・再上昇型。レンジ高値突破、突破水準維持、20日MA上、5日騰落率プラス、ブレイク水準+5%以内、RSI70未満、25日MA乖離+10%以内、週月ダウ逆行でないことを確認。出来高増加は信頼度の参考材料で、必須条件ではない。 突破日の出来高は平均の0.8倍。",
-      "missing_conditions": [],
+      "signal": "WATCH",
+      "signal_reason": "レンジブレイク中だが、買い条件未達（ブレイク候補・WATCH）。強候補条件（突破出来高1.5倍以上＋200日MA上）を含む全条件を確認してからBUY候補。未達: 強候補条件（突破出来高1.5倍以上＋200日MA上）",
+      "missing_conditions": [
+        "強候補条件（突破出来高1.5倍以上＋200日MA上）"
+      ],
       "condition_checks": [
         {
           "label": "20日レンジ高値を突破",
@@ -85357,6 +85580,12 @@
           "rule": "25日MA乖離<=+10%"
         },
         {
+          "label": "強候補条件（突破出来高1.5倍以上＋200日MA上）",
+          "ok": false,
+          "value": "出来高0.85倍 / 200日MA乖離-6.07%",
+          "rule": "突破出来高>=1.5倍 かつ 現在値>200日MA"
+        },
+        {
           "label": "週足・月足ともダウ下降中でない",
           "ok": true,
           "value": "週:横ばい 月:横ばい",
@@ -85364,8 +85593,8 @@
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY",
-      "buy_proximity": 1.0,
+      "buy_stage": "BUY接近",
+      "buy_proximity": 0.9,
       "signal_type": "RANGE_BREAKOUT",
       "code": "6301",
       "name": "コマツ",
@@ -85466,7 +85695,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:04:09.890981+09:00",
+      "per_updated_at": "2027-01-01T01:24:03.808891+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -85488,7 +85717,7 @@
         "period_end": "2026-12-30",
         "bars": 2990,
         "total_volume": 821139000.0,
-        "built_at": "2026-12-31T01:04:11.926804+09:00",
+        "built_at": "2027-01-01T01:24:05.637279+09:00",
         "arr": [
           {
             "price": 3651.68,
@@ -85856,6 +86085,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -4.0,
         "reason": "現在値23510円。20日レンジ上限24490円、明確な終値ブレイク目安24612円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 22190.0,
+        "prev_low": 22210.0,
+        "swing_high": 23070.0
       },
       "dow": {
         "weekly": {
@@ -90064,7 +90301,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:04:17.402696+09:00",
+      "per_updated_at": "2027-01-01T01:24:10.152691+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -90086,7 +90323,7 @@
         "period_end": "2026-12-30",
         "bars": 2994,
         "total_volume": 288077000.0,
-        "built_at": "2026-12-31T01:04:19.405076+09:00",
+        "built_at": "2027-01-01T01:24:11.939346+09:00",
         "arr": [
           {
             "price": 15035.17,
@@ -90454,6 +90691,14 @@
         "breakout_volume_ratio": null,
         "distance_from_breakout": -2.93,
         "reason": "現在値4076円。20日レンジ上限4199円、明確な終値ブレイク目安4220円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 3600.0,
+        "prev_low": 3635.0,
+        "swing_high": 3720.0
       },
       "dow": {
         "weekly": {
@@ -94609,7 +94854,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:04:24.019155+09:00",
+      "per_updated_at": "2027-01-01T01:24:17.229533+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -94631,7 +94876,7 @@
         "period_end": "2026-12-30",
         "bars": 2992,
         "total_volume": 112619700.0,
-        "built_at": "2026-12-31T01:04:26.009655+09:00",
+        "built_at": "2027-01-01T01:24:19.133362+09:00",
         "arr": [
           {
             "price": 3517.47,
@@ -95006,6 +95251,14 @@
         "extension_ok": true,
         "ret5": -0.22,
         "reason": "2026-12-23にレンジ高値を上抜け。突破後は水準を維持しているが、出来高/20MA/上昇継続/過熱度の確認待ち。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 637.0,
+        "prev_low": 638.0,
+        "swing_high": 649.0
       },
       "dow": {
         "weekly": {
@@ -99049,9 +99302,10 @@
       "regime": "RANGE_BREAKOUT",
       "regime_reason": "レンジ上限を上抜けて維持中。20日MA・上昇継続・過熱度などの価格条件を確認中。出来高増加は信頼度の参考材料で、必須条件ではない。",
       "signal": "WATCH",
-      "signal_reason": "レンジブレイク中だが、買い条件未達。突破水準維持・20日MA上・短期上昇・過熱していないことを確認してからBUY候補。出来高増加は参考材料で必須ではない。",
+      "signal_reason": "レンジブレイク中だが、買い条件未達（ブレイク候補・WATCH）。強候補条件（突破出来高1.5倍以上＋200日MA上）を含む全条件を確認してからBUY候補。未達: 5日騰落率がプラス / 強候補条件（突破出来高1.5倍以上＋200日MA上） / 週足・月足ともダウ下降中でない",
       "missing_conditions": [
         "5日騰落率がプラス",
+        "強候補条件（突破出来高1.5倍以上＋200日MA上）",
         "週足・月足ともダウ下降中でない"
       ],
       "condition_checks": [
@@ -99098,6 +99352,12 @@
           "rule": "25日MA乖離<=+10%"
         },
         {
+          "label": "強候補条件（突破出来高1.5倍以上＋200日MA上）",
+          "ok": false,
+          "value": "出来高0.58倍 / 200日MA乖離-11.87%",
+          "rule": "突破出来高>=1.5倍 かつ 現在値>200日MA"
+        },
+        {
           "label": "週足・月足ともダウ下降中でない",
           "ok": false,
           "value": "週:下降トレンド中 月:下降トレンド中",
@@ -99105,8 +99365,8 @@
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY接近",
-      "buy_proximity": 0.78,
+      "buy_stage": "WATCH",
+      "buy_proximity": 0.7,
       "signal_type": "RANGE_BREAKOUT",
       "code": "2329",
       "name": "東北新社",
@@ -99199,7 +99459,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:04:31.347915+09:00",
+      "per_updated_at": "2027-01-01T01:24:24.256553+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -99221,7 +99481,7 @@
         "period_end": "2026-12-30",
         "bars": 2989,
         "total_volume": 26728400.0,
-        "built_at": "2026-12-31T01:04:33.067646+09:00",
+        "built_at": "2027-01-01T01:24:26.671197+09:00",
         "arr": [
           {
             "price": 436.44,
@@ -99614,6 +99874,14 @@
         "extension_ok": true,
         "ret5": 3.25,
         "reason": "2026-12-29に20日レンジ高値2920円を終値で上抜け。突破日の出来高は直前20日平均の1.2倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 4855.0,
+        "prev_low": 4735.0,
+        "swing_high": 4995.0
       },
       "dow": {
         "weekly": {
@@ -103662,9 +103930,11 @@
       "weekly_direction": "DOWN",
       "regime": "RANGE_BREAKOUT",
       "regime_reason": "レンジ上限を確認付きでブレイク中。現在の買いシグナルは通常の上昇トレンドではなく、レンジブレイク・再上昇型。",
-      "signal": "BUY_CANDIDATE",
-      "signal_reason": "レンジブレイク中・再上昇型。レンジ高値突破、突破水準維持、20日MA上、5日騰落率プラス、ブレイク水準+5%以内、RSI70未満、25日MA乖離+10%以内、週月ダウ逆行でないことを確認。出来高増加は信頼度の参考材料で、必須条件ではない。 突破日の出来高は平均の1.2倍。 🕯️大底反転サイン",
-      "missing_conditions": [],
+      "signal": "WATCH",
+      "signal_reason": "レンジブレイク中だが、買い条件未達（ブレイク候補・WATCH）。強候補条件（突破出来高1.5倍以上＋200日MA上）を含む全条件を確認してからBUY候補。未達: 強候補条件（突破出来高1.5倍以上＋200日MA上） 🕯️大底反転サイン",
+      "missing_conditions": [
+        "強候補条件（突破出来高1.5倍以上＋200日MA上）"
+      ],
       "condition_checks": [
         {
           "label": "20日レンジ高値を突破",
@@ -103709,6 +103979,12 @@
           "rule": "25日MA乖離<=+10%"
         },
         {
+          "label": "強候補条件（突破出来高1.5倍以上＋200日MA上）",
+          "ok": false,
+          "value": "出来高1.19倍 / 200日MA乖離-12.54%",
+          "rule": "突破出来高>=1.5倍 かつ 現在値>200日MA"
+        },
+        {
           "label": "週足・月足ともダウ下降中でない",
           "ok": true,
           "value": "週:横ばい 月:下降トレンド中",
@@ -103716,8 +103992,8 @@
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY",
-      "buy_proximity": 1.0,
+      "buy_stage": "BUY接近",
+      "buy_proximity": 0.9,
       "signal_type": "RANGE_BREAKOUT",
       "code": "3465",
       "name": "ケイアイスター不動産",
@@ -103818,7 +104094,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:04:37.646176+09:00",
+      "per_updated_at": "2027-01-01T01:24:31.859530+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -103840,7 +104116,7 @@
         "period_end": "2026-12-30",
         "bars": 2982,
         "total_volume": 33825500.0,
-        "built_at": "2026-12-31T01:04:39.504310+09:00",
+        "built_at": "2027-01-01T01:24:33.619583+09:00",
         "arr": [
           {
             "price": 2028.12,
@@ -104205,6 +104481,14 @@
         "extension_ok": true,
         "ret5": 1.65,
         "reason": "2026-12-29に20日レンジ高値5510円を終値で上抜け。突破日の出来高は直前20日平均の1.8倍。現在も突破水準を維持。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": true,
+        "swing_breakout": false,
+        "last_low": 1597.0,
+        "prev_low": 1592.0,
+        "swing_high": 1677.0
       },
       "dow": {
         "weekly": {
@@ -108261,9 +108545,10 @@
       "regime": "RANGE_BREAKOUT",
       "regime_reason": "レンジ上限を確認付きでブレイク中。現在の買いシグナルは通常の上昇トレンドではなく、レンジブレイク・再上昇型。",
       "signal": "WATCH",
-      "signal_reason": "レンジブレイク中だが、買い条件未達。突破水準維持・20日MA上・短期上昇・過熱していないことを確認してからBUY候補。出来高増加は参考材料で必須ではない。",
+      "signal_reason": "レンジブレイク中だが、買い条件未達（ブレイク候補・WATCH）。強候補条件（突破出来高1.5倍以上＋200日MA上）を含む全条件を確認してからBUY候補。未達: RSIが過熱していない / 強候補条件（突破出来高1.5倍以上＋200日MA上）",
       "missing_conditions": [
-        "RSIが過熱していない"
+        "RSIが過熱していない",
+        "強候補条件（突破出来高1.5倍以上＋200日MA上）"
       ],
       "condition_checks": [
         {
@@ -108309,6 +108594,12 @@
           "rule": "25日MA乖離<=+10%"
         },
         {
+          "label": "強候補条件（突破出来高1.5倍以上＋200日MA上）",
+          "ok": false,
+          "value": "出来高1.82倍 / 200日MA乖離-3.76%",
+          "rule": "突破出来高>=1.5倍 かつ 現在値>200日MA"
+        },
+        {
           "label": "週足・月足ともダウ下降中でない",
           "ok": true,
           "value": "週:横ばい 月:横ばい",
@@ -108317,7 +108608,7 @@
       ],
       "one_condition_away": false,
       "buy_stage": "BUY接近",
-      "buy_proximity": 0.89,
+      "buy_proximity": 0.8,
       "signal_type": "RANGE_BREAKOUT",
       "code": "7278",
       "name": "エクセディ",
@@ -108410,7 +108701,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:04:44.160677+09:00",
+      "per_updated_at": "2027-01-01T01:24:38.453538+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -108432,7 +108723,7 @@
         "period_end": "2026-12-30",
         "bars": 2989,
         "total_volume": 53944300.0,
-        "built_at": "2026-12-31T01:04:46.016971+09:00",
+        "built_at": "2027-01-01T01:24:40.763620+09:00",
         "arr": [
           {
             "price": 3776.12,
@@ -108797,6 +109088,14 @@
         "extension_ok": true,
         "ret5": -1.11,
         "reason": "一度レンジ高値を上抜けたが、現在は突破水準994円を下回る。"
+      },
+      "structure": {
+        "structure": false,
+        "higher_low": false,
+        "swing_breakout": false,
+        "last_low": 552.0,
+        "prev_low": 568.0,
+        "swing_high": 618.0
       },
       "dow": {
         "weekly": {
@@ -112950,7 +113249,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2026-12-31T01:04:50.609846+09:00",
+      "per_updated_at": "2027-01-01T01:24:46.852256+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -112972,7 +113271,7 @@
         "period_end": "2026-12-30",
         "bars": 2667,
         "total_volume": 6531400.0,
-        "built_at": "2026-12-31T01:04:52.440146+09:00",
+        "built_at": "2027-01-01T01:24:48.620043+09:00",
         "arr": [
           {
             "price": 782.2,
@@ -113226,7 +113525,7 @@
       "data_points": 1000,
       "date": "2026-12-30",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
-      "signal": "BUY_CANDIDATE",
+      "signal": "WATCH",
       "relative_strength": 0.75,
       "supply_status": "重い",
       "per_actual_count": 8,
@@ -113274,7 +113573,7 @@
       "data_points": 1000,
       "date": "2026-12-30",
       "regime": "RANGE_BREAKOUT",
-      "signal": "BUY_CANDIDATE",
+      "signal": "WATCH",
       "relative_strength": -0.43,
       "supply_status": "重い",
       "per_actual_count": 10,
@@ -113306,7 +113605,7 @@
       "data_points": 1000,
       "date": "2026-12-30",
       "regime": "RANGE_BREAKOUT",
-      "signal": "BUY_CANDIDATE",
+      "signal": "WATCH",
       "relative_strength": 0.49,
       "supply_status": "改善方向",
       "per_actual_count": 10,
@@ -113386,7 +113685,7 @@
       "data_points": 1000,
       "date": "2026-12-30",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
-      "signal": "BUY_CANDIDATE",
+      "signal": "WATCH",
       "relative_strength": -0.47,
       "supply_status": "重い",
       "per_actual_count": 10,
@@ -113418,7 +113717,7 @@
       "data_points": 250,
       "date": "2026-12-30",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
-      "signal": "BUY_CANDIDATE",
+      "signal": "WATCH",
       "relative_strength": 0.96,
       "supply_status": "重い",
       "per_actual_count": 0,
@@ -113482,7 +113781,7 @@
       "data_points": 1000,
       "date": "2026-12-30",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
-      "signal": "BUY_CANDIDATE",
+      "signal": "WATCH",
       "relative_strength": 0.27,
       "supply_status": "重い",
       "per_actual_count": 10,
@@ -113514,7 +113813,7 @@
       "data_points": 1000,
       "date": "2026-12-30",
       "regime": "RANGE_BREAKOUT",
-      "signal": "BUY_CANDIDATE",
+      "signal": "WATCH",
       "relative_strength": 0.65,
       "supply_status": "重い",
       "per_actual_count": 10,
@@ -113578,7 +113877,7 @@
       "data_points": 1000,
       "date": "2026-12-30",
       "regime": "RANGE_BREAKOUT",
-      "signal": "BUY_CANDIDATE",
+      "signal": "WATCH",
       "relative_strength": -1.08,
       "supply_status": "改善方向",
       "per_actual_count": 10,
@@ -113628,16 +113927,16 @@
   "market_date_mismatch_stocks": 0,
   "failed_stocks": 0,
   "timing": {
-    "total_seconds": 175.0,
+    "total_seconds": 177.5,
     "api_requests": 78,
-    "rate_limit_wait_seconds": 12.1,
+    "rate_limit_wait_seconds": 17.0,
     "retry_count": 0,
-    "http_seconds": 64.2
+    "http_seconds": 58.6
   },
   "irbank_usage_at_start": {
     "limit": 200,
     "used": 0,
     "remaining": 200,
-    "resets_at": "2027-01-01T00:00:00+09:00"
+    "resets_at": "2027-01-02T00:00:00+09:00"
   }
 }
