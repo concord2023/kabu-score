@@ -173,7 +173,7 @@ def calc(rows, breadth_info=None, supply_info=None):
     chart_history_weekly = build_period_chart_history(rows, 'weekly', 60)
     chart_history_monthly = build_period_chart_history(rows, 'monthly', 36)
     dow = dow_trend_state(chart_history_weekly, chart_history_monthly)
-    icons = signal_icons(candle_signal, breakout, supply_info, vr, change, d20, r5, range_position60, rsi, rsi_weekly, bb_daily_signal, bb_weekly_signal, monthly_bottom, dow=dow)
+    icons = signal_icons(candle_signal, breakout, supply_info, vr, change, d20, r5, range_position60, rsi, rsi_weekly, bb_daily_signal, bb_weekly_signal, monthly_bottom, dow=dow, vs200=d200)
 
     # Keep a compact recent history for the UI chart.  The chart is intentionally
     # presentation data only; decisions continue to use the full calculation above.

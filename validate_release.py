@@ -290,7 +290,7 @@ assert_true((daily_workflow.count('cron:') == 3 and "'10 8 * * 1-5'" in daily_wo
             or (daily_workflow.count('cron:') == 1 and "'10 17 * * 1-5'" in daily_workflow),
             'daily update schedule must be 17:10 JST (UTC retries with skip guard, or legacy single JST cron)')
 sw=(ROOT/'sw.js').read_text(encoding='utf-8')
-assert_true('kabu-score-v63-breakout-gates' in sw, 'service worker cache must be bumped for the breakout gate change')
+assert_true('kabu-score-v64-strong-breakout' in sw, 'service worker cache must be bumped for the breakout gate change')
 
 assert_true('Calculate period indicators from the full available monthly history' in (ROOT/'indicators.py').read_text(encoding='utf-8'), 'monthly indicators must be calculated before presentation trimming')
 html=(ROOT/'detail.html').read_text(encoding='utf-8')
@@ -372,7 +372,7 @@ assert_true("if(a<10)return 'neutral'" in inline and "if(a<20)return 'strong '" 
 assert_true('deviation-detail' in detail and "if(a<20)return 'strong '" in detail and "return 'invert '" in detail, 'detail deviation styling must match the main table')
 assert_true('chartHover(timeframe,index,event)' in detail and 'hoverTargets' in detail and 'chart-hover-wrap' in detail, 'technical charts must provide cursor hover values')
 assert_true("const tip=document.getElementById('chart-hover-wrap')" in detail and "function hideChartHover(){const tip=document.getElementById('chart-hover-wrap')" in detail, 'chart tooltip must show/hide the visible wrapper element')
-assert_true('kabu-score-v63-breakout-gates' in sw, 'service worker cache must be bumped for the breakout gate change')
+assert_true('kabu-score-v64-strong-breakout' in sw, 'service worker cache must be bumped for the breakout gate change')
 assert_true('.chart-hover{margin:0 0 8px' in detail and '.chart-hover{position:absolute' not in detail, 'chart cursor values must be shown outside the chart, not as an overlay covering it')
 assert_true(detail.index('id="chart-hover-wrap"') < detail.index('<div class="chartwrap" data-chart-h'), 'chart cursor value area must be placed outside/above the chart wrap')
 assert_true('initChartHover' in detail, 'chart must show the latest bar values in the outside area on open')
