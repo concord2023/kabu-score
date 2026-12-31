@@ -14,7 +14,7 @@ import statistics
 def pct(a, b):
     return ((a / b) - 1) * 100 if a is not None and b not in (None, 0) else None
 
-def signal_icons(candle_signal, breakout, supply_info, volume_ratio, price_change, vs20, ret5, range_position60, rsi_daily=None, rsi_weekly=None, bb_daily=None, bb_weekly=None, monthly_bottom=None, dow=None):
+def signal_icons(candle_signal, breakout, supply_info, volume_ratio, price_change, vs20, ret5, range_position60, rsi_daily=None, rsi_weekly=None, bb_daily=None, bb_weekly=None, monthly_bottom=None, dow=None, vs200=None):
     """Expose independent technical/supply clues as icons.
 
     These are clues, not recommendations. Each icon can light independently;
@@ -44,10 +44,24 @@ def signal_icons(candle_signal, breakout, supply_info, volume_ratio, price_chang
 
     # Breakout clue is independent from pullback/bottom logic.
     if breakout.get('confirmed'):
-        icons.append({
-            'code': 'RANGE_BREAKOUT', 'icon': '📈', 'label': 'レンジブレイク',
-            'strength': 'strong', 'reason': breakout.get('reason', '')
-        })
+        # 強候補の区別表示（2026-12-31検証・ヘルシー承認）: 突破出来高
+        # 1.5倍以上＋200日MA上を満たすブレイクは過去20日後+6.39%
+        # （n=4）対それ以外-1.39%（n=8）。母数が小さいためBUY条件には
+        # せず、表示だけ分ける。
+        bvr = breakout.get('breakout_volume_ratio')
+        strong_breakout = (bvr is not None and bvr >= 1.5
+                           and vs200 is not None and vs200 > 0)
+        if strong_breakout:
+            icons.append({
+                'code': 'RANGE_BREAKOUT_STRONG', 'icon': '⭐', 'label': '強ブレイク候補',
+                'strength': 'strong',
+                'reason': f"突破出来高{bvr:.1f}倍＋200日MA上（乖離{vs200:+.1f}%）の強候補ブレイク。" + breakout.get('reason', '')
+            })
+        else:
+            icons.append({
+                'code': 'RANGE_BREAKOUT', 'icon': '📈', 'label': 'レンジブレイク',
+                'strength': 'strong', 'reason': breakout.get('reason', '')
+            })
     elif breakout.get('status') == 'レンジ抜け候補':
         icons.append({
             'code': 'RANGE_BREAKOUT_WATCH', 'icon': '📈', 'label': 'ブレイク候補',

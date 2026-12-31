@@ -361,6 +361,19 @@ def decide(stock, regime):
         else:
             signal='WATCH'
             reason='レンジブレイク中だが、買い条件未達。突破水準維持・20日MA上・短期上昇・過熱していないことを確認してからBUY候補。出来高増加は参考材料で必須ではない。'
+        # 強候補の区別表示（表示のみ、BUY条件ではない）:
+        # 突破出来高1.5倍以上＋200日MA上。
+        bvr = _f(bo.get('breakout_volume_ratio'))
+        vs200 = _f(stock.get('vs200'))
+        if bvr is not None and bvr >= 1.5 and vs200 is not None and vs200 > 0:
+            reason += f' ⭐強候補ブレイク（突破出来高{bvr:.1f}倍＋200日MA上・乖離{vs200:+.1f}%）。'
+        elif signal == 'BUY_CANDIDATE':
+            lacking = []
+            if bvr is None or bvr < 1.5:
+                lacking.append(f"突破出来高{bvr:.1f}倍" if bvr is not None else '突破出来高未確認')
+            if vs200 is None or vs200 <= 0:
+                lacking.append(f"200日MA乖離{vs200:+.1f}%" if vs200 is not None else '200日MA未確認')
+            reason += ' 強候補条件（出来高1.5倍以上＋200日MA上）は未達（' + '、'.join(lacking) + '）。'
         candle=stock.get('candle_signal') or {}
         if candle.get('status') in ('大底反転サイン','反転サイン'):
             reason += f" 🕯️{candle.get('status')}"
