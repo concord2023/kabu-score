@@ -349,6 +349,14 @@ def decide(stock, regime):
             ('ブレイク水準から過熱していない', bool(bo.get('extension_ok')), bo.get('distance_from_breakout'), 'ブレイク水準から+5%以内'),
             ('RSIが過熱していない', rsi is not None and rsi < 70, rsi, 'RSI<70'),
             ('25日MA乖離が伸び切っていない', vs25 is not None and vs25 <= 10, vs25, '25日MA乖離<=+10%'),
+            # 強候補ゲート（2027-01-01検証・ヘルシー承認）: 突破出来高
+            # 1.5倍以上＋200日MA上。強候補20日後+6.39%（n=4）対
+            # 弱い-1.39%（n=8）。弱いブレイクはWATCH格下げ。
+            ('強候補条件（突破出来高1.5倍以上＋200日MA上）',
+             _f(bo.get('breakout_volume_ratio')) is not None and _f(bo.get('breakout_volume_ratio')) >= 1.5
+             and _f(stock.get('vs200')) is not None and _f(stock.get('vs200')) > 0,
+             f"出来高{_f(bo.get('breakout_volume_ratio'))}倍 / 200日MA乖離{_f(stock.get('vs200'))}%",
+             '突破出来高>=1.5倍 かつ 現在値>200日MA'),
             ('週足・月足ともダウ下降中でない', not both_dow_down,
              f"週:{(dow.get('weekly') or {}).get('state')} 月:{(dow.get('monthly') or {}).get('state')}",
              '長期トレンドへの逆行でないこと'),
@@ -357,10 +365,10 @@ def decide(stock, regime):
         missing = [c['label'] for c in checks if not c['ok']]
         if not missing:
             signal='BUY_CANDIDATE'
-            reason='レンジブレイク中・再上昇型。レンジ高値突破、突破水準維持、20日MA上、5日騰落率プラス、ブレイク水準+5%以内、RSI70未満、25日MA乖離+10%以内、週月ダウ逆行でないことを確認。出来高増加は信頼度の参考材料で、必須条件ではない。' + (f" 突破日の出来高は平均の{bo.get('breakout_volume_ratio'):.1f}倍。" if _f(bo.get('breakout_volume_ratio')) is not None else '')
+            reason='レンジブレイク中・再上昇型（強候補）。レンジ高値突破、突破水準維持、20日MA上、5日騰落率プラス、ブレイク水準+5%以内、RSI70未満、25日MA乖離+10%以内、突破出来高1.5倍以上＋200日MA上、週月ダウ逆行でないことを確認。' + (f" 突破日の出来高は平均の{bo.get('breakout_volume_ratio'):.1f}倍。" if _f(bo.get('breakout_volume_ratio')) is not None else '')
         else:
             signal='WATCH'
-            reason='レンジブレイク中だが、買い条件未達。突破水準維持・20日MA上・短期上昇・過熱していないことを確認してからBUY候補。出来高増加は参考材料で必須ではない。'
+            reason='レンジブレイク中だが、買い条件未達（ブレイク候補・WATCH）。強候補条件（突破出来高1.5倍以上＋200日MA上）を含む全条件を確認してからBUY候補。未達: ' + ' / '.join(missing)
         # 強候補の区別表示（表示のみ、BUY条件ではない）:
         # 突破出来高1.5倍以上＋200日MA上。
         bvr = _f(bo.get('breakout_volume_ratio'))
@@ -446,12 +454,22 @@ def decide(stock, regime):
              candle.get('status') == '大底反転サイン' or _dow_reversal_confirmed(stock),
              candle.get('status') if candle.get('status') == '大底反転サイン' else ('週足ダウ下降トレンド中から転換' if _dow_reversal_confirmed(stock) else (candle.get('status') or 'なし')),
              '大底反転サイン、または週足ダウが直近4週以内に下降トレンド中から転換'),
+            # 構造確認ゲート（2027-01-01検証・ヘルシー承認、架空取引の
+            # 手法B定義）: 安値切り上げ＋スイング高値上抜け。構造あり
+            # 20日後+10.52%（n=3）対 なし-3.29%（n=10）。
+            ('構造確認（安値切り上げ＋スイング高値上抜け）',
+             bool((stock.get('structure') or {}).get('structure')),
+             (f"安値切り上げ{'あり' if (stock.get('structure') or {}).get('higher_low') else 'なし'}"
+              f"（{(stock.get('structure') or {}).get('prev_low')}→{(stock.get('structure') or {}).get('last_low')}）"
+              f" / スイング高値{(stock.get('structure') or {}).get('swing_high')}上抜け"
+              f"{'あり' if (stock.get('structure') or {}).get('swing_breakout') else 'なし'}"),
+             '直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること'),
         ]
         for label, ok, value, rule in conds:
             checks.append({'label': label, 'ok': bool(ok), 'value': value, 'rule': rule})
             if not ok: missing.append(label)
         if regime['regime'] == 'DOWNTREND_REVERSAL_CONFIRMED' and not missing:
-            signal='BUY_CANDIDATE'; reason='下降トレンド中だが、20日MA回復・大底反転確認・反転条件を確認した暫定買い候補。'
+            signal='BUY_CANDIDATE'; reason='下降トレンド中だが、20日MA回復・大底反転確認・構造確認（安値切り上げ＋スイング高値上抜け）を確認した暫定買い候補。'
         else:
             signal='WATCH'
             reason='下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: ' + ' / '.join(missing)

@@ -1071,6 +1071,35 @@ def _dow_trend_info(bars):
     return info
 
 
+def structure_confirmation(rows):
+    """手法B構造確認: 直近スイング安値の切り上げ + 直近スイング高値の終値上抜け。
+
+    ピボットは日足に前バー比較方式(_dow_pivots_new)を適用する。
+    2027-01-01検証: 大底反転BUYで構造確認ありは20日後+10.52%
+    （n=3）、なしは-3.29%（n=10）。架空取引の手法B定義と一致。
+    """
+    bars = [{'date': r.get('date'), 'open': r.get('open'), 'high': r.get('high'),
+             'low': r.get('low'), 'close': r.get('close')} for r in rows
+            if r.get('close') is not None and r.get('high') is not None and r.get('low') is not None]
+    if len(bars) < 10:
+        return {'structure': False, 'higher_low': False, 'swing_breakout': False,
+                'last_low': None, 'prev_low': None, 'swing_high': None}
+    piv, _term, _dir = _dow_pivots_new(bars)
+    lows = [(i, v) for i, ty, v in piv if ty == 'L']
+    highs = [(i, v) for i, ty, v in piv if ty == 'H']
+    close = bars[-1]['close']
+    higher_low = len(lows) >= 2 and lows[-1][1] > lows[-2][1]
+    swing_high = highs[-1][1] if highs else None
+    breakout = swing_high is not None and close > swing_high
+    return {
+        'structure': bool(higher_low and breakout),
+        'higher_low': bool(higher_low), 'swing_breakout': bool(breakout),
+        'last_low': lows[-1][1] if lows else None,
+        'prev_low': lows[-2][1] if len(lows) >= 2 else None,
+        'swing_high': swing_high,
+    }
+
+
 def dow_trend_state(weekly_bars, monthly_bars):
     """週足・月足のダウ理論トレンド状態（表示と判定の文脈用）。"""
     return {

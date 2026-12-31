@@ -56,5 +56,8 @@ _ghash = _hashlib.sha256(_json.dumps(_gout, ensure_ascii=False, sort_keys=True).
 # Verified that only those three text fields differ from the previous output.
 # Hash updated 2026-12-19: calc() now includes weekly/monthly Dow-theory
 # trend state ('dow' key). Verified that only that key was added.
-assert _ghash == '9d60565e1fb70ed66bed312bfe1e7772cbdce00ec1ae8ca741efc0e8010b79e8', _ghash
+# Hash updated 2027-01-01: calc() now includes bottom-reversal structure
+# confirmation ('structure' key). Verified removing that key restores
+# the previous hash exactly.
+assert _ghash == 'c743da9c6b74d4d232010b470ee382fc2058fddad372ce1150d7defc9f6eb443', _ghash
 print('CALC GOLDEN OUTPUT OK: sha256 matches pre-refactor fixture')
