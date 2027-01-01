@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:21:51.106908+09:00",
+  "updated_at": "2027-01-02T01:38:48.978766+09:00",
   "latest_market_date": "2026-12-30",
   "source": "IRBANK API + 豆腐ハードボイルド（騰落銘柄数）",
   "api_strategy": "price:800-row target/stock; weekly margin:1 endpoint/stock only when cache is stale; valuations:20 fiscal years/stock; Yahoo company forecast PER/EPS/stock; breadth:1/run; monthly MACD:1000-row target only for weekly-RSI<=30; quota preflight via /usage",
@@ -121,10 +121,10 @@
       "structure": {
         "structure": false,
         "higher_low": false,
-        "swing_breakout": false,
-        "last_low": 1012.0,
-        "prev_low": 1106.0,
-        "swing_high": 1133.0
+        "swing_breakout": true,
+        "last_low": 2306.0,
+        "prev_low": 2336.0,
+        "swing_high": 2433.5
       },
       "dow": {
         "weekly": {
@@ -4198,7 +4198,7 @@
         {
           "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
           "ok": false,
-          "value": "安値切り上げなし（1106.0→1012.0） / スイング高値1133.0上抜けなし",
+          "value": "安値切り上げなし（2336.0→2306.0） / スイング高値2433.5上抜けあり",
           "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
@@ -4289,7 +4289,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:22:00.547743+09:00",
+      "per_updated_at": "2027-01-02T01:38:56.874553+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -4309,9 +4309,9 @@
         "price_max": 7915.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2967,
-        "total_volume": 10459622700.0,
-        "built_at": "2027-01-01T01:22:02.429577+09:00",
+        "bars": 2963,
+        "total_volume": 10508384400.0,
+        "built_at": "2027-01-02T01:38:58.492614+09:00",
         "arr": [
           {
             "price": 659.64,
@@ -4359,51 +4359,51 @@
           },
           {
             "price": 2000.96,
-            "volume": 84869388.52
+            "volume": 90667822.78
           },
           {
             "price": 2122.9,
-            "volume": 169237925.38
+            "volume": 183813891.12
           },
           {
             "price": 2244.84,
-            "volume": 244262680.15
+            "volume": 250813138.69
           },
           {
             "price": 2366.78,
-            "volume": 462220955.44
+            "volume": 501514941.74
           },
           {
             "price": 2488.72,
-            "volume": 351598507.24
+            "volume": 357754625.66
           },
           {
             "price": 2610.66,
-            "volume": 190453628.37
+            "volume": 234903653.75
           },
           {
             "price": 2732.6,
-            "volume": 128454251.49
+            "volume": 151945362.84
           },
           {
             "price": 2854.54,
-            "volume": 109340161.6
+            "volume": 109340183.01
           },
           {
             "price": 2976.48,
-            "volume": 184594312.32
+            "volume": 191814014.05
           },
           {
             "price": 3098.41,
-            "volume": 191597763.09
+            "volume": 168722841.25
           },
           {
             "price": 3220.35,
-            "volume": 100202339.42
+            "volume": 100201944.65
           },
           {
             "price": 3342.29,
-            "volume": 81588399.06
+            "volume": 81588192.52
           },
           {
             "price": 3464.23,
@@ -4419,91 +4419,91 @@
           },
           {
             "price": 3830.05,
-            "volume": 74218579.08
+            "volume": 82657923.67
           },
           {
             "price": 3951.99,
-            "volume": 69771505.43
+            "volume": 85053103.7
           },
           {
             "price": 4073.93,
-            "volume": 164943763.17
+            "volume": 184764626.13
           },
           {
             "price": 4195.86,
-            "volume": 252287028.14
+            "volume": 252768662.47
           },
           {
             "price": 4317.8,
-            "volume": 301291991.01
+            "volume": 301721694.06
           },
           {
             "price": 4439.74,
-            "volume": 265706873.0
+            "volume": 295331930.26
           },
           {
             "price": 4561.68,
-            "volume": 281880576.25
+            "volume": 295275885.03
           },
           {
             "price": 4683.62,
-            "volume": 296056554.47
+            "volume": 276328031.42
           },
           {
             "price": 4805.56,
-            "volume": 336318501.29
+            "volume": 303137038.87
           },
           {
             "price": 4927.5,
-            "volume": 315020009.69
+            "volume": 279369374.21
           },
           {
             "price": 5049.44,
-            "volume": 387689833.47
+            "volume": 347876289.55
           },
           {
             "price": 5171.38,
-            "volume": 259866656.42
+            "volume": 243299488.32
           },
           {
             "price": 5293.31,
-            "volume": 397474707.25
+            "volume": 362548614.99
           },
           {
             "price": 5415.25,
-            "volume": 294643199.47
+            "volume": 255112907.87
           },
           {
             "price": 5537.19,
-            "volume": 197822575.73
+            "volume": 193892437.24
           },
           {
             "price": 5659.13,
-            "volume": 255016724.66
+            "volume": 221212192.81
           },
           {
             "price": 5781.07,
-            "volume": 255138438.65
+            "volume": 291170300.88
           },
           {
             "price": 5903.01,
-            "volume": 265850281.06
+            "volume": 300533739.61
           },
           {
             "price": 6024.95,
-            "volume": 103894781.75
+            "volume": 105291205.7
           },
           {
             "price": 6146.89,
-            "volume": 71195509.5
+            "volume": 72570331.13
           },
           {
             "price": 6268.83,
-            "volume": 93420820.89
+            "volume": 102318180.49
           },
           {
             "price": 6390.76,
-            "volume": 118954917.03
+            "volume": 130331269.01
           },
           {
             "price": 6512.7,
@@ -4674,9 +4674,9 @@
         "structure": false,
         "higher_low": true,
         "swing_breakout": false,
-        "last_low": 11100.0,
-        "prev_low": 10540.0,
-        "swing_high": 11540.0
+        "last_low": 4215.0,
+        "prev_low": 4214.0,
+        "swing_high": 4316.0
       },
       "dow": {
         "weekly": {
@@ -8824,7 +8824,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:22:07.391800+09:00",
+      "per_updated_at": "2027-01-02T01:39:02.576849+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -8844,9 +8844,9 @@
         "price_max": 4776.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2993,
-        "total_volume": 3997738900.0,
-        "built_at": "2027-01-01T01:22:09.147035+09:00",
+        "bars": 2987,
+        "total_volume": 4011538300.0,
+        "built_at": "2027-01-02T01:39:04.207641+09:00",
         "arr": [
           {
             "price": 2995.46,
@@ -8870,15 +8870,15 @@
           },
           {
             "price": 3145.09,
-            "volume": 35467336.52
+            "volume": 35467433.35
           },
           {
             "price": 3175.01,
-            "volume": 65195147.22
+            "volume": 65195527.21
           },
           {
             "price": 3204.94,
-            "volume": 79799254.38
+            "volume": 79799277.55
           },
           {
             "price": 3234.86,
@@ -8890,155 +8890,155 @@
           },
           {
             "price": 3294.71,
-            "volume": 95035715.84
+            "volume": 95020053.56
           },
           {
             "price": 3324.64,
-            "volume": 98641692.04
+            "volume": 96947294.7
           },
           {
             "price": 3354.56,
-            "volume": 113529280.88
+            "volume": 111449250.97
           },
           {
             "price": 3384.49,
-            "volume": 107597534.53
+            "volume": 109014165.96
           },
           {
             "price": 3414.41,
-            "volume": 126956006.68
+            "volume": 125270434.78
           },
           {
             "price": 3444.34,
-            "volume": 103204538.9
+            "volume": 105906533.9
           },
           {
             "price": 3474.26,
-            "volume": 116617866.07
+            "volume": 118996318.76
           },
           {
             "price": 3504.19,
-            "volume": 122365115.94
+            "volume": 130036220.99
           },
           {
             "price": 3534.11,
-            "volume": 98120463.54
+            "volume": 100936450.9
           },
           {
             "price": 3564.04,
-            "volume": 117862790.88
+            "volume": 122081534.33
           },
           {
             "price": 3593.96,
-            "volume": 142862149.8
+            "volume": 148212162.4
           },
           {
             "price": 3623.89,
-            "volume": 143706091.07
+            "volume": 125638351.58
           },
           {
             "price": 3653.81,
-            "volume": 118198139.67
+            "volume": 119869813.0
           },
           {
             "price": 3683.74,
-            "volume": 144437188.0
+            "volume": 151098023.05
           },
           {
             "price": 3713.66,
-            "volume": 131966916.61
+            "volume": 130821977.74
           },
           {
             "price": 3743.59,
-            "volume": 134805440.58
+            "volume": 131530947.01
           },
           {
             "price": 3773.51,
-            "volume": 144965158.89
+            "volume": 143551478.87
           },
           {
             "price": 3803.44,
-            "volume": 103295432.17
+            "volume": 105025543.57
           },
           {
             "price": 3833.36,
-            "volume": 67019667.39
+            "volume": 67292604.91
           },
           {
             "price": 3863.29,
-            "volume": 85792470.75
+            "volume": 83359062.12
           },
           {
             "price": 3893.21,
-            "volume": 72639851.95
+            "volume": 56940878.23
           },
           {
             "price": 3923.14,
-            "volume": 41485370.84
+            "volume": 41255526.71
           },
           {
             "price": 3953.06,
-            "volume": 70349666.86
+            "volume": 58335240.66
           },
           {
             "price": 3982.99,
-            "volume": 58787335.05
+            "volume": 55435857.53
           },
           {
             "price": 4012.91,
-            "volume": 67163624.21
+            "volume": 61290563.71
           },
           {
             "price": 4042.84,
-            "volume": 59099054.43
+            "volume": 60997829.33
           },
           {
             "price": 4072.76,
-            "volume": 58310062.68
+            "volume": 53758484.57
           },
           {
             "price": 4102.69,
-            "volume": 71743504.65
+            "volume": 69448947.31
           },
           {
             "price": 4132.61,
-            "volume": 49809344.68
+            "volume": 52747825.51
           },
           {
             "price": 4162.54,
-            "volume": 45408387.23
+            "volume": 48346974.12
           },
           {
             "price": 4192.46,
-            "volume": 66173475.28
+            "volume": 66388952.08
           },
           {
             "price": 4222.39,
-            "volume": 68891308.26
+            "volume": 68345732.54
           },
           {
             "price": 4252.31,
-            "volume": 82696738.44
+            "volume": 88383778.52
           },
           {
             "price": 4282.24,
-            "volume": 66119587.25
+            "volume": 77114648.47
           },
           {
             "price": 4312.16,
-            "volume": 76902117.94
+            "volume": 84935830.77
           },
           {
             "price": 4342.09,
-            "volume": 58215317.62
+            "volume": 65992767.0
           },
           {
             "price": 4372.01,
-            "volume": 31792008.17
+            "volume": 42052676.42
           },
           {
             "price": 4401.94,
-            "volume": 45831585.67
+            "volume": 48366164.83
           },
           {
             "price": 4431.86,
@@ -9213,12 +9213,12 @@
         "reason": "2026-12-30に20日レンジ高値6030円を終値で上抜け。突破日の出来高は直前20日平均の0.9倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
       },
       "structure": {
-        "structure": false,
+        "structure": true,
         "higher_low": true,
-        "swing_breakout": false,
-        "last_low": 4790.0,
-        "prev_low": 4710.0,
-        "swing_high": 4915.0
+        "swing_breakout": true,
+        "last_low": 5835.0,
+        "prev_low": 5193.0,
+        "swing_high": 6014.0
       },
       "dow": {
         "weekly": {
@@ -13418,7 +13418,7 @@
         "switch_date_basis": "取得できず"
       },
       "per_forecast_error": "Yahooから会社予想PER/EPSを取得できませんでした (timeseries: Yahoo forward P/E unavailable (https://query1.finance.yahoo.com: unavailable; https://query2.finance.yahoo.com: unavailable); https://query1.finance.yahoo.com: HTTP Error 401: Unauthorized; https://query2.finance.yahoo.com: HTTP Error 401: Unauthorized)",
-      "per_updated_at": "2027-01-01T01:22:13.638577+09:00",
+      "per_updated_at": "2027-01-02T01:39:08.318937+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -13438,9 +13438,9 @@
         "price_max": 6238.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2996,
-        "total_volume": 1562669600.0,
-        "built_at": "2027-01-01T01:22:15.660624+09:00",
+        "bars": 2992,
+        "total_volume": 1554203900.0,
+        "built_at": "2027-01-02T01:39:09.969834+09:00",
         "arr": [
           {
             "price": 2528.18,
@@ -13536,115 +13536,115 @@
           },
           {
             "price": 3962.23,
-            "volume": 45740147.18
+            "volume": 45496326.21
           },
           {
             "price": 4024.57,
-            "volume": 73543528.92
+            "volume": 73306549.9
           },
           {
             "price": 4086.93,
-            "volume": 61086920.01
+            "volume": 61086620.01
           },
           {
             "price": 4149.27,
-            "volume": 71889107.15
+            "volume": 73105313.94
           },
           {
             "price": 4211.62,
-            "volume": 52109802.42
+            "volume": 56081916.74
           },
           {
             "price": 4273.98,
-            "volume": 58591418.36
+            "volume": 54902392.03
           },
           {
             "price": 4336.32,
-            "volume": 75548973.93
+            "volume": 76504515.01
           },
           {
             "price": 4398.68,
-            "volume": 63636227.8
+            "volume": 68094501.04
           },
           {
             "price": 4461.02,
-            "volume": 66163866.47
+            "volume": 65540953.61
           },
           {
             "price": 4523.38,
-            "volume": 63837551.86
+            "volume": 63736369.79
           },
           {
             "price": 4585.73,
-            "volume": 55174014.85
+            "volume": 52810085.32
           },
           {
             "price": 4648.08,
-            "volume": 45912911.4
+            "volume": 48442200.38
           },
           {
             "price": 4710.43,
-            "volume": 37993944.32
+            "volume": 40763359.65
           },
           {
             "price": 4772.77,
-            "volume": 58717159.86
+            "volume": 56227737.42
           },
           {
             "price": 4835.12,
-            "volume": 63407475.0
+            "volume": 56941216.65
           },
           {
             "price": 4897.48,
-            "volume": 39819014.12
+            "volume": 41638061.93
           },
           {
             "price": 4959.83,
-            "volume": 34336434.05
+            "volume": 33497316.86
           },
           {
             "price": 5022.18,
-            "volume": 28260635.56
+            "volume": 28288096.76
           },
           {
             "price": 5084.52,
-            "volume": 12376089.86
+            "volume": 11234174.23
           },
           {
             "price": 5146.88,
-            "volume": 16721710.81
+            "volume": 13507869.45
           },
           {
             "price": 5209.23,
-            "volume": 13386620.15
+            "volume": 13733162.56
           },
           {
             "price": 5271.58,
-            "volume": 14002836.37
+            "volume": 15537920.85
           },
           {
             "price": 5333.93,
-            "volume": 33693369.77
+            "volume": 29831915.71
           },
           {
             "price": 5396.27,
-            "volume": 35099857.68
+            "volume": 30609436.32
           },
           {
             "price": 5458.62,
-            "volume": 20139334.57
+            "volume": 19988589.75
           },
           {
             "price": 5520.98,
-            "volume": 23228622.09
+            "volume": 23168811.51
           },
           {
             "price": 5583.33,
-            "volume": 20845003.21
+            "volume": 21215867.63
           },
           {
             "price": 5645.68,
-            "volume": 23208177.51
+            "volume": 23869174.0
           },
           {
             "price": 5708.02,
@@ -13660,11 +13660,11 @@
           },
           {
             "price": 5895.08,
-            "volume": 16632813.2
+            "volume": 16962278.79
           },
           {
             "price": 5957.43,
-            "volume": 12358732.2
+            "volume": 12873866.61
           },
           {
             "price": 6019.77,
@@ -13807,12 +13807,12 @@
         "reason": "2026-12-29に20日レンジ高値2712円を終値で上抜け。突破日の出来高は直前20日平均の0.9倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
       },
       "structure": {
-        "structure": false,
+        "structure": true,
         "higher_low": true,
-        "swing_breakout": false,
-        "last_low": 4805.0,
-        "prev_low": 4650.0,
-        "swing_high": 5090.0
+        "swing_breakout": true,
+        "last_low": 2530.0,
+        "prev_low": 2420.5,
+        "swing_high": 2686.0
       },
       "dow": {
         "weekly": {
@@ -18018,7 +18018,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:22:20.803127+09:00",
+      "per_updated_at": "2027-01-02T01:39:14.069329+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -18038,9 +18038,9 @@
         "price_max": 4315.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2988,
-        "total_volume": 2750224200.0,
-        "built_at": "2027-01-01T01:22:22.697501+09:00",
+        "bars": 2984,
+        "total_volume": 2742924400.0,
+        "built_at": "2027-01-02T01:39:15.611409+09:00",
         "arr": [
           {
             "price": 1203.15,
@@ -18112,127 +18112,127 @@
           },
           {
             "price": 2092.25,
-            "volume": 83095034.84
+            "volume": 83611719.16
           },
           {
             "price": 2144.55,
-            "volume": 104897929.91
+            "volume": 106496815.33
           },
           {
             "price": 2196.85,
-            "volume": 127852308.63
+            "volume": 133542958.92
           },
           {
             "price": 2249.15,
-            "volume": 93239947.65
+            "volume": 95356994.74
           },
           {
             "price": 2301.45,
-            "volume": 66378386.29
+            "volume": 67072340.41
           },
           {
             "price": 2353.75,
-            "volume": 42538154.66
+            "volume": 39755598.93
           },
           {
             "price": 2406.05,
-            "volume": 69604948.93
+            "volume": 70080532.13
           },
           {
             "price": 2458.35,
-            "volume": 87465646.27
+            "volume": 88386406.0
           },
           {
             "price": 2510.65,
-            "volume": 49807073.11
+            "volume": 51304501.27
           },
           {
             "price": 2562.95,
-            "volume": 73357478.55
+            "volume": 80978074.31
           },
           {
             "price": 2615.25,
-            "volume": 61173173.79
+            "volume": 66476366.52
           },
           {
             "price": 2667.55,
-            "volume": 43717578.89
+            "volume": 44315271.18
           },
           {
             "price": 2719.85,
-            "volume": 45973230.05
+            "volume": 46241083.3
           },
           {
             "price": 2772.15,
-            "volume": 34440649.46
+            "volume": 28375731.34
           },
           {
             "price": 2824.45,
-            "volume": 62106434.06
+            "volume": 54871150.01
           },
           {
             "price": 2876.75,
-            "volume": 59016089.47
+            "volume": 54191889.95
           },
           {
             "price": 2929.05,
-            "volume": 74395255.2
+            "volume": 80901108.66
           },
           {
             "price": 2981.35,
-            "volume": 74828261.71
+            "volume": 73494699.53
           },
           {
             "price": 3033.65,
-            "volume": 57600717.19
+            "volume": 57065505.6
           },
           {
             "price": 3085.95,
-            "volume": 48562027.36
+            "volume": 47908066.68
           },
           {
             "price": 3138.25,
-            "volume": 44811094.53
+            "volume": 45777638.83
           },
           {
             "price": 3190.55,
-            "volume": 35528311.2
+            "volume": 26189958.8
           },
           {
             "price": 3242.85,
-            "volume": 28184556.09
+            "volume": 19037994.27
           },
           {
             "price": 3295.15,
-            "volume": 6816975.99
+            "volume": 6424118.76
           },
           {
             "price": 3347.45,
-            "volume": 13603179.03
+            "volume": 14013598.73
           },
           {
             "price": 3399.75,
-            "volume": 23033980.93
+            "volume": 25962297.15
           },
           {
             "price": 3452.05,
-            "volume": 13746486.57
+            "volume": 15785779.49
           },
           {
             "price": 3504.35,
-            "volume": 15109741.33
+            "volume": 15200571.6
           },
           {
             "price": 3556.65,
-            "volume": 43997191.47
+            "volume": 34762151.55
           },
           {
             "price": 3608.95,
-            "volume": 34083785.11
+            "volume": 36607216.76
           },
           {
             "price": 3661.25,
-            "volume": 35825674.31
+            "volume": 37303362.66
           },
           {
             "price": 3713.55,
@@ -18264,15 +18264,15 @@
           },
           {
             "price": 4079.65,
-            "volume": 19427546.38
+            "volume": 19427780.11
           },
           {
             "price": 4131.95,
-            "volume": 15219112.67
+            "volume": 15219069.4
           },
           {
             "price": 4184.25,
-            "volume": 7977766.91
+            "volume": 7977576.46
           },
           {
             "price": 4236.55,
@@ -18401,11 +18401,11 @@
       },
       "structure": {
         "structure": false,
-        "higher_low": false,
+        "higher_low": true,
         "swing_breakout": false,
-        "last_low": 4415.0,
-        "prev_low": 4475.0,
-        "swing_high": 4620.0
+        "last_low": 4337.0,
+        "prev_low": 3630.0,
+        "swing_high": 4568.0
       },
       "dow": {
         "weekly": {
@@ -22583,7 +22583,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:22:28.063891+09:00",
+      "per_updated_at": "2027-01-02T01:39:19.541898+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -22604,8 +22604,8 @@
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
         "bars": 2994,
-        "total_volume": 1239746700.0,
-        "built_at": "2027-01-01T01:22:30.032111+09:00",
+        "total_volume": 1220857800.0,
+        "built_at": "2027-01-02T01:39:21.052745+09:00",
         "arr": [
           {
             "price": 2629.42,
@@ -22633,115 +22633,115 @@
           },
           {
             "price": 3162.42,
-            "volume": 35382727.89
+            "volume": 35392059.98
           },
           {
             "price": 3251.25,
-            "volume": 37209163.33
+            "volume": 38722662.68
           },
           {
             "price": 3340.08,
-            "volume": 24417850.69
+            "volume": 25045819.25
           },
           {
             "price": 3428.92,
-            "volume": 25753563.98
+            "volume": 27516379.26
           },
           {
             "price": 3517.75,
-            "volume": 11027841.64
+            "volume": 11442323.06
           },
           {
             "price": 3606.58,
-            "volume": 11222693.6
+            "volume": 11378723.66
           },
           {
             "price": 3695.42,
-            "volume": 18196946.73
+            "volume": 18164061.13
           },
           {
             "price": 3784.25,
-            "volume": 30355877.81
+            "volume": 31168055.13
           },
           {
             "price": 3873.08,
-            "volume": 16982850.22
+            "volume": 19686972.9
           },
           {
             "price": 3961.92,
-            "volume": 17929847.69
+            "volume": 19501114.87
           },
           {
             "price": 4050.75,
-            "volume": 39507465.03
+            "volume": 39162218.86
           },
           {
             "price": 4139.58,
-            "volume": 36365581.82
+            "volume": 36025636.93
           },
           {
             "price": 4228.42,
-            "volume": 55112115.75
+            "volume": 49743060.05
           },
           {
             "price": 4317.25,
-            "volume": 53102028.01
+            "volume": 49161284.37
           },
           {
             "price": 4406.08,
-            "volume": 49309421.57
+            "volume": 45413994.95
           },
           {
             "price": 4494.92,
-            "volume": 45891061.84
+            "volume": 44780988.95
           },
           {
             "price": 4583.75,
-            "volume": 43601161.19
+            "volume": 41986842.75
           },
           {
             "price": 4672.58,
-            "volume": 35607727.65
+            "volume": 34864025.33
           },
           {
             "price": 4761.42,
-            "volume": 33141429.87
+            "volume": 35945100.72
           },
           {
             "price": 4850.25,
-            "volume": 32080829.75
+            "volume": 31887081.24
           },
           {
             "price": 4939.08,
-            "volume": 64259804.5
+            "volume": 62038863.21
           },
           {
             "price": 5027.92,
-            "volume": 37887467.41
+            "volume": 43177123.47
           },
           {
             "price": 5116.75,
-            "volume": 36816518.68
+            "volume": 40369292.22
           },
           {
             "price": 5205.58,
-            "volume": 50807200.02
+            "volume": 50383679.69
           },
           {
             "price": 5294.42,
-            "volume": 43269577.77
+            "volume": 37804360.79
           },
           {
             "price": 5383.25,
-            "volume": 35090014.62
+            "volume": 25828530.65
           },
           {
             "price": 5472.08,
-            "volume": 32743558.25
+            "volume": 25101948.66
           },
           {
             "price": 5560.92,
-            "volume": 14513918.34
+            "volume": 15842940.88
           },
           {
             "price": 5649.75,
@@ -22761,67 +22761,67 @@
           },
           {
             "price": 6005.08,
-            "volume": 6826757.0
+            "volume": 5393100.89
           },
           {
             "price": 6093.92,
-            "volume": 3536727.53
+            "volume": 2526255.69
           },
           {
             "price": 6182.75,
-            "volume": 2430969.94
+            "volume": 1420498.1
           },
           {
             "price": 6271.58,
-            "volume": 2225230.58
+            "volume": 2164154.23
           },
           {
             "price": 6360.42,
-            "volume": 9598881.9
+            "volume": 10148992.42
           },
           {
             "price": 6449.25,
-            "volume": 5035791.29
+            "volume": 5585901.81
           },
           {
             "price": 6538.08,
-            "volume": 4683174.36
+            "volume": 5233284.87
           },
           {
             "price": 6626.92,
-            "volume": 7545438.7
+            "volume": 7421746.03
           },
           {
             "price": 6715.75,
-            "volume": 7200959.1
+            "volume": 7266106.34
           },
           {
             "price": 6804.58,
-            "volume": 9443478.27
+            "volume": 9700285.03
           },
           {
             "price": 6893.42,
-            "volume": 10115615.37
+            "volume": 10580499.68
           },
           {
             "price": 6982.25,
-            "volume": 14500334.15
+            "volume": 14952474.8
           },
           {
             "price": 7071.08,
-            "volume": 14335144.22
+            "volume": 15464495.25
           },
           {
             "price": 7159.92,
-            "volume": 13976421.47
+            "volume": 14566002.2
           },
           {
             "price": 7248.75,
-            "volume": 9892109.12
+            "volume": 10085657.66
           },
           {
             "price": 7337.58,
-            "volume": 7124801.35
+            "volume": 7124779.35
           },
           {
             "price": 7426.42,
@@ -22833,11 +22833,11 @@
           },
           {
             "price": 7604.08,
-            "volume": 983211.81
+            "volume": 983130.2
           },
           {
             "price": 7692.92,
-            "volume": 1120946.51
+            "volume": 1120828.12
           },
           {
             "price": 7781.75,
@@ -22972,12 +22972,12 @@
         "reason": "2026-12-30に20日レンジ高値5969円を終値で上抜け。突破日の出来高は直前20日平均の0.8倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
       },
       "structure": {
-        "structure": false,
+        "structure": true,
         "higher_low": true,
-        "swing_breakout": false,
-        "last_low": 7231.0,
-        "prev_low": 7004.0,
-        "swing_high": 7369.0
+        "swing_breakout": true,
+        "last_low": 5835.0,
+        "prev_low": 5780.0,
+        "swing_high": 5963.0
       },
       "dow": {
         "weekly": {
@@ -27183,7 +27183,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:22:35.777356+09:00",
+      "per_updated_at": "2027-01-02T01:39:25.618657+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -27203,9 +27203,9 @@
         "price_max": 6057.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2991,
-        "total_volume": 3386086300.0,
-        "built_at": "2027-01-01T01:22:37.639256+09:00",
+        "bars": 2987,
+        "total_volume": 3391764000.0,
+        "built_at": "2027-01-02T01:39:27.143048+09:00",
         "arr": [
           {
             "price": 2696.74,
@@ -27337,111 +27337,111 @@
           },
           {
             "price": 4503.94,
-            "volume": 52733635.54
+            "volume": 53170155.18
           },
           {
             "price": 4560.41,
-            "volume": 47491552.68
+            "volume": 49516394.28
           },
           {
             "price": 4616.89,
-            "volume": 36980609.79
+            "volume": 39005451.38
           },
           {
             "price": 4673.36,
-            "volume": 64300687.11
+            "volume": 65613358.07
           },
           {
             "price": 4729.84,
-            "volume": 109734510.95
+            "volume": 105227538.49
           },
           {
             "price": 4786.31,
-            "volume": 119123399.82
+            "volume": 116547725.84
           },
           {
             "price": 4842.79,
-            "volume": 167641174.53
+            "volume": 174362668.49
           },
           {
             "price": 4899.26,
-            "volume": 158976735.06
+            "volume": 165089858.5
           },
           {
             "price": 4955.74,
-            "volume": 120590719.29
+            "volume": 123136722.77
           },
           {
             "price": 5012.21,
-            "volume": 74454870.45
+            "volume": 86016921.98
           },
           {
             "price": 5068.69,
-            "volume": 106690585.99
+            "volume": 108800103.56
           },
           {
             "price": 5125.16,
-            "volume": 95612211.41
+            "volume": 99399343.03
           },
           {
             "price": 5181.64,
-            "volume": 93684266.8
+            "volume": 92497135.66
           },
           {
             "price": 5238.11,
-            "volume": 81572556.33
+            "volume": 84041414.18
           },
           {
             "price": 5294.59,
-            "volume": 84120386.82
+            "volume": 85588139.18
           },
           {
             "price": 5351.06,
-            "volume": 100332458.08
+            "volume": 95782904.41
           },
           {
             "price": 5407.54,
-            "volume": 68369224.75
+            "volume": 71188544.34
           },
           {
             "price": 5464.01,
-            "volume": 39611902.41
+            "volume": 37087071.32
           },
           {
             "price": 5520.49,
-            "volume": 49964930.79
+            "volume": 51289188.47
           },
           {
             "price": 5576.96,
-            "volume": 49935991.95
+            "volume": 49853254.35
           },
           {
             "price": 5633.44,
-            "volume": 50109378.32
+            "volume": 35892456.4
           },
           {
             "price": 5689.91,
-            "volume": 48203331.77
+            "volume": 47473782.77
           },
           {
             "price": 5746.39,
-            "volume": 33980678.18
+            "volume": 34348705.01
           },
           {
             "price": 5802.86,
-            "volume": 40656030.28
+            "volume": 35946838.3
           },
           {
             "price": 5859.34,
-            "volume": 18137736.13
+            "volume": 13387895.31
           },
           {
             "price": 5915.81,
-            "volume": 18845506.97
+            "volume": 17249900.82
           },
           {
             "price": 5972.29,
-            "volume": 4449265.51
+            "volume": 4468565.59
           },
           {
             "price": 6028.76,
@@ -27577,12 +27577,12 @@
         "reason": "現在値3100円。20日レンジ上限3393円、明確な終値ブレイク目安3410円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
       },
       "structure": {
-        "structure": false,
-        "higher_low": false,
-        "swing_breakout": false,
-        "last_low": 734.2,
-        "prev_low": 736.3,
-        "swing_high": 765.4
+        "structure": true,
+        "higher_low": true,
+        "swing_breakout": true,
+        "last_low": 3027.0,
+        "prev_low": 3012.0,
+        "swing_high": 3068.0
       },
       "dow": {
         "weekly": {
@@ -31759,7 +31759,7 @@
         "switch_date_basis": "取得できず"
       },
       "per_forecast_error": "Yahooから会社予想PER/EPSを取得できませんでした (timeseries: Yahoo forward P/E unavailable (https://query1.finance.yahoo.com: unavailable; https://query2.finance.yahoo.com: unavailable); https://query1.finance.yahoo.com: HTTP Error 401: Unauthorized; https://query2.finance.yahoo.com: HTTP Error 401: Unauthorized)",
-      "per_updated_at": "2027-01-01T01:22:42.554455+09:00",
+      "per_updated_at": "2027-01-02T01:39:31.074396+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -31779,9 +31779,9 @@
         "price_max": 3813.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2995,
-        "total_volume": 12848672000.0,
-        "built_at": "2027-01-01T01:22:44.558060+09:00",
+        "bars": 2991,
+        "total_volume": 12787906200.0,
+        "built_at": "2027-01-02T01:39:32.545711+09:00",
         "arr": [
           {
             "price": 1467.21,
@@ -31933,7 +31933,7 @@
           },
           {
             "price": 2925.94,
-            "volume": 211433602.68
+            "volume": 209496302.68
           },
           {
             "price": 2965.36,
@@ -31941,83 +31941,83 @@
           },
           {
             "price": 3004.79,
-            "volume": 147599970.94
+            "volume": 143118188.01
           },
           {
             "price": 3044.21,
-            "volume": 241047407.2
+            "volume": 235593790.13
           },
           {
             "price": 3083.64,
-            "volume": 139900869.28
+            "volume": 148502469.28
           },
           {
             "price": 3123.06,
-            "volume": 103484091.91
+            "volume": 130186069.27
           },
           {
             "price": 3162.49,
-            "volume": 110138323.36
+            "volume": 127943835.63
           },
           {
             "price": 3201.91,
-            "volume": 175117083.65
+            "volume": 192071518.91
           },
           {
             "price": 3241.34,
-            "volume": 189521663.71
+            "volume": 204632344.41
           },
           {
             "price": 3280.76,
-            "volume": 128191449.74
+            "volume": 152308562.72
           },
           {
             "price": 3320.19,
-            "volume": 113410557.49
+            "volume": 127128738.93
           },
           {
             "price": 3359.61,
-            "volume": 113458681.39
+            "volume": 103543081.39
           },
           {
             "price": 3399.04,
-            "volume": 99940626.92
+            "volume": 82326997.87
           },
           {
             "price": 3438.46,
-            "volume": 192621445.46
+            "volume": 226296844.84
           },
           {
             "price": 3477.89,
-            "volume": 234988038.95
+            "volume": 264317265.88
           },
           {
             "price": 3517.31,
-            "volume": 169855208.46
+            "volume": 187221426.27
           },
           {
             "price": 3556.74,
-            "volume": 177620821.51
+            "volume": 154171067.44
           },
           {
             "price": 3596.16,
-            "volume": 249655345.22
+            "volume": 228556834.94
           },
           {
             "price": 3635.59,
-            "volume": 204232711.94
+            "volume": 170783605.41
           },
           {
             "price": 3675.01,
-            "volume": 411283478.84
+            "volume": 339011991.39
           },
           {
             "price": 3714.44,
-            "volume": 273051703.24
+            "volume": 208743780.8
           },
           {
             "price": 3753.86,
-            "volume": 98395384.26
+            "volume": 88227949.96
           },
           {
             "price": 3793.29,
@@ -32144,9 +32144,9 @@
         "structure": false,
         "higher_low": true,
         "swing_breakout": false,
-        "last_low": 1997.5,
-        "prev_low": 1928.0,
-        "swing_high": 2025.0
+        "last_low": 3505.0,
+        "prev_low": 3250.0,
+        "swing_high": 3641.0
       },
       "dow": {
         "weekly": {
@@ -36317,7 +36317,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:22:49.604416+09:00",
+      "per_updated_at": "2027-01-02T01:39:36.539184+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -36337,9 +36337,9 @@
         "price_max": 3957.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2994,
-        "total_volume": 7075030900.0,
-        "built_at": "2027-01-01T01:22:51.448716+09:00",
+        "bars": 2990,
+        "total_volume": 7068731000.0,
+        "built_at": "2027-01-02T01:39:38.169634+09:00",
         "arr": [
           {
             "price": 2258.28,
@@ -36415,67 +36415,67 @@
           },
           {
             "price": 2772.18,
-            "volume": 152598116.9
+            "volume": 155638738.9
           },
           {
             "price": 2800.72,
-            "volume": 244326062.19
+            "volume": 241406933.52
           },
           {
             "price": 2829.28,
-            "volume": 274537350.34
+            "volume": 274862440.91
           },
           {
             "price": 2857.82,
-            "volume": 347824239.16
+            "volume": 333275679.03
           },
           {
             "price": 2886.38,
-            "volume": 387496400.81
+            "volume": 396128596.13
           },
           {
             "price": 2914.93,
-            "volume": 435406912.71
+            "volume": 435967918.33
           },
           {
             "price": 2943.47,
-            "volume": 330208445.34
+            "volume": 345407112.96
           },
           {
             "price": 2972.03,
-            "volume": 280991670.36
+            "volume": 282590960.96
           },
           {
             "price": 3000.57,
-            "volume": 334879730.5
+            "volume": 349393171.79
           },
           {
             "price": 3029.12,
-            "volume": 283244873.23
+            "volume": 235717558.25
           },
           {
             "price": 3057.68,
-            "volume": 195727307.0
+            "volume": 205963774.02
           },
           {
             "price": 3086.22,
-            "volume": 254972007.31
+            "volume": 254841097.62
           },
           {
             "price": 3114.78,
-            "volume": 176544018.18
+            "volume": 164190123.06
           },
           {
             "price": 3143.32,
-            "volume": 110226410.51
+            "volume": 107738459.14
           },
           {
             "price": 3171.88,
-            "volume": 123423319.84
+            "volume": 112394219.79
           },
           {
             "price": 3200.43,
-            "volume": 75119823.67
+            "volume": 75119703.67
           },
           {
             "price": 3228.97,
@@ -36483,11 +36483,11 @@
           },
           {
             "price": 3257.53,
-            "volume": 56762717.87
+            "volume": 54704293.04
           },
           {
             "price": 3286.07,
-            "volume": 57294852.22
+            "volume": 55319877.05
           },
           {
             "price": 3314.62,
@@ -36495,27 +36495,27 @@
           },
           {
             "price": 3343.18,
-            "volume": 119314922.73
+            "volume": 121224432.86
           },
           {
             "price": 3371.73,
-            "volume": 115900894.11
+            "volume": 123104674.88
           },
           {
             "price": 3400.28,
-            "volume": 128764918.52
+            "volume": 148966340.83
           },
           {
             "price": 3428.82,
-            "volume": 145044553.32
+            "volume": 151001748.49
           },
           {
             "price": 3457.38,
-            "volume": 90915669.28
+            "volume": 88446960.97
           },
           {
             "price": 3485.93,
-            "volume": 43820816.55
+            "volume": 42752916.46
           },
           {
             "price": 3514.48,
@@ -36523,11 +36523,11 @@
           },
           {
             "price": 3543.03,
-            "volume": 41559861.03
+            "volume": 43732440.16
           },
           {
             "price": 3571.57,
-            "volume": 64143482.46
+            "volume": 64859303.33
           },
           {
             "price": 3600.12,
@@ -36710,11 +36710,11 @@
       },
       "structure": {
         "structure": false,
-        "higher_low": false,
+        "higher_low": true,
         "swing_breakout": false,
-        "last_low": 982.0,
-        "prev_low": 998.0,
-        "swing_high": 1030.0
+        "last_low": 3576.0,
+        "prev_low": 3320.0,
+        "swing_high": 3638.0
       },
       "dow": {
         "weekly": {
@@ -40870,7 +40870,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:22:57.155552+09:00",
+      "per_updated_at": "2027-01-02T01:39:42.104134+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -40890,9 +40890,9 @@
         "price_max": 4439.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2989,
-        "total_volume": 711660900.0,
-        "built_at": "2027-01-01T01:22:58.999679+09:00",
+        "bars": 2986,
+        "total_volume": 703719700.0,
+        "built_at": "2027-01-02T01:39:43.725562+09:00",
         "arr": [
           {
             "price": 1822.49,
@@ -40984,83 +40984,83 @@
           },
           {
             "price": 2789.94,
-            "volume": 6555812.55
+            "volume": 6175327.29
           },
           {
             "price": 2833.91,
-            "volume": 14070872.74
+            "volume": 13597658.0
           },
           {
             "price": 2877.89,
-            "volume": 14050400.88
+            "volume": 14017506.89
           },
           {
             "price": 2921.86,
-            "volume": 13868491.44
+            "volume": 11334085.26
           },
           {
             "price": 2965.84,
-            "volume": 20517737.63
+            "volume": 16705896.1
           },
           {
             "price": 3009.81,
-            "volume": 25644758.89
+            "volume": 22899832.87
           },
           {
             "price": 3053.79,
-            "volume": 22288184.07
+            "volume": 18702424.03
           },
           {
             "price": 3097.76,
-            "volume": 18714348.37
+            "volume": 18319062.88
           },
           {
             "price": 3141.74,
-            "volume": 16592385.8
+            "volume": 16973813.19
           },
           {
             "price": 3185.71,
-            "volume": 18382816.97
+            "volume": 18226813.33
           },
           {
             "price": 3229.69,
-            "volume": 22714895.17
+            "volume": 22528761.19
           },
           {
             "price": 3273.66,
-            "volume": 25050391.25
+            "volume": 28061056.07
           },
           {
             "price": 3317.64,
-            "volume": 16219716.73
+            "volume": 17674375.4
           },
           {
             "price": 3361.61,
-            "volume": 11734391.76
+            "volume": 11369892.91
           },
           {
             "price": 3405.59,
-            "volume": 13369541.15
+            "volume": 14622944.62
           },
           {
             "price": 3449.56,
-            "volume": 11266838.91
+            "volume": 11356058.66
           },
           {
             "price": 3493.54,
-            "volume": 7180971.94
+            "volume": 7513747.58
           },
           {
             "price": 3537.51,
-            "volume": 7924500.24
+            "volume": 7923371.07
           },
           {
             "price": 3581.49,
-            "volume": 10604436.79
+            "volume": 10828746.03
           },
           {
             "price": 3625.46,
-            "volume": 15439744.2
+            "volume": 15418664.12
           },
           {
             "price": 3669.44,
@@ -41252,12 +41252,12 @@
         "reason": "現在値1678円。20日レンジ上限1674円、明確な終値ブレイク目安1682円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
       },
       "structure": {
-        "structure": false,
+        "structure": true,
         "higher_low": true,
-        "swing_breakout": false,
-        "last_low": 4860.0,
-        "prev_low": 4800.0,
-        "swing_high": 5070.0
+        "swing_breakout": true,
+        "last_low": 1644.5,
+        "prev_low": 1591.5,
+        "swing_high": 1665.5
       },
       "dow": {
         "weekly": {
@@ -45413,7 +45413,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:23:03.513593+09:00",
+      "per_updated_at": "2027-01-02T01:39:47.722801+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -45433,9 +45433,9 @@
         "price_max": 2012.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2992,
-        "total_volume": 98438800.0,
-        "built_at": "2027-01-01T01:23:05.255644+09:00",
+        "bars": 2985,
+        "total_volume": 101818600.0,
+        "built_at": "2027-01-02T01:39:49.233155+09:00",
         "arr": [
           {
             "price": 1064.96,
@@ -45559,95 +45559,95 @@
           },
           {
             "price": 1542.46,
-            "volume": 1139998.96
+            "volume": 3220411.03
           },
           {
             "price": 1558.38,
-            "volume": 3594985.04
+            "volume": 5206767.26
           },
           {
             "price": 1574.29,
-            "volume": 9108746.81
+            "volume": 8293100.29
           },
           {
             "price": 1590.21,
-            "volume": 12490355.32
+            "volume": 11807438.25
           },
           {
             "price": 1606.12,
-            "volume": 9897353.64
+            "volume": 9617316.08
           },
           {
             "price": 1622.04,
-            "volume": 4504837.48
+            "volume": 4563092.57
           },
           {
             "price": 1637.96,
-            "volume": 7760065.27
+            "volume": 7961775.89
           },
           {
             "price": 1653.88,
-            "volume": 6943743.05
+            "volume": 7521044.85
           },
           {
             "price": 1669.79,
-            "volume": 2566648.75
+            "volume": 2721264.54
           },
           {
             "price": 1685.71,
-            "volume": 3624703.85
+            "volume": 3700557.88
           },
           {
             "price": 1701.62,
-            "volume": 3479950.14
+            "volume": 3411387.79
           },
           {
             "price": 1717.54,
-            "volume": 4200823.98
+            "volume": 4245483.07
           },
           {
             "price": 1733.46,
-            "volume": 3636858.61
+            "volume": 3781266.87
           },
           {
             "price": 1749.38,
-            "volume": 2382574.47
+            "volume": 2299533.05
           },
           {
             "price": 1765.29,
-            "volume": 2239214.86
+            "volume": 2350529.49
           },
           {
             "price": 1781.21,
-            "volume": 1560853.79
+            "volume": 1576656.22
           },
           {
             "price": 1797.12,
-            "volume": 1467762.08
+            "volume": 1476201.97
           },
           {
             "price": 1813.04,
-            "volume": 1542594.91
+            "volume": 1548192.84
           },
           {
             "price": 1828.96,
-            "volume": 922542.68
+            "volume": 944723.57
           },
           {
             "price": 1844.88,
-            "volume": 508516.04
+            "volume": 510985.36
           },
           {
             "price": 1860.79,
-            "volume": 341876.25
+            "volume": 382380.53
           },
           {
             "price": 1876.71,
-            "volume": 616521.57
+            "volume": 685794.89
           },
           {
             "price": 1892.62,
-            "volume": 246000.35
+            "volume": 331423.61
           },
           {
             "price": 1908.54,
@@ -45808,11 +45808,11 @@
       },
       "structure": {
         "structure": false,
-        "higher_low": false,
+        "higher_low": true,
         "swing_breakout": false,
-        "last_low": 1714.0,
-        "prev_low": 1784.0,
-        "swing_high": 1873.0
+        "last_low": 885.2,
+        "prev_low": 883.3,
+        "swing_high": 916.2
       },
       "dow": {
         "weekly": {
@@ -49893,7 +49893,7 @@
         {
           "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
           "ok": false,
-          "value": "安値切り上げなし（1784.0→1714.0） / スイング高値1873.0上抜けなし",
+          "value": "安値切り上げあり（883.3→885.2） / スイング高値916.2上抜けなし",
           "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
@@ -50000,7 +50000,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:23:10.609526+09:00",
+      "per_updated_at": "2027-01-02T01:39:53.096638+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -50020,9 +50020,9 @@
         "price_max": 1392.75,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2998,
-        "total_volume": 542468900.0,
-        "built_at": "2027-01-01T01:23:12.406721+09:00",
+        "bars": 2988,
+        "total_volume": 545823300.0,
+        "built_at": "2027-01-02T01:39:54.628524+09:00",
         "arr": [
           {
             "price": 727.49,
@@ -50046,11 +50046,11 @@
           },
           {
             "price": 783.39,
-            "volume": 11722680.91
+            "volume": 12030177.54
           },
           {
             "price": 794.58,
-            "volume": 17526973.01
+            "volume": 17183076.38
           },
           {
             "price": 805.76,
@@ -50082,123 +50082,123 @@
           },
           {
             "price": 884.02,
-            "volume": 18621264.39
+            "volume": 18621319.84
           },
           {
             "price": 895.2,
-            "volume": 21713235.21
+            "volume": 21848329.87
           },
           {
             "price": 906.38,
-            "volume": 12222348.74
+            "volume": 12831671.03
           },
           {
             "price": 917.56,
-            "volume": 11023864.51
+            "volume": 11453395.98
           },
           {
             "price": 928.75,
-            "volume": 10145197.15
+            "volume": 11472810.56
           },
           {
             "price": 939.93,
-            "volume": 13395815.03
+            "volume": 13946794.79
           },
           {
             "price": 951.11,
-            "volume": 11426691.78
+            "volume": 12312357.72
           },
           {
             "price": 962.29,
-            "volume": 12590166.72
+            "volume": 15853831.07
           },
           {
             "price": 973.47,
-            "volume": 9921327.19
+            "volume": 10791434.18
           },
           {
             "price": 984.65,
-            "volume": 4951990.08
+            "volume": 5280836.12
           },
           {
             "price": 995.83,
-            "volume": 7893162.68
+            "volume": 7613132.69
           },
           {
             "price": 1007.01,
-            "volume": 12538615.07
+            "volume": 11668542.47
           },
           {
             "price": 1018.19,
-            "volume": 15445443.44
+            "volume": 14968852.37
           },
           {
             "price": 1029.37,
-            "volume": 18848813.7
+            "volume": 18283013.67
           },
           {
             "price": 1040.55,
-            "volume": 14559113.57
+            "volume": 14166561.17
           },
           {
             "price": 1051.73,
-            "volume": 15420099.9
+            "volume": 15088288.2
           },
           {
             "price": 1062.92,
-            "volume": 13137713.07
+            "volume": 13920213.02
           },
           {
             "price": 1074.1,
-            "volume": 9940025.45
+            "volume": 10875339.07
           },
           {
             "price": 1085.28,
-            "volume": 12841944.49
+            "volume": 13415177.71
           },
           {
             "price": 1096.46,
-            "volume": 12505381.16
+            "volume": 13864856.05
           },
           {
             "price": 1107.64,
-            "volume": 10745101.7
+            "volume": 10538327.64
           },
           {
             "price": 1118.82,
-            "volume": 11055918.35
+            "volume": 10734631.67
           },
           {
             "price": 1130.0,
-            "volume": 13057584.38
+            "volume": 12533365.44
           },
           {
             "price": 1141.18,
-            "volume": 11729579.09
+            "volume": 11329514.55
           },
           {
             "price": 1152.36,
-            "volume": 9254308.69
+            "volume": 9107700.65
           },
           {
             "price": 1163.54,
-            "volume": 7476947.66
+            "volume": 6063072.7
           },
           {
             "price": 1174.72,
-            "volume": 7062516.57
+            "volume": 5617553.27
           },
           {
             "price": 1185.9,
-            "volume": 4380591.64
+            "volume": 3799080.04
           },
           {
             "price": 1197.09,
-            "volume": 5571657.53
+            "volume": 5121714.51
           },
           {
             "price": 1208.27,
-            "volume": 4582320.78
+            "volume": 4327821.71
           },
           {
             "price": 1219.45,
@@ -50385,9 +50385,9 @@
         "structure": false,
         "higher_low": false,
         "swing_breakout": false,
-        "last_low": 24540.0,
-        "prev_low": 25135.0,
-        "swing_high": 27780.0
+        "last_low": 36610.0,
+        "prev_low": 37540.0,
+        "swing_high": 39870.0
       },
       "dow": {
         "weekly": {
@@ -54559,7 +54559,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:23:16.871812+09:00",
+      "per_updated_at": "2027-01-02T01:39:58.650588+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -54579,9 +54579,9 @@
         "price_max": 57550.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2993,
-        "total_volume": 2006213700.0,
-        "built_at": "2027-01-01T01:23:19.017416+09:00",
+        "bars": 2988,
+        "total_volume": 2001550800.0,
+        "built_at": "2027-01-02T01:40:00.418589+09:00",
         "arr": [
           {
             "price": 10678.88,
@@ -54677,119 +54677,119 @@
           },
           {
             "price": 28797.12,
-            "volume": 29464589.6
+            "volume": 29464572.9
           },
           {
             "price": 29584.88,
-            "volume": 36851436.01
+            "volume": 36851452.71
           },
           {
             "price": 30372.62,
-            "volume": 22552906.68
+            "volume": 24259514.86
           },
           {
             "price": 31160.38,
-            "volume": 33670660.58
+            "volume": 37293263.71
           },
           {
             "price": 31948.12,
-            "volume": 37514881.48
+            "volume": 38545470.16
           },
           {
             "price": 32735.88,
-            "volume": 35753092.01
+            "volume": 35735703.44
           },
           {
             "price": 33523.62,
-            "volume": 31598945.09
+            "volume": 31967297.3
           },
           {
             "price": 34311.38,
-            "volume": 42584994.61
+            "volume": 41940249.64
           },
           {
             "price": 35099.12,
-            "volume": 37883288.63
+            "volume": 35896792.31
           },
           {
             "price": 35886.88,
-            "volume": 40661558.35
+            "volume": 37212038.46
           },
           {
             "price": 36674.62,
-            "volume": 57635869.21
+            "volume": 62013797.75
           },
           {
             "price": 37462.38,
-            "volume": 58368779.2
+            "volume": 61155699.14
           },
           {
             "price": 38250.12,
-            "volume": 41446426.37
+            "volume": 44588103.3
           },
           {
             "price": 39037.88,
-            "volume": 40685495.19
+            "volume": 37330321.53
           },
           {
             "price": 39825.62,
-            "volume": 33837772.56
+            "volume": 31479024.05
           },
           {
             "price": 40613.38,
-            "volume": 30631874.48
+            "volume": 28453190.72
           },
           {
             "price": 41401.12,
-            "volume": 26706289.89
+            "volume": 30312099.15
           },
           {
             "price": 42188.88,
-            "volume": 15816965.97
+            "volume": 16245749.17
           },
           {
             "price": 42976.62,
-            "volume": 19303254.19
+            "volume": 18683449.92
           },
           {
             "price": 43764.38,
-            "volume": 17632223.18
+            "volume": 18010817.68
           },
           {
             "price": 44552.12,
-            "volume": 13375895.02
+            "volume": 13462516.51
           },
           {
             "price": 45339.88,
-            "volume": 14966249.79
+            "volume": 14224491.63
           },
           {
             "price": 46127.62,
-            "volume": 20501500.2
+            "volume": 18777915.26
           },
           {
             "price": 46915.38,
-            "volume": 17596874.91
+            "volume": 15021295.19
           },
           {
             "price": 47703.12,
-            "volume": 8612757.35
+            "volume": 7844442.47
           },
           {
             "price": 48490.88,
-            "volume": 5297721.23
+            "volume": 3885238.58
           },
           {
             "price": 49278.62,
-            "volume": 3351404.13
+            "volume": 849020.49
           },
           {
             "price": 50066.38,
-            "volume": 3400154.01
+            "volume": 2120613.47
           },
           {
             "price": 50854.12,
-            "volume": 3632820.14
+            "volume": 3049638.57
           },
           {
             "price": 51641.88,
@@ -54953,12 +54953,12 @@
         "reason": "現在値1670円。20日レンジ上限1810円、明確な終値ブレイク目安1819円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
       },
       "structure": {
-        "structure": false,
+        "structure": true,
         "higher_low": true,
-        "swing_breakout": false,
-        "last_low": 2100.0,
-        "prev_low": 2080.0,
-        "swing_high": 2835.0
+        "swing_breakout": true,
+        "last_low": 1460.0,
+        "prev_low": 1458.0,
+        "swing_high": 1630.0
       },
       "dow": {
         "weekly": {
@@ -58456,11 +58456,9 @@
       "weekly_direction": "DOWN",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
       "regime_reason": "週足は下向きだが、日足が20日MAを回復し、大底反転ローソク足も確認。反転確認済み。",
-      "signal": "WATCH",
-      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 構造確認（安値切り上げ＋スイング高値上抜け） 🕯️大底反転サイン：12/28に大底反転サインが成立し、成立から10営業日の有効期間内で、底は割れていません（成立（候補）日の安値1,460円を終値で割ると無効）。",
-      "missing_conditions": [
-        "構造確認（安値切り上げ＋スイング高値上抜け）"
-      ],
+      "signal": "BUY_CANDIDATE",
+      "signal_reason": "下降トレンド中だが、20日MA回復・大底反転確認・構造確認（安値切り上げ＋スイング高値上抜け）を確認した暫定買い候補。 🕯️大底反転サイン：12/28に大底反転サインが成立し、成立から10営業日の有効期間内で、底は割れていません（成立（候補）日の安値1,460円を終値で割ると無効）。",
+      "missing_conditions": [],
       "condition_checks": [
         {
           "label": "75日MAより5%以上下",
@@ -58494,14 +58492,14 @@
         },
         {
           "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
-          "ok": false,
-          "value": "安値切り上げあり（2080.0→2100.0） / スイング高値2835.0上抜けなし",
+          "ok": true,
+          "value": "安値切り上げあり（1458.0→1460.0） / スイング高値1630.0上抜けあり",
           "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
       "one_condition_away": false,
-      "buy_stage": "BUY接近",
-      "buy_proximity": 0.83,
+      "buy_stage": "BUY",
+      "buy_proximity": 1.0,
       "signal_type": "BOTTOM_REVERSAL",
       "code": "485A",
       "name": "パワーエックス",
@@ -58521,7 +58519,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:23:22.487687+09:00",
+      "per_updated_at": "2027-01-02T01:40:03.531494+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -58541,9 +58539,9 @@
         "price_max": 13590.0,
         "period_start": "2025-12-19",
         "period_end": "2026-12-30",
-        "bars": 1492,
-        "total_volume": 874315500.0,
-        "built_at": "2027-01-01T01:23:24.314713+09:00",
+        "bars": 1483,
+        "total_volume": 838844400.0,
+        "built_at": "2027-01-02T01:40:05.204572+09:00",
         "arr": [
           {
             "price": 513.88,
@@ -58563,27 +58561,27 @@
           },
           {
             "price": 1392.95,
-            "volume": 33988546.88
+            "volume": 35202899.65
           },
           {
             "price": 1612.72,
-            "volume": 110743580.6
+            "volume": 117702295.99
           },
           {
             "price": 1832.48,
-            "volume": 162394306.3
+            "volume": 163467508.13
           },
           {
             "price": 2052.25,
-            "volume": 168288835.97
+            "volume": 141959162.18
           },
           {
             "price": 2272.02,
-            "volume": 108745881.64
+            "volume": 90151285.45
           },
           {
             "price": 2491.78,
-            "volume": 21218755.1
+            "volume": 21219055.1
           },
           {
             "price": 2711.55,
@@ -58611,19 +58609,19 @@
           },
           {
             "price": 4030.15,
-            "volume": 1672953.0
+            "volume": 1620908.55
           },
           {
             "price": 4249.92,
-            "volume": 4188629.82
+            "volume": 4133874.27
           },
           {
             "price": 4469.68,
-            "volume": 4246080.83
+            "volume": 4402283.98
           },
           {
             "price": 4689.45,
-            "volume": 5497795.64
+            "volume": 5654992.5
           },
           {
             "price": 4909.22,
@@ -58903,12 +58901,12 @@
         "reason": "現在値5528円。20日レンジ上限5759円、明確な終値ブレイク目安5788円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
       },
       "structure": {
-        "structure": false,
-        "higher_low": false,
-        "swing_breakout": false,
-        "last_low": 2133.5,
-        "prev_low": 2136.5,
-        "swing_high": 2230.5
+        "structure": true,
+        "higher_low": true,
+        "swing_breakout": true,
+        "last_low": 5331.0,
+        "prev_low": 5290.0,
+        "swing_high": 5412.0
       },
       "dow": {
         "weekly": {
@@ -62944,11 +62942,10 @@
       "regime": "DOWNTREND_REVERSAL_WAIT",
       "regime_reason": "週足は下向きだが、日足に下げ止まり/反発の兆候。ローソク足・20日MAの反転確認待ち。",
       "signal": "WATCH",
-      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 75日MAより5%以上下 / 大底反転確認（ローソク足／週足ダウ転換） / 構造確認（安値切り上げ＋スイング高値上抜け）",
+      "signal_reason": "下降トレンドの反転待ち。BUYにはしません。未達/確認待ち: 75日MAより5%以上下 / 大底反転確認（ローソク足／週足ダウ転換）",
       "missing_conditions": [
         "75日MAより5%以上下",
-        "大底反転確認（ローソク足／週足ダウ転換）",
-        "構造確認（安値切り上げ＋スイング高値上抜け）"
+        "大底反転確認（ローソク足／週足ダウ転換）"
       ],
       "condition_checks": [
         {
@@ -62983,14 +62980,14 @@
         },
         {
           "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
-          "ok": false,
-          "value": "安値切り上げなし（2136.5→2133.5） / スイング高値2230.5上抜けなし",
+          "ok": true,
+          "value": "安値切り上げあり（5290.0→5331.0） / スイング高値5412.0上抜けあり",
           "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
       "one_condition_away": false,
       "buy_stage": "WATCH",
-      "buy_proximity": 0.5,
+      "buy_proximity": 0.67,
       "signal_type": "BOTTOM_REVERSAL",
       "code": "8591",
       "name": "オリックス",
@@ -63091,7 +63088,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:23:29.145807+09:00",
+      "per_updated_at": "2027-01-02T01:40:09.631391+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -63111,9 +63108,9 @@
         "price_max": 6673.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2991,
-        "total_volume": 833502500.0,
-        "built_at": "2027-01-01T01:23:31.066150+09:00",
+        "bars": 2986,
+        "total_volume": 830524100.0,
+        "built_at": "2027-01-02T01:40:11.522374+09:00",
         "arr": [
           {
             "price": 2635.43,
@@ -63269,91 +63266,91 @@
           },
           {
             "price": 5214.05,
-            "volume": 10800412.77
+            "volume": 10398002.21
           },
           {
             "price": 5281.9,
-            "volume": 20150618.64
+            "volume": 19827944.49
           },
           {
             "price": 5349.76,
-            "volume": 15814373.75
+            "volume": 18406824.42
           },
           {
             "price": 5417.62,
-            "volume": 20604472.96
+            "volume": 21896469.14
           },
           {
             "price": 5485.48,
-            "volume": 11862021.72
+            "volume": 12634722.48
           },
           {
             "price": 5553.34,
-            "volume": 8857466.64
+            "volume": 9477056.31
           },
           {
             "price": 5621.2,
-            "volume": 6132442.22
+            "volume": 6598717.94
           },
           {
             "price": 5689.05,
-            "volume": 5822641.5
+            "volume": 7016403.45
           },
           {
             "price": 5756.91,
-            "volume": 21139140.12
+            "volume": 17554017.49
           },
           {
             "price": 5824.77,
-            "volume": 17500048.36
+            "volume": 17628458.42
           },
           {
             "price": 5892.63,
-            "volume": 14521968.03
+            "volume": 14175981.76
           },
           {
             "price": 5960.49,
-            "volume": 8074947.69
+            "volume": 8069756.29
           },
           {
             "price": 6028.35,
-            "volume": 13261154.35
+            "volume": 11305438.95
           },
           {
             "price": 6096.2,
-            "volume": 18371254.64
+            "volume": 16166719.58
           },
           {
             "price": 6164.06,
-            "volume": 19807680.11
+            "volume": 19097507.68
           },
           {
             "price": 6231.92,
-            "volume": 24732334.78
+            "volume": 23025662.06
           },
           {
             "price": 6299.78,
-            "volume": 27952165.55
+            "volume": 29133044.71
           },
           {
             "price": 6367.64,
-            "volume": 18865411.33
+            "volume": 22135975.17
           },
           {
             "price": 6435.5,
-            "volume": 18902014.95
+            "volume": 18490699.92
           },
           {
             "price": 6503.35,
-            "volume": 14056982.83
+            "volume": 12005507.81
           },
           {
             "price": 6571.21,
-            "volume": 7062791.32
+            "volume": 6122547.37
           },
           {
             "price": 6639.07,
-            "volume": 3228604.99
+            "volume": 3375091.6
           }
         ]
       }
@@ -63473,12 +63470,12 @@
         "reason": "現在値2393円。20日レンジ上限2384円、明確な終値ブレイク目安2396円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
       },
       "structure": {
-        "structure": false,
-        "higher_low": false,
+        "structure": true,
+        "higher_low": true,
         "swing_breakout": true,
-        "last_low": 4135.0,
-        "prev_low": 4166.0,
-        "swing_high": 4234.0
+        "last_low": 2322.0,
+        "prev_low": 2318.0,
+        "swing_high": 2358.0
       },
       "dow": {
         "weekly": {
@@ -67642,7 +67639,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:23:35.786214+09:00",
+      "per_updated_at": "2027-01-02T01:40:16.072464+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -67657,254 +67654,254 @@
         "interval": "1h",
         "range": "2y",
         "bins": 60,
-        "bin_width": 20.475,
+        "bin_width": 20.525,
         "price_min": 1204.0,
-        "price_max": 2432.5,
+        "price_max": 2435.5,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2990,
-        "total_volume": 2211054300.0,
-        "built_at": "2027-01-01T01:23:37.877482+09:00",
+        "bars": 2985,
+        "total_volume": 2181085500.0,
+        "built_at": "2027-01-02T01:40:17.635656+09:00",
         "arr": [
           {
-            "price": 1214.24,
-            "volume": 5314079.4
+            "price": 1214.26,
+            "volume": 5327450.34
           },
           {
-            "price": 1234.71,
-            "volume": 3305544.5
+            "price": 1234.79,
+            "volume": 3322682.44
           },
           {
-            "price": 1255.19,
-            "volume": 4204400.25
+            "price": 1255.31,
+            "volume": 4182944.81
           },
           {
-            "price": 1275.66,
-            "volume": 3247548.79
+            "price": 1275.84,
+            "volume": 3385883.44
           },
           {
-            "price": 1296.14,
-            "volume": 11995926.67
+            "price": 1296.36,
+            "volume": 11991108.64
           },
           {
-            "price": 1316.61,
-            "volume": 13063674.22
+            "price": 1316.89,
+            "volume": 13008479.42
           },
           {
-            "price": 1337.09,
-            "volume": 11281298.73
+            "price": 1337.41,
+            "volume": 11350665.53
           },
           {
-            "price": 1357.56,
-            "volume": 18465342.97
+            "price": 1357.94,
+            "volume": 18767936.59
           },
           {
-            "price": 1378.04,
-            "volume": 9251726.33
+            "price": 1378.46,
+            "volume": 8862080.8
           },
           {
-            "price": 1398.51,
-            "volume": 6122273.98
+            "price": 1398.99,
+            "volume": 6351811.56
           },
           {
-            "price": 1418.99,
-            "volume": 22838620.6
+            "price": 1419.51,
+            "volume": 23511123.13
           },
           {
-            "price": 1439.46,
-            "volume": 21659687.56
+            "price": 1440.04,
+            "volume": 21124606.5
           },
           {
-            "price": 1459.94,
-            "volume": 16063295.92
+            "price": 1460.56,
+            "volume": 16104426.26
           },
           {
-            "price": 1480.41,
-            "volume": 16805478.32
+            "price": 1481.09,
+            "volume": 16985172.69
           },
           {
-            "price": 1500.89,
-            "volume": 32500744.81
+            "price": 1501.61,
+            "volume": 33081524.14
           },
           {
-            "price": 1521.36,
-            "volume": 25198289.72
+            "price": 1522.14,
+            "volume": 24480641.3
           },
           {
-            "price": 1541.84,
-            "volume": 12925814.83
+            "price": 1542.66,
+            "volume": 13237706.96
           },
           {
-            "price": 1562.31,
-            "volume": 9152964.55
+            "price": 1563.19,
+            "volume": 8820018.57
           },
           {
-            "price": 1582.79,
-            "volume": 12670295.35
+            "price": 1583.71,
+            "volume": 12530039.67
           },
           {
-            "price": 1603.26,
-            "volume": 7312179.94
+            "price": 1604.24,
+            "volume": 7116272.43
           },
           {
-            "price": 1623.74,
-            "volume": 7673963.49
+            "price": 1624.76,
+            "volume": 7951655.31
           },
           {
-            "price": 1644.21,
-            "volume": 7339155.46
+            "price": 1645.29,
+            "volume": 7288753.98
           },
           {
-            "price": 1664.69,
-            "volume": 9801802.73
+            "price": 1665.81,
+            "volume": 9908855.64
           },
           {
-            "price": 1685.16,
-            "volume": 10225284.73
+            "price": 1686.34,
+            "volume": 10562749.6
           },
           {
-            "price": 1705.64,
-            "volume": 10198956.89
+            "price": 1706.86,
+            "volume": 9839176.17
           },
           {
-            "price": 1726.11,
-            "volume": 16536747.4
+            "price": 1727.39,
+            "volume": 16787044.07
           },
           {
-            "price": 1746.59,
-            "volume": 8279019.11
+            "price": 1747.91,
+            "volume": 7943568.54
           },
           {
-            "price": 1767.06,
-            "volume": 4663905.46
+            "price": 1768.44,
+            "volume": 4626949.21
           },
           {
-            "price": 1787.54,
-            "volume": 5336777.24
+            "price": 1788.96,
+            "volume": 5558482.21
           },
           {
-            "price": 1808.01,
-            "volume": 15374684.82
+            "price": 1809.49,
+            "volume": 18131946.91
           },
           {
-            "price": 1828.49,
-            "volume": 37842961.89
+            "price": 1830.01,
+            "volume": 39769724.91
           },
           {
-            "price": 1848.96,
-            "volume": 59638766.37
+            "price": 1850.54,
+            "volume": 57293192.32
           },
           {
-            "price": 1869.44,
-            "volume": 50545456.74
+            "price": 1871.06,
+            "volume": 50114849.93
           },
           {
-            "price": 1889.91,
-            "volume": 46795584.19
+            "price": 1891.59,
+            "volume": 49912059.76
           },
           {
-            "price": 1910.39,
-            "volume": 40334101.42
+            "price": 1912.11,
+            "volume": 46124702.99
           },
           {
-            "price": 1930.86,
-            "volume": 73765364.68
+            "price": 1932.64,
+            "volume": 67725094.28
           },
           {
-            "price": 1951.34,
-            "volume": 60360019.39
+            "price": 1953.16,
+            "volume": 63076360.1
           },
           {
-            "price": 1971.81,
-            "volume": 89810412.87
+            "price": 1973.69,
+            "volume": 97863043.44
           },
           {
-            "price": 1992.29,
-            "volume": 119070873.84
+            "price": 1994.21,
+            "volume": 131834368.29
           },
           {
-            "price": 2012.76,
-            "volume": 90792209.12
+            "price": 2014.74,
+            "volume": 90333493.7
           },
           {
-            "price": 2033.24,
-            "volume": 77811611.75
+            "price": 2035.26,
+            "volume": 79372402.38
           },
           {
-            "price": 2053.71,
-            "volume": 93663869.9
+            "price": 2055.79,
+            "volume": 96051382.34
           },
           {
-            "price": 2074.19,
-            "volume": 81096189.75
+            "price": 2076.31,
+            "volume": 77096880.23
           },
           {
-            "price": 2094.66,
-            "volume": 53298798.92
+            "price": 2096.84,
+            "volume": 51923528.67
           },
           {
-            "price": 2115.14,
-            "volume": 49584217.9
+            "price": 2117.36,
+            "volume": 45498213.69
           },
           {
-            "price": 2135.61,
-            "volume": 51735416.28
+            "price": 2137.89,
+            "volume": 46241588.18
           },
           {
-            "price": 2156.09,
-            "volume": 25262186.04
+            "price": 2158.41,
+            "volume": 24192006.35
           },
           {
-            "price": 2176.56,
-            "volume": 40303677.11
+            "price": 2178.94,
+            "volume": 39260481.93
           },
           {
-            "price": 2197.04,
-            "volume": 61441735.89
+            "price": 2199.46,
+            "volume": 59434030.28
           },
           {
-            "price": 2217.51,
-            "volume": 87893459.47
+            "price": 2219.99,
+            "volume": 81812933.24
           },
           {
-            "price": 2237.99,
-            "volume": 58145288.85
+            "price": 2240.51,
+            "volume": 47756764.87
           },
           {
-            "price": 2258.46,
-            "volume": 63766733.58
+            "price": 2261.04,
+            "volume": 60025199.1
           },
           {
-            "price": 2278.94,
-            "volume": 63112144.81
+            "price": 2281.56,
+            "volume": 60986426.29
           },
           {
-            "price": 2299.41,
-            "volume": 74199905.24
+            "price": 2302.09,
+            "volume": 68289055.23
           },
           {
-            "price": 2319.89,
-            "volume": 90479883.77
+            "price": 2322.61,
+            "volume": 87803406.98
           },
           {
-            "price": 2340.36,
-            "volume": 58040145.71
+            "price": 2343.14,
+            "volume": 61905296.8
           },
           {
-            "price": 2360.84,
-            "volume": 69499919.54
+            "price": 2363.66,
+            "volume": 61623016.86
           },
           {
-            "price": 2381.31,
-            "volume": 39456400.27
+            "price": 2384.19,
+            "volume": 29361426.44
           },
           {
-            "price": 2401.79,
-            "volume": 31763225.04
+            "price": 2404.71,
+            "volume": 32555137.21
           },
           {
-            "price": 2422.26,
-            "volume": 12734254.88
+            "price": 2425.24,
+            "volume": 13707676.36
           }
         ]
       }
@@ -68024,12 +68021,12 @@
         "reason": "現在値5283円。20日レンジ上限5443円、明確な終値ブレイク目安5470円。出来高増加はブレイクの信頼度をみる参考材料で、必須条件ではありません。"
       },
       "structure": {
-        "structure": false,
-        "higher_low": false,
-        "swing_breakout": false,
-        "last_low": 4398.0,
-        "prev_low": 4453.0,
-        "swing_high": 4625.0
+        "structure": true,
+        "higher_low": true,
+        "swing_breakout": true,
+        "last_low": 5014.0,
+        "prev_low": 4876.0,
+        "swing_high": 5213.0
       },
       "dow": {
         "weekly": {
@@ -72196,7 +72193,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:23:42.319451+09:00",
+      "per_updated_at": "2027-01-02T01:40:21.777743+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -72216,9 +72213,9 @@
         "price_max": 5935.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2990,
-        "total_volume": 2762273000.0,
-        "built_at": "2027-01-01T01:23:44.209722+09:00",
+        "bars": 2986,
+        "total_volume": 2750182400.0,
+        "built_at": "2027-01-02T01:40:23.274684+09:00",
         "arr": [
           {
             "price": 2343.68,
@@ -72354,79 +72351,79 @@
           },
           {
             "price": 4335.5,
-            "volume": 13257484.52
+            "volume": 13497669.27
           },
           {
             "price": 4395.86,
-            "volume": 26869675.96
+            "volume": 30083312.26
           },
           {
             "price": 4456.22,
-            "volume": 17780708.41
+            "volume": 18335052.61
           },
           {
             "price": 4516.58,
-            "volume": 26871971.05
+            "volume": 24603814.53
           },
           {
             "price": 4576.94,
-            "volume": 35891038.05
+            "volume": 31189192.99
           },
           {
             "price": 4637.3,
-            "volume": 37984572.75
+            "volume": 38314050.56
           },
           {
             "price": 4697.65,
-            "volume": 64179108.62
+            "volume": 62981186.8
           },
           {
             "price": 4758.01,
-            "volume": 73392508.26
+            "volume": 69274022.93
           },
           {
             "price": 4818.37,
-            "volume": 66668415.97
+            "volume": 69426773.48
           },
           {
             "price": 4878.73,
-            "volume": 93796471.01
+            "volume": 95649574.13
           },
           {
             "price": 4939.09,
-            "volume": 102689113.5
+            "volume": 96876846.73
           },
           {
             "price": 4999.45,
-            "volume": 83737303.9
+            "volume": 73811799.83
           },
           {
             "price": 5059.8,
-            "volume": 67353263.92
+            "volume": 65452051.27
           },
           {
             "price": 5120.16,
-            "volume": 54311184.38
+            "volume": 55626111.45
           },
           {
             "price": 5180.52,
-            "volume": 64701145.41
+            "volume": 69416047.65
           },
           {
             "price": 5240.88,
-            "volume": 48295489.7
+            "volume": 47941228.88
           },
           {
             "price": 5301.24,
-            "volume": 71510450.47
+            "volume": 73396411.58
           },
           {
             "price": 5361.6,
-            "volume": 51775518.65
+            "volume": 51062161.55
           },
           {
             "price": 5421.95,
-            "volume": 53293620.2
+            "volume": 55769636.24
           },
           {
             "price": 5482.31,
@@ -72454,11 +72451,11 @@
           },
           {
             "price": 5844.46,
-            "volume": 10591400.05
+            "volume": 10233676.93
           },
           {
             "price": 5904.82,
-            "volume": 4400582.45
+            "volume": 4319805.57
           }
         ]
       }
@@ -72607,11 +72604,11 @@
       },
       "structure": {
         "structure": false,
-        "higher_low": true,
-        "swing_breakout": false,
-        "last_low": 1231.0,
-        "prev_low": 1210.0,
-        "swing_high": 1284.0
+        "higher_low": false,
+        "swing_breakout": true,
+        "last_low": 2885.5,
+        "prev_low": 2909.0,
+        "swing_high": 2976.5
       },
       "dow": {
         "weekly": {
@@ -76692,7 +76689,7 @@
         {
           "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
           "ok": false,
-          "value": "安値切り上げあり（1210.0→1231.0） / スイング高値1284.0上抜けなし",
+          "value": "安値切り上げなし（2909.0→2885.5） / スイング高値2976.5上抜けあり",
           "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
@@ -76799,7 +76796,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:23:51.018165+09:00",
+      "per_updated_at": "2027-01-02T01:40:29.843318+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -76819,9 +76816,9 @@
         "price_max": 4898.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2984,
-        "total_volume": 2538680000.0,
-        "built_at": "2027-01-01T01:23:52.810963+09:00",
+        "bars": 2979,
+        "total_volume": 2538870000.0,
+        "built_at": "2027-01-02T01:40:31.591867+09:00",
         "arr": [
           {
             "price": 1409.32,
@@ -76913,35 +76910,35 @@
           },
           {
             "price": 2699.25,
-            "volume": 24824570.37
+            "volume": 25259188.55
           },
           {
             "price": 2757.88,
-            "volume": 22935464.76
+            "volume": 25804298.67
           },
           {
             "price": 2816.52,
-            "volume": 19747764.59
+            "volume": 23093579.17
           },
           {
             "price": 2875.15,
-            "volume": 31462661.27
+            "volume": 33496556.84
           },
           {
             "price": 2933.78,
-            "volume": 67981184.43
+            "volume": 70066008.3
           },
           {
             "price": 2992.42,
-            "volume": 63711111.12
+            "volume": 62903907.37
           },
           {
             "price": 3051.05,
-            "volume": 33708938.22
+            "volume": 34630903.97
           },
           {
             "price": 3109.68,
-            "volume": 16106562.17
+            "volume": 16106114.07
           },
           {
             "price": 3168.32,
@@ -76949,119 +76946,119 @@
           },
           {
             "price": 3226.95,
-            "volume": 27310474.49
+            "volume": 29052862.27
           },
           {
             "price": 3285.58,
-            "volume": 28410712.14
+            "volume": 30392105.98
           },
           {
             "price": 3344.22,
-            "volume": 37084686.42
+            "volume": 42710170.01
           },
           {
             "price": 3402.85,
-            "volume": 20933573.48
+            "volume": 21368608.28
           },
           {
             "price": 3461.48,
-            "volume": 15094835.16
+            "volume": 16291695.46
           },
           {
             "price": 3520.12,
-            "volume": 27679130.46
+            "volume": 32330751.95
           },
           {
             "price": 3578.75,
-            "volume": 30135679.41
+            "volume": 35455579.11
           },
           {
             "price": 3637.38,
-            "volume": 20138833.68
+            "volume": 26629175.29
           },
           {
             "price": 3696.02,
-            "volume": 26823963.24
+            "volume": 27273010.09
           },
           {
             "price": 3754.65,
-            "volume": 29910659.51
+            "volume": 33586938.62
           },
           {
             "price": 3813.28,
-            "volume": 16552518.18
+            "volume": 15093519.63
           },
           {
             "price": 3871.92,
-            "volume": 21812133.45
+            "volume": 16701351.61
           },
           {
             "price": 3930.55,
-            "volume": 22786726.32
+            "volume": 22749454.39
           },
           {
             "price": 3989.18,
-            "volume": 24839951.13
+            "volume": 27028910.92
           },
           {
             "price": 4047.82,
-            "volume": 17232671.92
+            "volume": 13118171.86
           },
           {
             "price": 4106.45,
-            "volume": 10694762.24
+            "volume": 7618013.91
           },
           {
             "price": 4165.08,
-            "volume": 31683646.63
+            "volume": 21861969.7
           },
           {
             "price": 4223.72,
-            "volume": 36958334.09
+            "volume": 34399634.71
           },
           {
             "price": 4282.35,
-            "volume": 51430749.39
+            "volume": 44664770.37
           },
           {
             "price": 4340.98,
-            "volume": 55587383.57
+            "volume": 48810280.98
           },
           {
             "price": 4399.62,
-            "volume": 51411534.17
+            "volume": 48238546.44
           },
           {
             "price": 4458.25,
-            "volume": 48785142.06
+            "volume": 41716889.21
           },
           {
             "price": 4516.88,
-            "volume": 50394569.8
+            "volume": 50638468.43
           },
           {
             "price": 4575.52,
-            "volume": 34484324.45
+            "volume": 37718199.83
           },
           {
             "price": 4634.15,
-            "volume": 6928303.01
+            "volume": 9629285.08
           },
           {
             "price": 4692.78,
-            "volume": 14686859.25
+            "volume": 19175627.41
           },
           {
             "price": 4751.42,
-            "volume": 13480484.64
+            "volume": 10517656.27
           },
           {
             "price": 4810.05,
-            "volume": 8777362.09
+            "volume": 6392286.85
           },
           {
             "price": 4868.68,
-            "volume": 1268840.56
+            "volume": 1462610.28
           }
         ]
       }
@@ -77184,9 +77181,9 @@
         "structure": false,
         "higher_low": false,
         "swing_breakout": false,
-        "last_low": 1553.0,
-        "prev_low": 1585.0,
-        "swing_high": 1930.0
+        "last_low": 8436.0,
+        "prev_low": 9039.0,
+        "swing_high": 9529.0
       },
       "dow": {
         "weekly": {
@@ -81052,7 +81049,7 @@
         {
           "label": "構造確認（安値切り上げ＋スイング高値上抜け）",
           "ok": false,
-          "value": "安値切り上げなし（1585.0→1553.0） / スイング高値1930.0上抜けなし",
+          "value": "安値切り上げなし（9039.0→8436.0） / スイング高値9529.0上抜けなし",
           "rule": "直近スイング安値が前回安値より切り上がり、終値が直近スイング高値を上抜けていること"
         }
       ],
@@ -81095,7 +81092,7 @@
         "switch_date_basis": "取得できず"
       },
       "per_forecast_error": "Yahooから会社予想PER/EPSを取得できませんでした (timeseries: Yahoo forward P/E unavailable (https://query1.finance.yahoo.com: unavailable; https://query2.finance.yahoo.com: unavailable); https://query1.finance.yahoo.com: HTTP Error 401: Unauthorized; https://query2.finance.yahoo.com: HTTP Error 401: Unauthorized)",
-      "per_updated_at": "2027-01-01T01:23:57.119636+09:00",
+      "per_updated_at": "2027-01-02T01:40:35.923145+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -81115,9 +81112,9 @@
         "price_max": 37566.67,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2965,
-        "total_volume": 13200681600.0,
-        "built_at": "2027-01-01T01:23:59.110792+09:00",
+        "bars": 2955,
+        "total_volume": 13290893000.0,
+        "built_at": "2027-01-02T01:40:37.437821+09:00",
         "arr": [
           {
             "price": 812.19,
@@ -81161,143 +81158,143 @@
           },
           {
             "price": 6989.42,
-            "volume": 614464075.1
+            "volume": 625575917.15
           },
           {
             "price": 7607.14,
-            "volume": 560321442.71
+            "volume": 635788793.68
           },
           {
             "price": 8224.86,
-            "volume": 837608071.6
+            "volume": 981377390.62
           },
           {
             "price": 8842.58,
-            "volume": 1033258912.62
+            "volume": 1035019109.64
           },
           {
             "price": 9460.31,
-            "volume": 1580253994.8
+            "volume": 1526134016.54
           },
           {
             "price": 10078.03,
-            "volume": 688406879.3
+            "volume": 678413073.49
           },
           {
             "price": 10695.75,
-            "volume": 154016068.12
+            "volume": 178084683.61
           },
           {
             "price": 11313.47,
-            "volume": 153400952.38
+            "volume": 187852115.67
           },
           {
             "price": 11931.19,
-            "volume": 112212180.36
+            "volume": 129499217.19
           },
           {
             "price": 12548.92,
-            "volume": 243103962.35
+            "volume": 209527821.75
           },
           {
             "price": 13166.64,
-            "volume": 332448691.34
+            "volume": 296866537.43
           },
           {
             "price": 13784.36,
-            "volume": 173323710.94
+            "volume": 149799713.18
           },
           {
             "price": 14402.08,
-            "volume": 112021275.93
+            "volume": 113765068.02
           },
           {
             "price": 15019.81,
-            "volume": 230906219.86
+            "volume": 288650836.46
           },
           {
             "price": 15637.53,
-            "volume": 104010022.66
+            "volume": 128558462.95
           },
           {
             "price": 16255.25,
-            "volume": 201926428.79
+            "volume": 204949639.56
           },
           {
             "price": 16872.97,
-            "volume": 394696073.48
+            "volume": 366871129.14
           },
           {
             "price": 17490.7,
-            "volume": 277976616.64
+            "volume": 300256030.01
           },
           {
             "price": 18108.42,
-            "volume": 335093875.61
+            "volume": 303888337.08
           },
           {
             "price": 18726.14,
-            "volume": 223536011.67
+            "volume": 198821930.19
           },
           {
             "price": 19343.86,
-            "volume": 175860036.59
+            "volume": 157151021.2
           },
           {
             "price": 19961.58,
-            "volume": 91703794.45
+            "volume": 85149134.23
           },
           {
             "price": 20579.31,
-            "volume": 77150690.46
+            "volume": 87385281.3
           },
           {
             "price": 21197.03,
-            "volume": 82789255.39
+            "volume": 85411728.87
           },
           {
             "price": 21814.75,
-            "volume": 61356508.78
+            "volume": 53934428.9
           },
           {
             "price": 22432.47,
-            "volume": 50481518.35
+            "volume": 30916780.29
           },
           {
             "price": 23050.2,
-            "volume": 30597232.21
+            "volume": 7242548.5
           },
           {
             "price": 23667.92,
-            "volume": 64587845.91
+            "volume": 53729718.1
           },
           {
             "price": 24285.64,
-            "volume": 118106801.28
+            "volume": 88197732.58
           },
           {
             "price": 24903.36,
-            "volume": 88933642.41
+            "volume": 83136409.56
           },
           {
             "price": 25521.08,
-            "volume": 93768157.8
+            "volume": 97651834.61
           },
           {
             "price": 26138.81,
-            "volume": 61166918.64
+            "volume": 65050557.19
           },
           {
             "price": 26756.53,
-            "volume": 53481209.87
+            "volume": 60704609.61
           },
           {
             "price": 27374.25,
-            "volume": 56592408.65
+            "volume": 62156800.18
           },
           {
             "price": 27991.97,
-            "volume": 20366831.54
+            "volume": 22620810.12
           },
           {
             "price": 28609.7,
@@ -81309,7 +81306,7 @@
           },
           {
             "price": 29845.14,
-            "volume": 40463855.11
+            "volume": 40464355.11
           },
           {
             "price": 30462.86,
@@ -81484,12 +81481,12 @@
         "reason": "2026-12-30に20日レンジ高値6228円を終値で上抜け。突破日の出来高は直前20日平均の0.8倍（出来高増加なしでも価格条件を満たすためブレイク判定）。現在も突破水準を維持。"
       },
       "structure": {
-        "structure": false,
-        "higher_low": false,
-        "swing_breakout": false,
-        "last_low": 3050.0,
-        "prev_low": 3073.0,
-        "swing_high": 3185.0
+        "structure": true,
+        "higher_low": true,
+        "swing_breakout": true,
+        "last_low": 6096.0,
+        "prev_low": 6078.0,
+        "swing_high": 6204.0
       },
       "dow": {
         "weekly": {
@@ -85695,7 +85692,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:24:03.808891+09:00",
+      "per_updated_at": "2027-01-02T01:40:41.366975+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -85715,9 +85712,9 @@
         "price_max": 7898.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2990,
-        "total_volume": 821139000.0,
-        "built_at": "2027-01-01T01:24:05.637279+09:00",
+        "bars": 2986,
+        "total_volume": 823453500.0,
+        "built_at": "2027-01-02T01:40:43.015939+09:00",
         "arr": [
           {
             "price": 3651.68,
@@ -85837,119 +85834,119 @@
           },
           {
             "price": 5721.32,
-            "volume": 10100500.83
+            "volume": 10775694.78
           },
           {
             "price": 5792.68,
-            "volume": 12072084.6
+            "volume": 13154099.02
           },
           {
             "price": 5864.05,
-            "volume": 8462548.82
+            "volume": 9213140.44
           },
           {
             "price": 5935.42,
-            "volume": 5774951.54
+            "volume": 6111688.68
           },
           {
             "price": 6006.78,
-            "volume": 9637632.36
+            "volume": 9872024.64
           },
           {
             "price": 6078.15,
-            "volume": 9947429.01
+            "volume": 9824272.8
           },
           {
             "price": 6149.52,
-            "volume": 12714159.62
+            "volume": 16231108.04
           },
           {
             "price": 6220.88,
-            "volume": 15229718.56
+            "volume": 16562765.38
           },
           {
             "price": 6292.25,
-            "volume": 13395728.47
+            "volume": 16913721.31
           },
           {
             "price": 6363.62,
-            "volume": 16192723.16
+            "volume": 16127318.61
           },
           {
             "price": 6434.98,
-            "volume": 16801992.1
+            "volume": 15834331.94
           },
           {
             "price": 6506.35,
-            "volume": 20748236.9
+            "volume": 21247564.12
           },
           {
             "price": 6577.72,
-            "volume": 21177434.07
+            "volume": 21760046.59
           },
           {
             "price": 6649.08,
-            "volume": 17400588.61
+            "volume": 17530464.25
           },
           {
             "price": 6720.45,
-            "volume": 13151370.56
+            "volume": 14415658.31
           },
           {
             "price": 6791.82,
-            "volume": 17512207.93
+            "volume": 17137232.46
           },
           {
             "price": 6863.18,
-            "volume": 12283723.25
+            "volume": 13346662.81
           },
           {
             "price": 6934.55,
-            "volume": 12037932.81
+            "volume": 12681343.6
           },
           {
             "price": 7005.92,
-            "volume": 16386580.41
+            "volume": 16194348.59
           },
           {
             "price": 7077.28,
-            "volume": 22412839.04
+            "volume": 18197477.04
           },
           {
             "price": 7148.65,
-            "volume": 18475026.46
+            "volume": 17753781.53
           },
           {
             "price": 7220.02,
-            "volume": 10723702.12
+            "volume": 10987339.03
           },
           {
             "price": 7291.38,
-            "volume": 11262453.85
+            "volume": 11811295.21
           },
           {
             "price": 7362.75,
-            "volume": 15247521.03
+            "volume": 14547474.92
           },
           {
             "price": 7434.12,
-            "volume": 14208940.35
+            "volume": 13179681.01
           },
           {
             "price": 7505.48,
-            "volume": 13764578.35
+            "volume": 10900404.71
           },
           {
             "price": 7576.85,
-            "volume": 16306330.65
+            "volume": 14611557.31
           },
           {
             "price": 7648.22,
-            "volume": 8329178.07
+            "volume": 7427613.21
           },
           {
             "price": 7719.58,
-            "volume": 5036952.54
+            "volume": 4759455.72
           },
           {
             "price": 7790.95,
@@ -86088,11 +86085,11 @@
       },
       "structure": {
         "structure": false,
-        "higher_low": false,
+        "higher_low": true,
         "swing_breakout": false,
-        "last_low": 22190.0,
-        "prev_low": 22210.0,
-        "swing_high": 23070.0
+        "last_low": 23370.0,
+        "prev_low": 23270.0,
+        "swing_high": 23545.0
       },
       "dow": {
         "weekly": {
@@ -90301,7 +90298,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:24:10.152691+09:00",
+      "per_updated_at": "2027-01-02T01:40:47.493686+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -90321,9 +90318,9 @@
         "price_max": 26360.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2994,
-        "total_volume": 288077000.0,
-        "built_at": "2027-01-01T01:24:11.939346+09:00",
+        "bars": 2992,
+        "total_volume": 288063000.0,
+        "built_at": "2027-01-02T01:40:48.928516+09:00",
         "arr": [
           {
             "price": 15035.17,
@@ -90439,43 +90436,43 @@
           },
           {
             "price": 20364.5,
-            "volume": 4547794.15
+            "volume": 4496671.22
           },
           {
             "price": 20554.83,
-            "volume": 6593389.85
+            "volume": 5599586.0
           },
           {
             "price": 20745.17,
-            "volume": 9185425.92
+            "volume": 7869498.71
           },
           {
             "price": 20935.5,
-            "volume": 9115337.31
+            "volume": 7869828.81
           },
           {
             "price": 21125.83,
-            "volume": 3492754.67
+            "volume": 3554673.56
           },
           {
             "price": 21316.17,
-            "volume": 6844503.32
+            "volume": 6713220.5
           },
           {
             "price": 21506.5,
-            "volume": 5888390.32
+            "volume": 5474758.54
           },
           {
             "price": 21696.83,
-            "volume": 2572876.19
+            "volume": 2868382.24
           },
           {
             "price": 21887.17,
-            "volume": 4126130.22
+            "volume": 4627415.97
           },
           {
             "price": 22077.5,
-            "volume": 4702581.66
+            "volume": 4775448.06
           },
           {
             "price": 22267.83,
@@ -90491,67 +90488,67 @@
           },
           {
             "price": 22838.83,
-            "volume": 1044517.39
+            "volume": 1044556.41
           },
           {
             "price": 23029.17,
-            "volume": 2681100.59
+            "volume": 2693917.22
           },
           {
             "price": 23219.5,
-            "volume": 4764837.88
+            "volume": 4712974.84
           },
           {
             "price": 23409.83,
-            "volume": 6866991.2
+            "volume": 7394329.73
           },
           {
             "price": 23600.17,
-            "volume": 6065020.32
+            "volume": 5950481.15
           },
           {
             "price": 23790.5,
-            "volume": 7965873.04
+            "volume": 9659067.36
           },
           {
             "price": 23980.83,
-            "volume": 4524279.27
+            "volume": 5007375.76
           },
           {
             "price": 24171.17,
-            "volume": 3652425.45
+            "volume": 3953679.36
           },
           {
             "price": 24361.5,
-            "volume": 2837635.1
+            "volume": 3014305.18
           },
           {
             "price": 24551.83,
-            "volume": 3202240.8
+            "volume": 3943541.38
           },
           {
             "price": 24742.17,
-            "volume": 2117616.87
+            "volume": 1830442.75
           },
           {
             "price": 24932.5,
-            "volume": 1272714.21
+            "volume": 617701.75
           },
           {
             "price": 25122.83,
-            "volume": 2347699.43
+            "volume": 2185139.91
           },
           {
             "price": 25313.17,
-            "volume": 1354248.02
+            "volume": 1603269.34
           },
           {
             "price": 25503.5,
-            "volume": 685518.84
+            "volume": 945539.29
           },
           {
             "price": 25693.83,
-            "volume": 958654.6
+            "volume": 990751.58
           },
           {
             "price": 25884.17,
@@ -90694,11 +90691,11 @@
       },
       "structure": {
         "structure": false,
-        "higher_low": false,
+        "higher_low": true,
         "swing_breakout": false,
-        "last_low": 3600.0,
-        "prev_low": 3635.0,
-        "swing_high": 3720.0
+        "last_low": 4027.0,
+        "prev_low": 4009.0,
+        "swing_high": 4097.0
       },
       "dow": {
         "weekly": {
@@ -94854,7 +94851,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:24:17.229533+09:00",
+      "per_updated_at": "2027-01-02T01:40:54.149119+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -94874,89 +94871,89 @@
         "price_max": 4883.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2992,
-        "total_volume": 112619700.0,
-        "built_at": "2027-01-01T01:24:19.133362+09:00",
+        "bars": 2985,
+        "total_volume": 112163000.0,
+        "built_at": "2027-01-02T01:40:55.635018+09:00",
         "arr": [
           {
             "price": 3517.47,
-            "volume": 750576.31
+            "volume": 691054.87
           },
           {
             "price": 3540.43,
-            "volume": 2134419.69
+            "volume": 1955110.64
           },
           {
             "price": 3563.38,
-            "volume": 1724840.77
+            "volume": 1539769.42
           },
           {
             "price": 3586.32,
-            "volume": 854859.74
+            "volume": 843561.58
           },
           {
             "price": 3609.28,
-            "volume": 993925.15
+            "volume": 1020861.17
           },
           {
             "price": 3632.22,
-            "volume": 1362778.27
+            "volume": 1194829.7
           },
           {
             "price": 3655.18,
-            "volume": 3061342.52
+            "volume": 3055954.18
           },
           {
             "price": 3678.12,
-            "volume": 3811685.78
+            "volume": 3550583.78
           },
           {
             "price": 3701.07,
-            "volume": 3891672.99
+            "volume": 3959288.68
           },
           {
             "price": 3724.03,
-            "volume": 5694332.69
+            "volume": 5411618.14
           },
           {
             "price": 3746.97,
-            "volume": 3184565.99
+            "volume": 2897103.18
           },
           {
             "price": 3769.93,
-            "volume": 2372194.81
+            "volume": 2391483.03
           },
           {
             "price": 3792.88,
-            "volume": 2469209.04
+            "volume": 2553590.93
           },
           {
             "price": 3815.82,
-            "volume": 2666354.73
+            "volume": 2419325.97
           },
           {
             "price": 3838.78,
-            "volume": 1469201.3
+            "volume": 1368570.86
           },
           {
             "price": 3861.72,
-            "volume": 2865807.59
+            "volume": 2871157.83
           },
           {
             "price": 3884.68,
-            "volume": 2384280.13
+            "volume": 2783907.06
           },
           {
             "price": 3907.62,
-            "volume": 1536931.03
+            "volume": 1623662.22
           },
           {
             "price": 3930.57,
-            "volume": 1137403.33
+            "volume": 1210258.33
           },
           {
             "price": 3953.53,
-            "volume": 1781506.54
+            "volume": 1787696.84
           },
           {
             "price": 3976.47,
@@ -94964,55 +94961,55 @@
           },
           {
             "price": 3999.43,
-            "volume": 619187.67
+            "volume": 651499.4
           },
           {
             "price": 4022.38,
-            "volume": 2193281.85
+            "volume": 2219923.38
           },
           {
             "price": 4045.32,
-            "volume": 2861327.29
+            "volume": 2884041.79
           },
           {
             "price": 4068.28,
-            "volume": 3049076.88
+            "volume": 3066972.59
           },
           {
             "price": 4091.22,
-            "volume": 2596678.87
+            "volume": 2603220.53
           },
           {
             "price": 4114.18,
-            "volume": 2488149.44
+            "volume": 2479725.14
           },
           {
             "price": 4137.12,
-            "volume": 3073286.82
+            "volume": 3073949.4
           },
           {
             "price": 4160.07,
-            "volume": 3628656.73
+            "volume": 3617675.08
           },
           {
             "price": 4183.02,
-            "volume": 2828141.09
+            "volume": 2897094.19
           },
           {
             "price": 4205.98,
-            "volume": 4078933.71
+            "volume": 4163910.71
           },
           {
             "price": 4228.93,
-            "volume": 4235846.73
+            "volume": 4366414.87
           },
           {
             "price": 4251.88,
-            "volume": 2573818.07
+            "volume": 2768808.52
           },
           {
             "price": 4274.82,
-            "volume": 1933032.38
+            "volume": 1927981.93
           },
           {
             "price": 4297.77,
@@ -95254,11 +95251,11 @@
       },
       "structure": {
         "structure": false,
-        "higher_low": false,
+        "higher_low": true,
         "swing_breakout": false,
-        "last_low": 637.0,
-        "prev_low": 638.0,
-        "swing_high": 649.0
+        "last_low": 456.0,
+        "prev_low": 436.0,
+        "swing_high": 465.0
       },
       "dow": {
         "weekly": {
@@ -99459,7 +99456,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:24:24.256553+09:00",
+      "per_updated_at": "2027-01-02T01:40:59.481806+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -99479,45 +99476,45 @@
         "price_max": 727.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2989,
-        "total_volume": 26728400.0,
-        "built_at": "2027-01-01T01:24:26.671197+09:00",
+        "bars": 2982,
+        "total_volume": 25972500.0,
+        "built_at": "2027-01-02T01:41:01.055314+09:00",
         "arr": [
           {
             "price": 436.44,
-            "volume": 541008.44
+            "volume": 533241.49
           },
           {
             "price": 441.32,
-            "volume": 597205.44
+            "volume": 652440.72
           },
           {
             "price": 446.21,
-            "volume": 388326.44
+            "volume": 424258.11
           },
           {
             "price": 451.09,
-            "volume": 297379.43
+            "volume": 370352.76
           },
           {
             "price": 455.98,
-            "volume": 100066.51
+            "volume": 119052.35
           },
           {
             "price": 460.86,
-            "volume": 337466.59
+            "volume": 356007.43
           },
           {
             "price": 465.74,
-            "volume": 311997.73
+            "volume": 291726.23
           },
           {
             "price": 470.62,
-            "volume": 860365.16
+            "volume": 904332.77
           },
           {
             "price": 475.51,
-            "volume": 826954.37
+            "volume": 738558.25
           },
           {
             "price": 480.39,
@@ -99525,47 +99522,47 @@
           },
           {
             "price": 485.27,
-            "volume": 475156.23
+            "volume": 512320.4
           },
           {
             "price": 490.16,
-            "volume": 1662715.87
+            "volume": 1230341.7
           },
           {
             "price": 495.04,
-            "volume": 610309.68
+            "volume": 434498.85
           },
           {
             "price": 499.93,
-            "volume": 2537793.4
+            "volume": 2554250.9
           },
           {
             "price": 504.81,
-            "volume": 474903.98
+            "volume": 352452.31
           },
           {
             "price": 509.69,
-            "volume": 383698.02
+            "volume": 296966.36
           },
           {
             "price": 514.58,
-            "volume": 353820.86
+            "volume": 263821.16
           },
           {
             "price": 519.46,
-            "volume": 571198.94
+            "volume": 447594.83
           },
           {
             "price": 524.34,
-            "volume": 182729.43
+            "volume": 182079.91
           },
           {
             "price": 529.23,
-            "volume": 439016.93
+            "volume": 439058.6
           },
           {
             "price": 534.11,
-            "volume": 437593.89
+            "volume": 437552.22
           },
           {
             "price": 538.99,
@@ -99573,31 +99570,31 @@
           },
           {
             "price": 543.88,
-            "volume": 208556.46
+            "volume": 213806.67
           },
           {
             "price": 548.76,
-            "volume": 297613.54
+            "volume": 317445.83
           },
           {
             "price": 553.64,
-            "volume": 281399.21
+            "volume": 300511.5
           },
           {
             "price": 558.52,
-            "volume": 228136.13
+            "volume": 247608.42
           },
           {
             "price": 563.41,
-            "volume": 200602.66
+            "volume": 220329.95
           },
           {
             "price": 568.29,
-            "volume": 323904.35
+            "volume": 336289.97
           },
           {
             "price": 573.17,
-            "volume": 229691.86
+            "volume": 229611.86
           },
           {
             "price": 578.06,
@@ -99625,7 +99622,7 @@
           },
           {
             "price": 607.36,
-            "volume": 495169.01
+            "volume": 492369.01
           },
           {
             "price": 612.24,
@@ -99879,9 +99876,9 @@
         "structure": false,
         "higher_low": true,
         "swing_breakout": false,
-        "last_low": 4855.0,
-        "prev_low": 4735.0,
-        "swing_high": 4995.0
+        "last_low": 2817.0,
+        "prev_low": 2706.0,
+        "swing_high": 2947.0
       },
       "dow": {
         "weekly": {
@@ -104094,7 +104091,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:24:31.859530+09:00",
+      "per_updated_at": "2027-01-02T01:41:05.062840+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -104114,9 +104111,9 @@
         "price_max": 4185.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2982,
-        "total_volume": 33825500.0,
-        "built_at": "2027-01-01T01:24:33.619583+09:00",
+        "bars": 2978,
+        "total_volume": 33135000.0,
+        "built_at": "2027-01-02T01:41:06.576962+09:00",
         "arr": [
           {
             "price": 2028.12,
@@ -104200,147 +104197,147 @@
           },
           {
             "price": 2753.12,
-            "volume": 630184.49
+            "volume": 641778.83
           },
           {
             "price": 2789.38,
-            "volume": 1089567.24
+            "volume": 997972.82
           },
           {
             "price": 2825.62,
-            "volume": 1064160.56
+            "volume": 1085441.98
           },
           {
             "price": 2861.88,
-            "volume": 827565.12
+            "volume": 856017.11
           },
           {
             "price": 2898.12,
-            "volume": 643509.18
+            "volume": 732078.82
           },
           {
             "price": 2934.38,
-            "volume": 335572.2
+            "volume": 371869.23
           },
           {
             "price": 2970.62,
-            "volume": 169996.49
+            "volume": 203408.99
           },
           {
             "price": 3006.88,
-            "volume": 318922.78
+            "volume": 359543.62
           },
           {
             "price": 3043.12,
-            "volume": 541184.41
+            "volume": 542594.83
           },
           {
             "price": 3079.38,
-            "volume": 1052565.83
+            "volume": 1150690.48
           },
           {
             "price": 3115.62,
-            "volume": 1209632.71
+            "volume": 1197440.4
           },
           {
             "price": 3151.88,
-            "volume": 1594307.7
+            "volume": 1514463.76
           },
           {
             "price": 3188.12,
-            "volume": 837925.65
+            "volume": 849641.43
           },
           {
             "price": 3224.38,
-            "volume": 1265495.03
+            "volume": 1102413.18
           },
           {
             "price": 3260.62,
-            "volume": 950385.11
+            "volume": 874648.21
           },
           {
             "price": 3296.88,
-            "volume": 1122384.07
+            "volume": 1009323.66
           },
           {
             "price": 3333.12,
-            "volume": 704693.53
+            "volume": 690741.97
           },
           {
             "price": 3369.38,
-            "volume": 688654.73
+            "volume": 688737.54
           },
           {
             "price": 3405.62,
-            "volume": 606079.19
+            "volume": 626136.33
           },
           {
             "price": 3441.88,
-            "volume": 620153.8
+            "volume": 669435.52
           },
           {
             "price": 3478.12,
-            "volume": 787341.52
+            "volume": 497560.16
           },
           {
             "price": 3514.38,
-            "volume": 446804.21
+            "volume": 434046.71
           },
           {
             "price": 3550.62,
-            "volume": 498565.96
+            "volume": 493207.74
           },
           {
             "price": 3586.88,
-            "volume": 499219.92
+            "volume": 518587.95
           },
           {
             "price": 3623.12,
-            "volume": 551151.97
+            "volume": 568633.41
           },
           {
             "price": 3659.38,
-            "volume": 388585.38
+            "volume": 386500.61
           },
           {
             "price": 3695.62,
-            "volume": 522655.54
+            "volume": 497878.67
           },
           {
             "price": 3731.88,
-            "volume": 625727.35
+            "volume": 615501.31
           },
           {
             "price": 3768.12,
-            "volume": 530430.72
+            "volume": 537025.36
           },
           {
             "price": 3804.38,
-            "volume": 458220.8
+            "volume": 484240.03
           },
           {
             "price": 3840.62,
-            "volume": 568982.89
+            "volume": 710294.47
           },
           {
             "price": 3876.88,
-            "volume": 477577.77
+            "volume": 463023.75
           },
           {
             "price": 3913.12,
-            "volume": 509474.77
+            "volume": 511899.77
           },
           {
             "price": 3949.38,
-            "volume": 422726.39
+            "volume": 307001.39
           },
           {
             "price": 3985.62,
-            "volume": 496650.0
+            "volume": 172509.38
           },
           {
             "price": 4021.88,
-            "volume": 128193.83
+            "volume": 132459.45
           },
           {
             "price": 4058.12,
@@ -104483,12 +104480,12 @@
         "reason": "2026-12-29に20日レンジ高値5510円を終値で上抜け。突破日の出来高は直前20日平均の1.8倍。現在も突破水準を維持。"
       },
       "structure": {
-        "structure": false,
+        "structure": true,
         "higher_low": true,
-        "swing_breakout": false,
-        "last_low": 1597.0,
-        "prev_low": 1592.0,
-        "swing_high": 1677.0
+        "swing_breakout": true,
+        "last_low": 5400.0,
+        "prev_low": 5200.0,
+        "swing_high": 5510.0
       },
       "dow": {
         "weekly": {
@@ -108701,7 +108698,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:24:38.453538+09:00",
+      "per_updated_at": "2027-01-02T01:41:10.755761+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -108721,9 +108718,9 @@
         "price_max": 6290.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2989,
-        "total_volume": 53944300.0,
-        "built_at": "2027-01-01T01:24:40.763620+09:00",
+        "bars": 2983,
+        "total_volume": 54000500.0,
+        "built_at": "2027-01-02T01:41:12.369656+09:00",
         "arr": [
           {
             "price": 3776.12,
@@ -108847,35 +108844,35 @@
           },
           {
             "price": 5043.62,
-            "volume": 572678.53
+            "volume": 617629.25
           },
           {
             "price": 5085.88,
-            "volume": 867321.72
+            "volume": 944055.77
           },
           {
             "price": 5128.12,
-            "volume": 1068554.82
+            "volume": 1120041.37
           },
           {
             "price": 5170.38,
-            "volume": 1057347.16
+            "volume": 1126171.46
           },
           {
             "price": 5212.62,
-            "volume": 1356628.95
+            "volume": 1450771.5
           },
           {
             "price": 5254.88,
-            "volume": 1545907.04
+            "volume": 1607998.88
           },
           {
             "price": 5297.12,
-            "volume": 1344249.83
+            "volume": 1402633.17
           },
           {
             "price": 5339.38,
-            "volume": 642488.75
+            "volume": 642575.42
           },
           {
             "price": 5381.62,
@@ -108883,83 +108880,83 @@
           },
           {
             "price": 5423.88,
-            "volume": 1221393.85
+            "volume": 1238231.35
           },
           {
             "price": 5466.12,
-            "volume": 968089.96
+            "volume": 1110366.83
           },
           {
             "price": 5508.38,
-            "volume": 875787.38
+            "volume": 947829.67
           },
           {
             "price": 5550.62,
-            "volume": 936256.0
+            "volume": 918622.67
           },
           {
             "price": 5592.88,
-            "volume": 974936.67
+            "volume": 915737.33
           },
           {
             "price": 5635.12,
-            "volume": 685144.24
+            "volume": 696712.74
           },
           {
             "price": 5677.38,
-            "volume": 1416477.32
+            "volume": 1255271.49
           },
           {
             "price": 5719.62,
-            "volume": 1591503.77
+            "volume": 1565679.73
           },
           {
             "price": 5761.88,
-            "volume": 1580819.77
+            "volume": 1540887.15
           },
           {
             "price": 5804.12,
-            "volume": 1094180.66
+            "volume": 1096013.79
           },
           {
             "price": 5846.38,
-            "volume": 1493831.73
+            "volume": 1194045.69
           },
           {
             "price": 5888.62,
-            "volume": 1695752.29
+            "volume": 1620129.42
           },
           {
             "price": 5930.88,
-            "volume": 1672017.03
+            "volume": 1685804.15
           },
           {
             "price": 5973.12,
-            "volume": 1902681.68
+            "volume": 1917463.18
           },
           {
             "price": 6015.38,
-            "volume": 1787060.09
+            "volume": 1763197.25
           },
           {
             "price": 6057.62,
-            "volume": 997425.76
+            "volume": 971768.61
           },
           {
             "price": 6099.88,
-            "volume": 1561606.68
+            "volume": 1692888.84
           },
           {
             "price": 6142.12,
-            "volume": 1617194.18
+            "volume": 1737989.18
           },
           {
             "price": 6184.38,
-            "volume": 1184182.77
+            "volume": 1105827.77
           },
           {
             "price": 6226.62,
-            "volume": 466535.36
+            "volume": 347910.36
           },
           {
             "price": 6268.88,
@@ -109093,9 +109090,9 @@
         "structure": false,
         "higher_low": false,
         "swing_breakout": false,
-        "last_low": 552.0,
-        "prev_low": 568.0,
-        "swing_high": 618.0
+        "last_low": 953.0,
+        "prev_low": 985.0,
+        "swing_high": 1047.0
       },
       "dow": {
         "weekly": {
@@ -113249,7 +113246,7 @@
         "switch_date_basis": "直近の決算発表日"
       },
       "per_forecast_error": null,
-      "per_updated_at": "2027-01-01T01:24:46.852256+09:00",
+      "per_updated_at": "2027-01-02T01:41:16.400501+09:00",
       "per_actual_attribution": {
         "source_label": "金融庁 EDINET / TDnet / JPX 東京証券取引所",
         "license_note": "EDINET 由来データは金融庁 EDINET、TDnet 由来データは JPX TDnet、株価・時価総額など株価由来データは JPX 東京証券取引所を出典とし、加工は IRBANK が実施。TDnet 由来データと株価由来データは IRBANK 登録ユーザー向けの提供であり、第三者への再配信・転載は許諾されていない。EDINET 由来データの再配信時は出典の明示が必要。",
@@ -113269,9 +113266,9 @@
         "price_max": 1044.0,
         "period_start": "2025-01-06",
         "period_end": "2026-12-30",
-        "bars": 2667,
-        "total_volume": 6531400.0,
-        "built_at": "2027-01-01T01:24:48.620043+09:00",
+        "bars": 2666,
+        "total_volume": 6594200.0,
+        "built_at": "2027-01-02T01:41:17.954170+09:00",
         "arr": [
           {
             "price": 782.2,
@@ -113419,55 +113416,55 @@
           },
           {
             "price": 940.6,
-            "volume": 105161.96
+            "volume": 113584.53
           },
           {
             "price": 945.0,
-            "volume": 104894.81
+            "volume": 117706.05
           },
           {
             "price": 949.4,
-            "volume": 142178.33
+            "volume": 143416.71
           },
           {
             "price": 953.8,
-            "volume": 166165.35
+            "volume": 175624.53
           },
           {
             "price": 958.2,
-            "volume": 101296.08
+            "volume": 126957.65
           },
           {
             "price": 962.6,
-            "volume": 164062.27
+            "volume": 183274.51
           },
           {
             "price": 967.0,
-            "volume": 159855.73
+            "volume": 175339.97
           },
           {
             "price": 971.4,
-            "volume": 77458.06
+            "volume": 78668.65
           },
           {
             "price": 975.8,
-            "volume": 90805.51
+            "volume": 80780.51
           },
           {
             "price": 980.2,
-            "volume": 113016.71
+            "volume": 95748.83
           },
           {
             "price": 984.6,
-            "volume": 164155.28
+            "volume": 160051.72
           },
           {
             "price": 989.0,
-            "volume": 287662.98
+            "volume": 282168.76
           },
           {
             "price": 993.4,
-            "volume": 41363.81
+            "volume": 47554.48
           },
           {
             "price": 997.8,
@@ -113717,7 +113714,7 @@
       "data_points": 250,
       "date": "2026-12-30",
       "regime": "DOWNTREND_REVERSAL_CONFIRMED",
-      "signal": "WATCH",
+      "signal": "BUY_CANDIDATE",
       "relative_strength": 0.96,
       "supply_status": "重い",
       "per_actual_count": 0,
@@ -113927,16 +113924,16 @@
   "market_date_mismatch_stocks": 0,
   "failed_stocks": 0,
   "timing": {
-    "total_seconds": 177.5,
+    "total_seconds": 149.0,
     "api_requests": 78,
-    "rate_limit_wait_seconds": 17.0,
+    "rate_limit_wait_seconds": 32.5,
     "retry_count": 0,
-    "http_seconds": 58.6
+    "http_seconds": 34.8
   },
   "irbank_usage_at_start": {
     "limit": 200,
     "used": 0,
     "remaining": 200,
-    "resets_at": "2027-01-02T00:00:00+09:00"
+    "resets_at": "2027-01-03T00:00:00+09:00"
   }
 }
