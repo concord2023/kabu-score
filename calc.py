@@ -170,7 +170,6 @@ def calc(rows, breadth_info=None, supply_info=None):
     momentum_text = '反発' if change is not None and change > 0 else '下落' if change is not None and change < 0 else '横ばい'
     candle_signal = candle_reversal_signals(rows)
     breakout = breakout_signal(rows)
-    structure = structure_confirmation(rows)
     chart_history_weekly = build_period_chart_history(rows, 'weekly', 60)
     chart_history_monthly = build_period_chart_history(rows, 'monthly', 36)
     dow = dow_trend_state(chart_history_weekly, chart_history_monthly)
@@ -239,6 +238,13 @@ def calc(rows, breadth_info=None, supply_info=None):
             'macd_hist': round(macd_hist_values[idx], 3) if idx < len(macd_hist_values) else None,
         })
     chart_history.reverse()
+    # Structure confirmation was validated on chronological daily bars
+    # (the adjusted 100-bar chart_history, oldest first). calc() rows
+    # are newest-first and unadjusted around splits, so passing rows
+    # directly read the oldest bars and demoted names that actually
+    # had structure confirmation (found 2027-01-01: BUY 1 instead of
+    # the validated 2). Use chart_history to match the validation.
+    structure = structure_confirmation(chart_history)
 
     return {
         'date': rows[0].get('date'), 'price': close,
